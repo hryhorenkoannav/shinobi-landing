@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="data:," />
+    
+    <meta name="description" content="Персонажи SHINOBI" />
+    <title>SHINOBI — персонажи</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="characters.css" />
+  </head>
+  <body class="character-page">
+    <main class="character-screen" data-screen="intro" data-character="SHINOBI">
+      <section class="intro-screen" aria-label="Стартовый экран персонажей">
+        <header class="character-header">
+          <div class="candlestorm-logo asset-slot" aria-label="Место для логотипа CANDLESTORM"></div>
+          <a class="character-account" href="shinobi.html#pricing">Личный кабинет</a>
+          <button class="character-burger" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+        </header>
+        <div class="intro-samurai asset-slot" aria-label="Место для изображения самурая"></div>
+        <button class="intro-toggle is-active" type="button" aria-label="Переключить состояние"><i></i></button>
+        <button class="intro-enter" type="button" aria-label="Перейти к персонажам"><i></i></button>
+      </section>
+
+      <section class="character-detail" aria-live="polite">
+        <header class="character-header">
+          <div class="character-emblem asset-slot" data-character-emblem aria-label="Эмблема SHINOBI"></div>
+          <a class="character-account" href="shinobi.html#pricing">Личный кабинет</a>
+          <button class="character-burger" type="button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+        </header>
+        <div class="character-copy">
+          <h1 data-character-title>SHINOBI</h1>
+          <p>тут будет какой-то текст тут будет какой-то текст тут будет какой-то тексттут будет какой-то текст тут будет какой-то текст</p>
+          <div class="character-features">
+            <article><i></i><span>характеристика</span></article>
+            <article><i></i><span>характеристика</span></article>
+            <article><i></i><span>характеристика</span></article>
+          </div>
+          <a class="character-cta" data-character-cta href="shinobi.html"><span class="desktop-label">ПОДРОБНЕЕ</span><span class="mobile-label">РЕГИСТРАЦИЯ</span></a>
+        </div>
+        <div class="detail-samurai asset-slot" aria-label="Место для изображения самурая"></div>
+      </section>
+
+      <aside class="character-menu" aria-hidden="true">
+        <button class="character-menu__close" type="button" aria-label="Закрыть меню">×</button>
+        <nav aria-label="Выбор персонажа">
+          <button type="button" data-character="SHINOBI" aria-pressed="true">SHINOBI</button>
+          <button type="button" data-character="KATANA" aria-pressed="false">KATANA</button>
+          <button type="button" data-character="SHOGUN" aria-pressed="false">SHOGUN</button>
+          <button type="button" data-character="SAMURAI" aria-pressed="false">SAMURAI</button>
+          <button type="button" data-character="RONIN" aria-pressed="false">RONIN</button>
+          <a href="shinobi.html">Лендинг SHINOBI</a>
+        </nav>
+      </aside>
+    </main>
+    <script src="characters.js"></script>
+  </body>
+</html>

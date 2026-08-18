@@ -1,0 +1,3757 @@
+:root {
+  --ink: #0c0b0e;
+  --acid: #ebfc56;
+  --card: #1d1c1f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: #fff;
+  background: #202020;
+  font-family: 'Raleway', Arial, sans-serif;
+}
+
+button,
+a {
+  color: inherit;
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+.asset-slot {
+  background: transparent;
+}
+
+
+/* =========================================================
+   ASSETS
+   ========================================================= */
+
+.candlestorm-logo {
+  background:
+    url('assets/logos/candlestorm.png')
+    center / contain
+    no-repeat;
+}
+
+
+/* =========================================================
+   CHARACTER EMBLEM — BASE
+   ========================================================= */
+
+.character-emblem {
+  position: relative;
+
+  width: 66px;
+  height: 66px;
+
+  flex: 0 0 66px;
+
+  align-self: flex-start;
+
+  overflow: visible;
+
+  background: none;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   SHINOBI
+   ========================================================= */
+
+.character-screen[data-character="SHINOBI"] .character-emblem {
+  width: 66px;
+  height: 66px;
+
+  flex: 0 0 66px;
+
+  margin-top: 20px;
+
+  background:
+    url('assets/logos/shinobi-emblem.png')
+    center / contain
+    no-repeat;
+}
+
+
+/* =========================================================
+   KATANA
+
+   Жёлтый круг:
+   66 × 66
+
+   Чёрный знак:
+   54.8 × 52.5
+
+   Чёрный знак берём из:
+   assets/icons/katana-emblem-mark.png
+   ========================================================= */
+
+.character-screen[data-character="KATANA"] .character-emblem {
+  width: 66px;
+  height: 66px;
+
+  flex: 0 0 66px;
+
+  margin-top: 20px;
+}
+
+
+/* жёлтый фон */
+
+.character-screen[data-character="KATANA"] .character-emblem::before {
+  content: '';
+
+  position: absolute;
+  z-index: 0;
+
+  top: 0;
+  left: 0;
+
+  width: 66px;
+  height: 66px;
+
+  border-radius: 50%;
+
+  background: #eafc52;
+}
+
+
+/* чёрный знак */
+
+.character-screen[data-character="KATANA"] .character-emblem::after {
+  content: '';
+
+  position: absolute;
+  z-index: 1;
+
+  top: 6.75px;
+  left: 5.6px;
+
+  width: 54.8px;
+  height: 52.5px;
+
+  background:
+    url('assets/icons/katana-emblem-mark.png')
+    center / 100% 100%
+    no-repeat;
+}
+
+
+/* =========================================================
+   SHOGUN
+
+   FIGMA
+
+   Black group:
+   x 380
+   y 20
+   66.75 × 59.69
+
+   Yellow vector:
+   x 383.84
+   y 26.93
+   59.07 × 59.07
+
+   relative:
+   left 3.84
+   top 6.93
+   ========================================================= */
+
+.character-screen[data-character="SHOGUN"] .character-emblem {
+  width: 66.75px;
+  height: 66px;
+
+  flex: 0 0 66.75px;
+
+  margin-top: 20px;
+}
+
+
+/* жёлтая основа */
+
+.character-screen[data-character="SHOGUN"] .character-emblem::before {
+  content: '';
+
+  position: absolute;
+  z-index: 0;
+
+  top: 6.93px;
+  left: 3.84px;
+
+  width: 59.07px;
+  height: 59.07px;
+
+  border-radius: 50%;
+
+  background: #eafc52;
+}
+
+
+/* чёрный знак */
+
+.character-screen[data-character="SHOGUN"] .character-emblem::after {
+  content: '';
+
+  position: absolute;
+  z-index: 1;
+
+  top: 0;
+  left: 0;
+
+  width: 66.75px;
+  height: 59.69px;
+
+  background:
+    url('assets/icons/shogun-emblem-mark.png')
+    center / 100% 100%
+    no-repeat;
+}
+
+
+/* =========================================================
+   SAMURAI
+
+   FIGMA
+
+   Black group:
+   x 380
+   y 23
+   65.61 × 62.73
+
+   Yellow vector:
+   x 380.86
+   y 27.55
+   63.45 × 63.45
+
+   relative:
+   left .86
+   top 4.55
+   ========================================================= */
+
+.character-screen[data-character="SAMURAI"] .character-emblem {
+  width: 65.61px;
+  height: 68px;
+
+  flex: 0 0 65.61px;
+
+  margin-top: 23px;
+}
+
+
+/* жёлтая основа */
+
+.character-screen[data-character="SAMURAI"] .character-emblem::before {
+  content: '';
+
+  position: absolute;
+  z-index: 0;
+
+  top: 4.55px;
+  left: .86px;
+
+  width: 63.45px;
+  height: 63.45px;
+
+  border-radius: 50%;
+
+  background: #eafc52;
+}
+
+
+/* чёрный знак */
+
+.character-screen[data-character="SAMURAI"] .character-emblem::after {
+  content: '';
+
+  position: absolute;
+  z-index: 1;
+
+  top: 0;
+  left: 0;
+
+  width: 65.61px;
+  height: 62.73px;
+
+  background:
+    url('assets/icons/samurai-emblem-mark.png')
+    center / 100% 100%
+    no-repeat;
+}
+
+
+/* =========================================================
+   RONIN
+
+   В desktop Figma отдельной эмблемы нет
+   ========================================================= */
+
+.character-screen[data-character="RONIN"] .character-emblem {
+  width: 66px;
+  height: 66px;
+
+  flex: 0 0 66px;
+
+  margin-top: 20px;
+
+  background: none;
+}
+
+.character-screen[data-character="RONIN"] .character-emblem::before,
+.character-screen[data-character="RONIN"] .character-emblem::after {
+  content: none;
+}
+
+
+/* =========================================================
+   CHARACTER IMAGE
+   ========================================================= */
+
+.intro-samurai,
+.detail-samurai {
+  background:
+    url('assets/images/characters/samurai.png')
+    top center / 100% auto
+    no-repeat;
+}
+
+.mobile-label {
+  display: none;
+}
+
+
+/* =========================================================
+   SCREEN
+   ========================================================= */
+
+.character-screen {
+  position: relative;
+
+  width: min(100%, 1920px);
+  height: min(100vh, 1033px);
+  min-height: 760px;
+
+  margin: 0 auto;
+
+  overflow: hidden;
+
+  background: var(--ink);
+}
+
+
+.intro-screen,
+.character-detail {
+  position: absolute;
+  inset: 0;
+
+  transition:
+    opacity .28s ease,
+    visibility .28s ease;
+}
+
+
+.character-detail {
+  visibility: hidden;
+  opacity: 0;
+
+  pointer-events: none;
+}
+
+
+.character-screen[data-screen="detail"] .intro-screen {
+  visibility: hidden;
+  opacity: 0;
+
+  pointer-events: none;
+}
+
+
+.character-screen[data-screen="detail"] .character-detail {
+  visibility: visible;
+  opacity: 1;
+
+  pointer-events: auto;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.character-header {
+  position: absolute;
+  z-index: 3;
+
+  top: 0;
+  left: 50%;
+
+  display: flex;
+
+  width: 1160px;
+  height: 126px;
+
+  align-items: center;
+
+  transform: translateX(-50%);
+}
+
+
+/* =========================================================
+   CANDLESTORM LOGO
+   ========================================================= */
+
+.candlestorm-logo {
+  width: 230px;
+  height: 48px;
+
+  flex: 0 0 auto;
+}
+
+
+/* =========================================================
+   ACCOUNT
+   ========================================================= */
+
+.character-account {
+  display: grid;
+
+  width: 271px;
+  height: 49px;
+
+  margin-left: auto;
+
+  place-items: center;
+
+  border: 1px solid var(--acid);
+  border-radius: 30px;
+
+  color: var(--acid);
+
+  font-size: 22px;
+  font-weight: 600;
+}
+
+
+.character-account:hover,
+.character-account:focus-visible {
+  color: #000;
+  background: var(--acid);
+
+  outline: 0;
+}
+
+
+/* =========================================================
+   BURGER — PNG
+   ========================================================= */
+
+.character-burger {
+  display: block;
+
+  width: 42px;
+  height: 42px;
+
+  flex: 0 0 42px;
+
+  margin-left: 41px;
+  margin-right: 5px;
+  padding: 0;
+
+  border: 0;
+
+  background:
+    transparent
+    url('assets/icons/menu-icon.png')
+    center / 42px 42px
+    no-repeat;
+
+  cursor: pointer;
+}
+
+
+.character-burger span {
+  display: none;
+}
+
+
+/* =========================================================
+   INTRO HEADER
+   ========================================================= */
+
+.intro-screen .character-header {
+  top: 22px;
+}
+
+
+.intro-screen:has(.intro-toggle.is-active) .character-header {
+  top: 13px;
+}
+
+
+.intro-screen .candlestorm-logo {
+  width: 183px;
+  height: 40px;
+}
+
+
+.intro-screen .character-account {
+  width: 226px;
+  height: 41px;
+
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   INTRO SAMURAI
+   ========================================================= */
+
+.intro-samurai {
+  position: absolute;
+
+  top: 123px;
+  left: 600px;
+
+  width: 641px;
+  height: 734px;
+}
+
+
+/* =========================================================
+   INTRO TOGGLE
+   ========================================================= */
+
+.intro-toggle {
+  position: absolute;
+  z-index: 2;
+
+  top: 622px;
+  left: 540px;
+
+  display: grid;
+
+  width: 39px;
+  height: 39px;
+
+  padding: 0;
+
+  place-items: center;
+
+  border: 0;
+  border-radius: 50%;
+
+  background: #fff;
+
+  cursor: pointer;
+}
+
+
+.intro-toggle i {
+  width: 0;
+  height: 0;
+
+  border-right: 18px solid transparent;
+  border-bottom: 0;
+  border-left: 18px solid transparent;
+}
+
+
+.intro-toggle.is-active {
+  top: 482px;
+  left: 663px;
+
+  width: 106px;
+  height: 106px;
+
+  background: var(--acid);
+}
+
+
+.intro-toggle.is-active i {
+  border-right-width: 24px;
+  border-bottom: 24px solid #050505;
+  border-left-width: 24px;
+}
+
+
+/* =========================================================
+   INTRO ENTER
+   ========================================================= */
+
+.intro-enter {
+  position: absolute;
+
+  bottom: 53px;
+  left: 50%;
+
+  display: grid;
+
+  width: 191px;
+  height: 79px;
+
+  padding: 0;
+
+  place-items: center;
+
+  border: 0;
+  border-radius: 30px;
+
+  background: #4a4a4a;
+
+  transform: translateX(-50%);
+
+  cursor: pointer;
+}
+
+
+.intro-toggle.is-active + .intro-enter {
+  bottom: 37px;
+}
+
+
+.intro-enter i {
+  width: 28px;
+  height: 28px;
+
+  border-right: 3px solid #fff;
+  border-bottom: 3px solid #fff;
+
+  transform:
+    translateY(-6px)
+    rotate(45deg);
+}
+
+
+/* =========================================================
+   CHARACTER COPY
+   ========================================================= */
+
+.character-copy {
+  position: absolute;
+  z-index: 2;
+
+  top: 176px;
+  left: calc(50% - 580px);
+
+  width: 660px;
+}
+
+
+.character-copy h1 {
+  margin: 0;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 100px;
+  font-weight: 500;
+  line-height: 1.42;
+
+  text-transform: uppercase;
+}
+
+
+.character-copy > p {
+  width: 601px;
+
+  margin: 18px 0 76px;
+
+  font-size: 22px;
+  line-height: 1.23;
+}
+
+
+/* =========================================================
+   FEATURES
+   ========================================================= */
+
+.character-features {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 183px);
+
+  gap: 47px;
+}
+
+
+.character-features article {
+  text-align: center;
+}
+
+
+.character-features i {
+  display: grid;
+
+  width: 183px;
+  height: 164px;
+
+  place-items: center;
+
+  border-radius: 20px;
+
+  background: var(--card);
+
+  box-shadow:
+    0 4px 18px rgba(0, 0, 0, .7);
+}
+
+
+.character-features i::after {
+  content: '';
+
+  width: 37px;
+  height: 37px;
+
+  border-radius: 50%;
+
+  background: var(--acid);
+}
+
+
+.character-features span {
+  display: block;
+
+  margin-top: 12px;
+
+  color: #c3c3c3;
+
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   CHARACTER CTA
+   ========================================================= */
+
+.character-cta {
+  display: grid;
+
+  width: 367px;
+  height: 97px;
+
+  margin-top: 57px;
+
+  place-items: center;
+
+  border-radius: 30px;
+
+  color: #000;
+  background: var(--acid);
+
+  font-size: 25px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   DETAIL SAMURAI
+   ========================================================= */
+
+.detail-samurai {
+  position: absolute;
+
+  top: 78px;
+  right: 5.4%;
+
+  width: 977px;
+  height: 1120px;
+}
+
+
+/* =========================================================
+   CHARACTER MENU
+   ========================================================= */
+
+.character-menu {
+  position: absolute;
+  z-index: 10;
+
+  inset: 0;
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  visibility: hidden;
+
+  background: rgba(0, 0, 0, .72);
+
+  opacity: 0;
+
+  transition:
+    opacity .2s ease,
+    visibility .2s ease;
+}
+
+
+.character-screen.menu-open .character-menu {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+.character-menu nav {
+  display: flex;
+
+  width: min(420px, 88vw);
+  height: 100%;
+
+  padding: 125px 55px;
+
+  flex-direction: column;
+
+  gap: 25px;
+
+  background: #101013;
+}
+
+
+.character-menu button,
+.character-menu a {
+  padding: 10px 0;
+
+  border: 0;
+
+  background: transparent;
+
+  color: #fff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 24px;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+
+.character-menu button:hover,
+.character-menu a:hover {
+  color: var(--acid);
+}
+
+
+.character-menu button[aria-pressed="true"] {
+  color: var(--acid);
+}
+
+
+.character-menu__close {
+  position: absolute;
+  z-index: 2;
+
+  top: 24px;
+  right: 35px;
+
+  padding: 0;
+
+  border: 0;
+
+  background: transparent;
+
+  color: var(--acid);
+
+  font-size: 46px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  .character-screen {
+    width: min(100%, 420px);
+    height: 613px;
+    min-height: 0;
+
+    transition: height .28s ease;
+  }
+
+
+  .character-screen[data-screen="detail"] {
+    height: 972px;
+  }
+
+
+  /* =======================================================
+     HEADER
+     ======================================================= */
+
+  .character-header {
+    top: 0;
+
+    width: 300px;
+    height: 84px;
+  }
+
+
+  .intro-screen .character-header,
+  .intro-screen:has(.intro-toggle.is-active) .character-header {
+    top: 0;
+  }
+
+
+  /* =======================================================
+     LOGO
+     ======================================================= */
+
+  .candlestorm-logo,
+  .intro-screen .candlestorm-logo {
+    width: 110px;
+    height: 24px;
+  }
+
+
+  /* =======================================================
+     CHARACTER EMBLEM BASE MOBILE
+     ======================================================= */
+
+  .character-emblem {
+    width: 50px;
+    height: 50px;
+
+    flex: 0 0 50px;
+
+    align-self: center;
+
+    margin-top: 0;
+  }
+
+
+  /* =======================================================
+     SHINOBI MOBILE
+     ======================================================= */
+
+  .character-screen[data-character="SHINOBI"] .character-emblem {
+    width: 50px;
+    height: 50px;
+
+    flex: 0 0 50px;
+
+    margin-top: 0;
+
+    background:
+      url('assets/logos/shinobi-emblem.png')
+      center / contain
+      no-repeat;
+  }
+
+
+  /* =======================================================
+     KATANA MOBILE
+     ======================================================= */
+
+  .character-screen[data-character="KATANA"] .character-emblem {
+    width: 50px;
+    height: 50px;
+
+    flex: 0 0 50px;
+
+    margin-top: 0;
+  }
+
+
+  .character-screen[data-character="KATANA"] .character-emblem::before {
+    top: 0;
+    left: 0;
+
+    width: 50px;
+    height: 50px;
+  }
+
+
+  .character-screen[data-character="KATANA"] .character-emblem::after {
+    top: 5.11px;
+    left: 4.24px;
+
+    width: 41.52px;
+    height: 39.77px;
+  }
+
+
+  /* =======================================================
+     SHOGUN MOBILE
+     ======================================================= */
+
+  .character-screen[data-character="SHOGUN"] .character-emblem {
+    width: 50px;
+    height: 50px;
+
+    flex: 0 0 50px;
+
+    margin-top: 0;
+  }
+
+
+  .character-screen[data-character="SHOGUN"] .character-emblem::before {
+    top: 5.19px;
+    left: 2.88px;
+
+    width: 44.25px;
+    height: 44.25px;
+  }
+
+
+  .character-screen[data-character="SHOGUN"] .character-emblem::after {
+    top: 0;
+    left: 0;
+
+    width: 50px;
+    height: 44.71px;
+  }
+
+
+  /* =======================================================
+     SAMURAI MOBILE
+     ======================================================= */
+
+  .character-screen[data-character="SAMURAI"] .character-emblem {
+    width: 50px;
+    height: 50px;
+
+    flex: 0 0 50px;
+
+    margin-top: 0;
+  }
+
+
+  .character-screen[data-character="SAMURAI"] .character-emblem::before {
+    top: 3.47px;
+    left: .66px;
+
+    width: 48.35px;
+    height: 48.35px;
+  }
+
+
+  .character-screen[data-character="SAMURAI"] .character-emblem::after {
+    top: 0;
+    left: 0;
+
+    width: 50px;
+    height: 47.8px;
+  }
+
+
+  /* =======================================================
+     RONIN MOBILE
+     ======================================================= */
+
+  .character-screen[data-character="RONIN"] .character-emblem {
+    width: 50px;
+    height: 50px;
+
+    flex: 0 0 50px;
+
+    margin-top: 0;
+
+    background: none;
+  }
+
+
+  .character-screen[data-character="RONIN"] .character-emblem::before,
+  .character-screen[data-character="RONIN"] .character-emblem::after {
+    content: none;
+  }
+
+
+  /* =======================================================
+     ACCOUNT
+     ======================================================= */
+
+  .character-account {
+    display: none;
+  }
+
+
+  /* =======================================================
+     BURGER
+     ======================================================= */
+
+  .character-burger {
+    width: 29px;
+    height: 29px;
+
+    flex: 0 0 29px;
+
+    margin-left: auto;
+    margin-right: 0;
+
+    background-size: 29px 29px;
+  }
+
+
+  .character-burger span {
+    display: none;
+  }
+
+
+  /* =======================================================
+     INTRO SAMURAI
+     ======================================================= */
+
+  .intro-samurai {
+    top: 119px;
+
+    width: 309px;
+    height: 353px;
+  }
+
+
+  /* =======================================================
+     INTRO TOGGLE
+     ======================================================= */
+
+  .intro-toggle,
+  .intro-toggle.is-active {
+    top: 296px;
+    left: 115px;
+
+    width: 43px;
+    height: 43px;
+  }
+
+
+  .intro-toggle.is-active i {
+    border-right-width: 14px;
+    border-bottom-width: 14px;
+    border-left-width: 14px;
+  }
+
+
+  /* =======================================================
+     ENTER
+     ======================================================= */
+
+  .intro-enter,
+  .intro-toggle.is-active + .intro-enter {
+    bottom: 30.64px;
+
+    width: 129px;
+    height: 53.36px;
+
+    border-radius: 20px;
+  }
+
+
+  .intro-enter i {
+    width: 18px;
+    height: 18px;
+
+    border-width: 2px;
+  }
+
+
+  /* =======================================================
+     DETAIL
+     ======================================================= */
+
+  .character-detail {
+    min-height: 972px;
+
+    overflow: hidden;
+  }
+
+
+  /* =======================================================
+     COPY
+     ======================================================= */
+
+  .character-copy {
+    top: 113px;
+    left: 50%;
+
+    width: 300px;
+
+    transform: translateX(-50%);
+  }
+
+
+  .character-copy h1 {
+    font-size: 50px;
+    line-height: 1.38;
+
+    text-align: center;
+  }
+
+
+  /* =======================================================
+     CHARACTER IMAGE
+     ======================================================= */
+
+  .intro-samurai,
+  .detail-samurai {
+    background-size: 100% 100%;
+  }
+
+
+  .detail-samurai {
+    top: 146px;
+    right: auto;
+    left: 26.61px;
+
+    width: 344px;
+    height: 394px;
+
+    transform: none;
+  }
+
+
+  /* =======================================================
+     TEXT
+     ======================================================= */
+
+  .character-copy > p {
+    position: absolute;
+
+    top: 446px;
+
+    width: 282px;
+
+    margin: 0;
+
+    font-size: 13px;
+    line-height: 1.08;
+  }
+
+
+  /* =======================================================
+     FEATURES
+     ======================================================= */
+
+  .character-features {
+    position: absolute;
+
+    top: 514px;
+
+    display: grid;
+
+    grid-template-columns:
+      repeat(3, 1fr);
+
+    gap: 13px;
+  }
+
+
+  .character-features i {
+    width: 91px;
+    height: 81px;
+
+    border-radius: 12px;
+  }
+
+
+  .character-features i::after {
+    width: 20px;
+    height: 20px;
+  }
+
+
+  .character-features span {
+    margin-top: 9px;
+
+    font-size: 11px;
+  }
+
+
+  /* =======================================================
+     CTA
+     ======================================================= */
+
+  .character-cta {
+    position: absolute;
+
+    top: 659px;
+    left: 50%;
+
+    width: 243px;
+    height: 64.23px;
+
+    margin: 0;
+
+    border-radius: 20px;
+
+    font-size: 16px;
+
+    transform: translateX(-50%);
+  }
+
+
+  .desktop-label {
+    display: none;
+  }
+
+
+  .mobile-label {
+    display: inline;
+  }
+
+
+  /* =======================================================
+     MENU
+     ======================================================= */
+
+  .character-menu nav {
+    padding-top: 95px;
+  }
+}
+
+/* =========================================================
+   CHARACTER DETAIL — MOBILE 420px
+   FINAL FIGMA MATCH
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  /* =======================================================
+     SCREEN
+     FIGMA: 420 × 972
+     ======================================================= */
+
+  .character-screen[data-screen="detail"] {
+    position: relative !important;
+
+    width: 420px !important;
+    max-width: 100% !important;
+
+    height: 972px !important;
+    min-height: 972px !important;
+
+    margin: 0 auto !important;
+
+    overflow: hidden !important;
+
+    background: #0c0b0e !important;
+  }
+
+
+  .character-screen[data-screen="detail"] .character-detail {
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    width: 420px !important;
+    height: 972px !important;
+    min-height: 972px !important;
+
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    overflow: hidden !important;
+
+    background: #0c0b0e !important;
+
+    pointer-events: auto !important;
+  }
+
+
+  /* =======================================================
+     HEADER
+     ======================================================= */
+
+  .character-detail .character-header {
+    position: absolute !important;
+
+    z-index: 100 !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 420px !important;
+    height: 84px !important;
+
+    margin: 0 !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     EMBLEM
+
+     FIGMA:
+     x = 54
+     y = 16
+     48 × 48
+     ======================================================= */
+
+  .character-detail .character-emblem {
+    position: absolute !important;
+
+    top: 16px !important;
+    left: 54px !important;
+
+    width: 48px !important;
+    height: 48px !important;
+
+    margin: 0 !important;
+
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     BURGER
+
+     FIGMA:
+     x = 336
+     y = 28
+     24 × 24
+     ======================================================= */
+
+  .character-detail .character-burger {
+    position: absolute !important;
+
+    top: 28px !important;
+    left: 336px !important;
+
+    display: flex !important;
+
+    width: 24px !important;
+    height: 24px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    flex-direction: column !important;
+    justify-content: space-between !important;
+
+    border: 0 !important;
+
+    background: transparent !important;
+
+    transform: none !important;
+  }
+
+
+  .character-detail .character-burger span {
+    display: block !important;
+
+    width: 24px !important;
+    height: 4px !important;
+
+    margin: 0 !important;
+
+    border-radius: 2px !important;
+
+    background: #eafc52 !important;
+  }
+
+
+  /* =======================================================
+     COPY WRAPPER
+
+     ВАЖНО:
+     НЕ создаём stacking context.
+
+     Благодаря этому:
+     TITLE      z-index 1
+     SAMURAI    z-index 5
+     CONTENT    z-index 20
+     ======================================================= */
+
+  .character-detail .character-copy {
+    position: absolute !important;
+
+    z-index: auto !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    width: 420px !important;
+    height: 972px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    opacity: 1 !important;
+
+    transform: none !important;
+    filter: none !important;
+
+    isolation: auto !important;
+  }
+
+
+  /* =======================================================
+     CHARACTER NAME
+
+     SHINOBI / KATANA / SHOGUN / SAMURAI / RONIN
+
+     FIGMA:
+     x = 84
+     y = 116
+     253 × 69
+
+     Orbitron Bold 55
+
+     В Figma intrinsic line-height:
+     ≈ 68.97px
+
+     TITLE ОБЯЗАТЕЛЬНО ЗА ПЕРСОНАЖЕМ.
+     ======================================================= */
+
+  .character-detail .character-copy h1 {
+    position: absolute !important;
+
+    z-index: 1 !important;
+
+    top: 116px !important;
+    left: 84px !important;
+
+    display: block !important;
+
+    width: 253px !important;
+    height: 69px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: visible !important;
+
+    color: #ffffff !important;
+
+    font-family: 'Orbitron', sans-serif !important;
+
+    font-size: 55px !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+
+    /*
+      ВАЖНО:
+      раньше здесь было 55px.
+
+      В Figma реальная высота строки Orbitron
+      при этом размере ≈ 68.97px.
+    */
+    line-height: 68.97px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+    text-transform: uppercase !important;
+
+    white-space: nowrap !important;
+
+    opacity: 1 !important;
+
+    transform: none !important;
+
+    pointer-events: none !important;
+  }
+
+
+/* =======================================================
+   SAMURAI — FIGMA SIZE, WITHOUT RIGHT ARM CROP
+   ======================================================= */
+
+.character-detail .detail-samurai {
+  position: absolute !important;
+
+  z-index: 5 !important;
+
+  top: 146px !important;
+  left: 26.61px !important;
+
+  right: auto !important;
+  bottom: auto !important;
+
+  display: block !important;
+
+  /*
+    Figma frame остаётся на своём месте.
+  */
+  width: 343.78px !important;
+  height: 394px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  /*
+    ВАЖНО:
+    больше не режем картинку границами frame.
+  */
+  overflow: visible !important;
+
+  border: 0 !important;
+  background: none !important;
+
+  transform: none !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =======================================================
+   REAL SAMURAI PNG
+
+   Высота остаётся ровно 394px.
+   Пропорции PNG сохраняются.
+
+   При такой высоте реальная ширина изображения
+   получается около 403px.
+
+   Поэтому рука справа больше НЕ режется.
+   ======================================================= */
+
+.character-detail .detail-samurai::before {
+  content: '' !important;
+
+  position: absolute !important;
+
+  z-index: 1 !important;
+
+  top: 0 !important;
+
+  /*
+    Центрируем более широкое изображение
+    относительно Figma-frame.
+  */
+  left: 50% !important;
+
+  display: block !important;
+
+  width: 403px !important;
+  height: 394px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background-image:
+    url('assets/images/characters/samurai.png') !important;
+
+  background-repeat: no-repeat !important;
+  background-position: center top !important;
+  background-size: 403px 394px !important;
+
+  transform: translateX(-50%) !important;
+
+  pointer-events: none !important;
+}
+
+
+.character-detail .detail-samurai::after {
+  content: none !important;
+  display: none !important;
+}
+
+
+  /* =======================================================
+     DESCRIPTION
+
+     FIGMA:
+     x = 60
+     y = 563
+     282 × 42
+
+     Raleway Regular 12
+     ======================================================= */
+
+  .character-detail .character-copy > p {
+    position: absolute !important;
+
+    z-index: 20 !important;
+
+    top: 563px !important;
+    left: 60px !important;
+
+    width: 282px !important;
+    height: 42px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+
+    font-family: 'Raleway', sans-serif !important;
+
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+
+    line-height: 12px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: left !important;
+
+    white-space: normal !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     FEATURES
+
+     FIGMA:
+     y = 627
+
+     CARD 1 x = 60
+     CARD 2 x = 164.49
+     CARD 3 x = 268.99
+     ======================================================= */
+
+  .character-detail .character-features {
+    position: absolute !important;
+
+    z-index: 20 !important;
+
+    top: 627px !important;
+    left: 60px !important;
+
+    display: grid !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    grid-template-columns:
+      91.01px
+      91.01px
+      91.01px !important;
+
+    column-gap: 13.48px !important;
+    row-gap: 0 !important;
+
+    transform: none !important;
+  }
+
+
+  .character-detail .character-features article {
+    position: relative !important;
+
+    display: block !important;
+
+    width: 91.01px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    text-align: center !important;
+  }
+
+
+  /* =======================================================
+     FEATURE CARD
+
+     FIGMA:
+     91.01 × 81.56
+
+     Radius = 14.92
+     Background = #1B1B1B
+     ======================================================= */
+
+  .character-detail .character-features i {
+    position: relative !important;
+
+    display: block !important;
+
+    width: 91.01px !important;
+    height: 81.56px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+
+    border-radius: 14.92px !important;
+
+    background: #1b1b1b !important;
+
+    box-shadow:
+      0 4.48px 18.4px
+      rgba(0, 0, 0, 0.77) !important;
+  }
+
+
+  /* =======================================================
+     YELLOW DOT
+
+     FIGMA:
+     18.4 × 18.4
+     #EAFC52
+     ======================================================= */
+
+  .character-detail .character-features i::after {
+    content: '' !important;
+
+    position: absolute !important;
+
+    top: 50% !important;
+    left: 50% !important;
+
+    display: block !important;
+
+    width: 18.4px !important;
+    height: 18.4px !important;
+
+    margin: 0 !important;
+
+    border: 0 !important;
+
+    border-radius: 50% !important;
+
+    background: #eafc52 !important;
+
+    transform:
+      translate(-50%, -50%) !important;
+  }
+
+
+  /* =======================================================
+     CHARACTERISTIC TEXT
+
+     FIGMA:
+     y = 718
+     85 × 13
+     Raleway Regular 11
+     ======================================================= */
+
+  .character-detail .character-features span {
+    display: block !important;
+
+    width: 91.01px !important;
+    height: 13px !important;
+
+    margin: 9.44px 0 0 !important;
+    padding: 0 !important;
+
+    color: #ffffff !important;
+
+    font-family: 'Raleway', sans-serif !important;
+
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+
+    line-height: 13px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+    text-transform: lowercase !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =======================================================
+     REGISTRATION
+
+     FIGMA:
+     x = 88
+     y = 772
+     243 × 64.23
+     radius = 20
+     ======================================================= */
+
+  .character-detail .character-cta {
+    position: absolute !important;
+
+    z-index: 20 !important;
+
+    top: 772px !important;
+    left: 88px !important;
+
+    display: grid !important;
+
+    width: 243px !important;
+    height: 64.23px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    place-items: center !important;
+
+    border: 0 !important;
+
+    border-radius: 20px !important;
+
+    color: #000000 !important;
+
+    background: #eafc52 !important;
+
+    font-family: 'Raleway', sans-serif !important;
+
+    font-size: 16.55px !important;
+    font-weight: 700 !important;
+
+    line-height: 19.43px !important;
+
+    text-align: center !important;
+
+    transform: none !important;
+  }
+
+
+  .character-detail .character-cta:hover {
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     LABELS
+     ======================================================= */
+
+  .character-detail .desktop-label {
+    display: none !important;
+  }
+
+
+  .character-detail .mobile-label {
+    display: inline !important;
+  }
+
+}
+
+
+/* =======================================================
+   SAMURAI — MOBILE INTRO
+   FIGMA EXACT
+
+   Figma:
+   x = 55
+   y = 119
+   width = 309
+   height = 353
+   ======================================================= */
+
+.intro-screen .intro-samurai {
+  position: absolute !important;
+
+  z-index: 1 !important;
+
+  top: 119px !important;
+  left: 55px !important;
+
+  right: auto !important;
+  bottom: auto !important;
+
+  display: block !important;
+
+  width: 309px !important;
+  height: 353px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  overflow: visible !important;
+
+  border: 0 !important;
+
+  background-image:
+    url('assets/images/characters/samurai.png') !important;
+
+  background-repeat: no-repeat !important;
+
+  /*
+    В Figma сам слой изображения:
+    309 × 353.
+
+    Поэтому здесь НЕ auto 353px.
+    Именно auto делал персонажа слишком широким.
+  */
+  background-size: 309px 353px !important;
+
+  background-position: left top !important;
+
+  transform: none !important;
+
+  pointer-events: none !important;
+}
+
+
+/* никаких дополнительных копий изображения */
+
+.intro-screen .intro-samurai::before,
+.intro-screen .intro-samurai::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+
+  /* =======================================================
+     YELLOW BUTTON
+
+     FIGMA:
+     x = 115
+     y = 296
+     43 × 43
+     ======================================================= */
+
+  .intro-screen .intro-toggle,
+  .intro-screen .intro-toggle.is-active {
+    position: absolute !important;
+
+    z-index: 10 !important;
+
+    top: 296px !important;
+    left: 115px !important;
+
+    display: grid !important;
+
+    width: 43px !important;
+    height: 43px !important;
+
+    min-width: 43px !important;
+    min-height: 43px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    place-items: center !important;
+
+    border: 0 !important;
+    border-radius: 50% !important;
+
+    background: #ebfc56 !important;
+
+    box-shadow:
+      inset 0 1.62px 1.62px
+      rgba(255, 255, 255, 0.42) !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+  /* =======================================================
+     BLACK ARROW INSIDE YELLOW BUTTON
+     ======================================================= */
+
+  .intro-screen .intro-toggle i,
+  .intro-screen .intro-toggle.is-active i {
+    position: relative !important;
+
+    display: block !important;
+
+    width: 21.5px !important;
+    height: 21.5px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+
+    background: transparent !important;
+
+    transform: none !important;
+  }
+
+
+  .intro-screen .intro-toggle i::before,
+  .intro-screen .intro-toggle.is-active i::before {
+    content: '' !important;
+
+    position: absolute !important;
+
+    top: 4px !important;
+    left: 1px !important;
+
+    display: block !important;
+
+    width: 20px !important;
+    height: 14px !important;
+
+    background: #050505 !important;
+
+    clip-path:
+      polygon(
+        50% 0,
+        100% 100%,
+        0 100%
+      ) !important;
+  }
+
+
+  /* сбрасываем старый triangle через border */
+
+  .intro-screen .intro-toggle i,
+  .intro-screen .intro-toggle.is-active i {
+    border-right: 0 !important;
+    border-bottom: 0 !important;
+    border-left: 0 !important;
+  }
+
+
+  /* =======================================================
+     BOTTOM BUTTON
+
+     FIGMA:
+     x = 145
+     y = 529
+     width = 129
+     height = 53.36
+     radius = 20.26
+     #3F3F3F
+     ======================================================= */
+
+  .intro-screen .intro-enter,
+  .intro-screen .intro-toggle.is-active + .intro-enter {
+    position: absolute !important;
+
+    z-index: 10 !important;
+
+    top: 529px !important;
+    left: 145px !important;
+
+    right: auto !important;
+    bottom: auto !important;
+
+    display: grid !important;
+
+    width: 129px !important;
+    height: 53.36px !important;
+
+    min-width: 129px !important;
+    min-height: 53.36px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    place-items: center !important;
+
+    border: 0 !important;
+    border-radius: 20.26px !important;
+
+    background: #3f3f3f !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+  /* =======================================================
+     WHITE CIRCLE
+     FIGMA: 35.8 × 35.8
+     ======================================================= */
+
+  .intro-screen .intro-enter i {
+    position: relative !important;
+
+    display: block !important;
+
+    width: 35.8px !important;
+    height: 35.8px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 2px solid #ffffff !important;
+    border-radius: 50% !important;
+
+    background: transparent !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     WHITE CHEVRON DOWN
+     ======================================================= */
+
+  .intro-screen .intro-enter i::before {
+    content: '' !important;
+
+    position: absolute !important;
+
+    top: 9px !important;
+    left: 50% !important;
+
+    display: block !important;
+
+    width: 11px !important;
+    height: 11px !important;
+
+    border-right: 2px solid #ffffff !important;
+    border-bottom: 2px solid #ffffff !important;
+
+    transform:
+      translateX(-50%)
+      rotate(45deg) !important;
+  }
+
+
+  .intro-screen .intro-enter i::after {
+    content: none !important;
+    display: none !important;
+  }
+
+
+  .intro-screen .intro-enter:hover,
+  .intro-screen .intro-enter:focus,
+  .intro-screen .intro-toggle:hover,
+  .intro-screen .intro-toggle:focus {
+    transform: none !important;
+  }
+
+/* =========================================================
+   CHARACTER INTRO — MOBILE 420px
+   FINAL FIGMA 420 × 613
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  /* =======================================================
+     SCREEN
+     FIGMA: 420 × 613
+     ======================================================= */
+
+  .character-screen[data-screen="intro"] {
+    position: relative !important;
+
+    width: 420px !important;
+    max-width: 100% !important;
+
+    height: 613px !important;
+    min-height: 613px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+
+    background: #0c0b0e !important;
+  }
+
+
+  .character-screen[data-screen="intro"] .intro-screen {
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    display: block !important;
+
+    width: 420px !important;
+    height: 613px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+
+    background: #0c0b0e !important;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    transform: none !important;
+
+    pointer-events: auto !important;
+  }
+
+
+  /* =======================================================
+     HEADER
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-header,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen:has(.intro-toggle.is-active)
+  .character-header {
+
+    position: absolute !important;
+
+    z-index: 50 !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    display: block !important;
+
+    width: 420px !important;
+    height: 84px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     CANDLESTORM LOGO
+
+     FIGMA:
+     x = 60
+     y = 28.22
+     110 × 23.8
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .candlestorm-logo {
+
+    position: absolute !important;
+
+    z-index: 2 !important;
+
+    top: 28.22px !important;
+    left: 60px !important;
+
+    display: block !important;
+
+    width: 110px !important;
+    height: 23.8px !important;
+
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background:
+      url('assets/logos/candlestorm.png')
+      center / contain
+      no-repeat !important;
+
+    transform: none !important;
+  }
+
+
+  /* личного кабинета на intro mobile нет */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-account {
+
+    display: none !important;
+  }
+
+
+  /* =======================================================
+     BURGER
+
+     FIGMA:
+     x = 336
+     y = 28
+     24 × 24
+
+     Используем уже существующий PNG.
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-burger {
+
+    position: absolute !important;
+
+    z-index: 3 !important;
+
+    top: 28px !important;
+    left: 336px !important;
+
+    display: block !important;
+
+    width: 24px !important;
+    height: 24px !important;
+
+    min-width: 24px !important;
+    min-height: 24px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+
+    background:
+      transparent
+      url('assets/icons/menu-icon.png')
+      center / 24px 24px
+      no-repeat !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-burger span {
+
+    display: none !important;
+  }
+
+
+/* =======================================================
+   SAMURAI — DESKTOP
+   EXACT FIGMA IMAGE FILL
+
+   FIGMA:
+   x = 600
+   y = 123
+   width = 641
+   height = 734
+
+   Figma image mode: FILL
+   ======================================================= */
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-samurai {
+  position: absolute !important;
+
+  z-index: 2 !important;
+
+  top: 123px !important;
+  left: 600px !important;
+
+  right: auto !important;
+  bottom: auto !important;
+
+  display: block !important;
+
+  width: 641px !important;
+  height: 734px !important;
+
+  min-width: 641px !important;
+  min-height: 734px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  /*
+    В Figma сам слой 641 × 734.
+    Всё, что выходит за его границы,
+    должно обрезаться.
+  */
+  overflow: hidden !important;
+
+  border: 0 !important;
+
+  background-color: transparent !important;
+
+  background-image:
+    url('assets/images/characters/samurai.png') !important;
+
+  background-repeat: no-repeat !important;
+
+  /*
+    ГЛАВНОЕ.
+
+    В Figma у pngwing 6 стоит IMAGE → FILL.
+    CSS-эквивалент FILL — cover.
+
+    Поэтому исходный PNG сохраняет
+    свои настоящие пропорции и НЕ сжимается.
+  */
+  background-size: cover !important;
+
+  /*
+    Figma центрирует изображение
+    внутри своего frame.
+  */
+  background-position:
+    center center !important;
+
+  transform: none !important;
+
+  /*
+    Самурай не должен перехватывать
+    клики по жёлтой кнопке.
+  */
+  pointer-events: none !important;
+}
+
+
+/* =======================================================
+   УБИРАЕМ ЛЮБЫЕ СТАРЫЕ КОПИИ САМУРАЯ
+   ======================================================= */
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-samurai::before,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-samurai::after {
+  content: none !important;
+
+  display: none !important;
+
+  width: 0 !important;
+  height: 0 !important;
+
+  background: none !important;
+}
+
+
+  /* =======================================================
+     YELLOW BUTTON
+
+     FIGMA:
+     x = 115
+     y = 296
+     43 × 43
+
+     Color: #EBFC56
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle.is-active {
+
+    position: absolute !important;
+
+    z-index: 20 !important;
+
+    top: 296px !important;
+    left: 115px !important;
+
+    display: block !important;
+
+    width: 43px !important;
+    height: 43px !important;
+
+    min-width: 43px !important;
+    min-height: 43px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 50% !important;
+
+    background: #ebfc56 !important;
+
+    box-shadow:
+      inset 0 1.62px 1.62px
+      rgba(255, 255, 255, 0.42) !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+/* =======================================================
+   BLACK ARROW — EXACT FIGMA
+
+   Yellow circle:
+   x = 115
+   y = 296
+   43 × 43
+
+   Arrow:
+   21.5 × 21.5
+
+   Экспортированный PNG УЖЕ имеет
+   правильную ориентацию.
+   ======================================================= */
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle i,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle.is-active i {
+  position: absolute !important;
+
+  top: 50% !important;
+  left: 50% !important;
+
+  display: block !important;
+
+  width: 21.5px !important;
+  height: 21.5px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: 0 !important;
+
+  background:
+    transparent
+    url('assets/icons/intro-toggle-arrow.png')
+    center / 21.5px 21.5px
+    no-repeat !important;
+
+  /*
+    НИКАКОГО ROTATE.
+    Поворот уже находится внутри
+    экспортированного изображения.
+  */
+  transform:
+    translate(-50%, -50%) !important;
+
+  transform-origin:
+    center center !important;
+
+  pointer-events: none !important;
+}
+
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle i::before,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle i::after,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle.is-active i::before,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle.is-active i::after {
+  content: none !important;
+  display: none !important;
+}
+
+
+  /* =======================================================
+     BOTTOM BUTTON
+
+     FIGMA:
+     x = 145
+     y = 529
+     129 × 53.36
+     radius = 20.26
+     background #3F3F3F
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle.is-active + .intro-enter {
+
+    position: absolute !important;
+
+    z-index: 20 !important;
+
+    top: 529px !important;
+    left: 145px !important;
+
+    right: auto !important;
+    bottom: auto !important;
+
+    display: grid !important;
+
+    width: 129px !important;
+    height: 53.36px !important;
+
+    min-width: 129px !important;
+    min-height: 53.36px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    place-items: center !important;
+
+    border: 0 !important;
+    border-radius: 20.26px !important;
+
+    background: #3f3f3f !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+  /* =======================================================
+     WHITE CIRCLE
+
+     FIGMA:
+     35.8 × 35.8
+
+     Центр:
+     x = 191.60
+     y = 537.78
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter i {
+
+    position: relative !important;
+
+    display: block !important;
+
+    width: 35.8px !important;
+    height: 35.8px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 2px solid #ffffff !important;
+    border-radius: 50% !important;
+
+    background: transparent !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     WHITE DOWN CHEVRON
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter i::before {
+
+    content: '' !important;
+
+    position: absolute !important;
+
+    top: 8px !important;
+    left: 50% !important;
+
+    display: block !important;
+
+    width: 11px !important;
+    height: 11px !important;
+
+    border: 0 !important;
+
+    border-right:
+      2px solid #ffffff !important;
+
+    border-bottom:
+      2px solid #ffffff !important;
+
+    background: transparent !important;
+
+    transform:
+      translateX(-50%)
+      rotate(45deg) !important;
+  }
+
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter i::after {
+
+    content: none !important;
+    display: none !important;
+  }
+
+
+  /* =======================================================
+     REMOVE HOVER MOVEMENT
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle:hover,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle:focus,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter:hover,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter:focus {
+
+    transform: none !important;
+  }
+
+}
+
+/* =========================================================
+   CHARACTER PAGE — LAPTOP ADAPTATION
+   FIGMA DESKTOP 1920px -> 1200–1919px
+
+   1440 / 1920 = 0.75
+   ========================================================= */
+
+@media (min-width: 1200px) and (max-width: 1919px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  /*
+    ВАЖНО:
+
+    Desktop-макеты персонажей в Figma:
+    1920 × 1033.
+
+    Не уменьшаем отдельные элементы.
+    Сначала восстанавливаем настоящий холст 1920 × 1033,
+    затем масштабируем ВЕСЬ экран пропорционально.
+  */
+
+  .character-screen {
+    width: 1920px !important;
+    max-width: none !important;
+
+    height: 1033px !important;
+    min-height: 1033px !important;
+
+    margin: 0 !important;
+
+    overflow: hidden !important;
+
+    /*
+      fallback для 1440px
+    */
+    zoom: 0.75;
+
+    /*
+      автоматический коэффициент:
+      1440px -> .75
+      1366px -> .711
+      1600px -> .833
+    */
+    zoom: calc(100vw / 1920px);
+  }
+
+
+  /* =======================================================
+     INTRO SCREEN
+     Возвращаем точную desktop-геометрию Figma
+     ======================================================= */
+
+  .intro-screen,
+  .character-detail {
+    width: 1920px !important;
+    height: 1033px !important;
+  }
+
+
+  /*
+    INTRO SAMURAI
+
+    FIGMA desktop:
+    x = 600
+    y = 123
+    641 × 734
+  */
+
+  .intro-screen .intro-samurai {
+    top: 123px !important;
+    left: 600px !important;
+
+    right: auto !important;
+    bottom: auto !important;
+
+    width: 641px !important;
+    height: 734px !important;
+
+    background-image:
+      url('assets/images/characters/samurai.png') !important;
+
+    background-repeat: no-repeat !important;
+    background-position: top center !important;
+
+    /*
+      Desktop Figma использует именно
+      frame 641 × 734.
+    */
+    background-size: 641px 734px !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     INTRO — ACTIVE YELLOW BUTTON
+
+     FIGMA desktop active:
+     x = 663
+     y = 482
+     106 × 106
+     ======================================================= */
+
+  .intro-screen .intro-toggle.is-active {
+    top: 482px !important;
+    left: 663px !important;
+
+    width: 106px !important;
+    height: 106px !important;
+  }
+
+
+  /*
+    Неактивная маленькая кнопка desktop:
+    x = 540
+    y = 622
+    39 × 39
+  */
+
+  .intro-screen .intro-toggle:not(.is-active) {
+    top: 622px !important;
+    left: 540px !important;
+
+    width: 39px !important;
+    height: 39px !important;
+  }
+
+
+  /* =======================================================
+     INTRO BOTTOM BUTTON
+     FIGMA desktop
+     ======================================================= */
+
+  .intro-screen .intro-enter {
+    left: 50% !important;
+
+    width: 191px !important;
+    height: 79px !important;
+
+    transform: translateX(-50%) !important;
+  }
+
+
+  .intro-screen .intro-toggle:not(.is-active) + .intro-enter {
+    top: 901px !important;
+    bottom: auto !important;
+  }
+
+
+  .intro-screen .intro-toggle.is-active + .intro-enter {
+    top: 917px !important;
+    bottom: auto !important;
+  }
+
+
+  /* =======================================================
+     DETAIL SCREEN
+     ======================================================= */
+
+  /*
+    COPY desktop Figma:
+    x = 380
+    y = 176
+  */
+
+  .character-detail .character-copy {
+    top: 176px !important;
+    left: 380px !important;
+
+    width: 660px !important;
+
+    transform: none !important;
+  }
+
+
+  /*
+    TITLE
+
+    Desktop:
+    Orbitron 100px
+  */
+
+  .character-detail .character-copy h1 {
+    margin: 0 !important;
+
+    font-size: 100px !important;
+    font-weight: 500 !important;
+    line-height: 142px !important;
+
+    text-align: left !important;
+  }
+
+
+  /*
+    DESCRIPTION
+  */
+
+  .character-detail .character-copy > p {
+    position: static !important;
+
+    width: 601px !important;
+
+    margin: 18px 0 76px !important;
+
+    font-size: 22px !important;
+    line-height: 1.23 !important;
+  }
+
+
+  /* =======================================================
+     DETAIL SAMURAI
+
+     FIGMA:
+     x ≈ 840
+     y = 78
+     977 × 1120
+
+     Не растягиваем изображение.
+     ======================================================= */
+
+  .character-detail .detail-samurai {
+    top: 78px !important;
+    left: 840px !important;
+
+    right: auto !important;
+    bottom: auto !important;
+
+    width: 977px !important;
+    height: 1120px !important;
+
+    overflow: visible !important;
+
+    background-image:
+      url('assets/images/characters/samurai.png') !important;
+
+    background-repeat: no-repeat !important;
+    background-position: top center !important;
+    background-size: 977px auto !important;
+
+    transform: none !important;
+  }
+
+
+  /*
+    Убираем mobile pseudo-image,
+    если он был создан предыдущими фиксами.
+  */
+
+  .character-detail .detail-samurai::before,
+  .character-detail .detail-samurai::after {
+    content: none !important;
+    display: none !important;
+  }
+
+
+  /* =======================================================
+     FEATURES DESKTOP
+     ======================================================= */
+
+  .character-detail .character-features {
+    position: static !important;
+
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(3, 183px) !important;
+
+    gap: 47px !important;
+
+    transform: none !important;
+  }
+
+
+  .character-detail .character-features i {
+    width: 183px !important;
+    height: 164px !important;
+
+    border-radius: 20px !important;
+  }
+
+
+  .character-detail .character-features i::after {
+    width: 37px !important;
+    height: 37px !important;
+  }
+
+
+  .character-detail .character-features span {
+    margin-top: 12px !important;
+
+    font-size: 18px !important;
+  }
+
+
+  /* =======================================================
+     DETAIL CTA
+     ======================================================= */
+
+  .character-detail .character-cta {
+    position: static !important;
+
+    width: 367px !important;
+    height: 97px !important;
+
+    margin-top: 57px !important;
+
+    border-radius: 30px !important;
+
+    font-size: 25px !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     DESKTOP HEADER
+     ======================================================= */
+
+  .character-detail .character-header,
+  .intro-screen .character-header {
+    width: 1160px !important;
+
+    left: 50% !important;
+
+    transform: translateX(-50%) !important;
+  }
+}
+
+/* =========================================================
+   CHARACTER INTRO — DESKTOP
+   FINAL FIGMA MATCH
+   FIGMA BASE: 1920 × 1033
+   ========================================================= */
+
+@media (min-width: 768px) {
+
+  /* =======================================================
+     SCREEN
+     ======================================================= */
+
+  .character-screen[data-screen="intro"] {
+    position: relative !important;
+
+    width: 1920px !important;
+    max-width: none !important;
+
+    height: 1033px !important;
+    min-height: 1033px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+
+    background: #0c0b0e !important;
+
+    /*
+      1440 / 1920 = 0.75
+      Поэтому на 1440px получаем точный масштаб
+      desktop-макета.
+    */
+    zoom: calc(100vw / 1920px);
+  }
+
+
+  .character-screen[data-screen="intro"] .intro-screen {
+    position: absolute !important;
+
+    inset: 0 !important;
+
+    width: 1920px !important;
+    height: 1033px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+
+    background: #0c0b0e !important;
+
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     HEADER
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-header,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen:has(.intro-toggle.is-active)
+  .character-header {
+    position: absolute !important;
+
+    z-index: 50 !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    display: block !important;
+
+    width: 1920px !important;
+    height: 126px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     CANDLESTORM LOGO
+
+     FIGMA:
+     x = 380
+     y = 54
+     183.12 × 39.62
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .candlestorm-logo {
+    position: absolute !important;
+
+    z-index: 51 !important;
+
+    top: 54px !important;
+    left: 380px !important;
+
+    display: block !important;
+
+    width: 183.12px !important;
+    height: 39.62px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background-image:
+      url('assets/logos/candlestorm.png') !important;
+
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     PERSONAL CABINET
+
+     FIGMA:
+     x = 1241
+     y = 56
+     225.58 × 40.79
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-account {
+    position: absolute !important;
+
+    z-index: 51 !important;
+
+    top: 56px !important;
+    left: 1241px !important;
+
+    display: grid !important;
+
+    width: 225.58px !important;
+    height: 40.79px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    place-items: center !important;
+
+    border: .83px solid #eafc52 !important;
+    border-radius: 41.62px !important;
+
+    color: #eafc52 !important;
+    background: transparent !important;
+
+    font-family: 'Inter', Arial, sans-serif !important;
+
+    font-size: 18.31px !important;
+    font-weight: 600 !important;
+    font-style: normal !important;
+
+    line-height: 22px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    transform: none !important;
+  }
+
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-account:hover,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-account:focus {
+    color: #eafc52 !important;
+    background: transparent !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     BURGER
+
+     FIGMA:
+     x = 1498
+     y = 56
+     42 × 42
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-burger {
+    position: absolute !important;
+
+    z-index: 60 !important;
+
+    top: 56px !important;
+    left: 1498px !important;
+
+    display: block !important;
+
+    width: 42px !important;
+    height: 42px !important;
+
+    min-width: 42px !important;
+    min-height: 42px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+
+    background-color: transparent !important;
+
+    background-image:
+      url('assets/icons/menu-icon.png') !important;
+
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: 42px 42px !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .character-burger span {
+    display: none !important;
+  }
+
+
+/* =======================================================
+   SAMURAI — DESKTOP
+   FIGMA POSITION + NATURAL PNG PROPORTIONS
+
+   FIGMA FRAME:
+   x = 600
+   y = 123
+   641 × 734
+
+   PNG:
+   977 × 955
+
+   ВАЖНО:
+   frame остаётся 641 × 734,
+   но само изображение не сжимаем
+   и НЕ обрезаем по правой руке.
+   ======================================================= */
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-samurai {
+  position: absolute !important;
+
+  z-index: 2 !important;
+
+  top: 123px !important;
+  left: 600px !important;
+
+  right: auto !important;
+  bottom: auto !important;
+
+  display: block !important;
+
+  /* координатная область из Figma */
+  width: 641px !important;
+  height: 734px !important;
+
+  min-width: 641px !important;
+  min-height: 734px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  /*
+    КЛЮЧЕВО:
+    разрешаем настоящему PNG выйти
+    за границы 641px.
+  */
+  overflow: visible !important;
+
+  border: 0 !important;
+
+  background: none !important;
+
+  transform: none !important;
+
+  pointer-events: none !important;
+}
+
+
+/* =======================================================
+   REAL PNG
+
+   977 / 955 × 734 = примерно 750.91px
+
+   То есть правильный PNG при высоте 734px
+   должен иметь ширину около 751px.
+
+   Центр оставляем тем же,
+   поэтому туловище НЕ сдвигается,
+   просто перестаёт обрезаться рука.
+   ======================================================= */
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-samurai::before {
+  content: '' !important;
+
+  position: absolute !important;
+
+  z-index: 1 !important;
+
+  top: 0 !important;
+  left: 50% !important;
+
+  display: block !important;
+
+  width: 750.91px !important;
+  height: 734px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background-image:
+    url('assets/images/characters/samurai.png') !important;
+
+  background-repeat: no-repeat !important;
+
+  background-position:
+    center top !important;
+
+  background-size:
+    750.91px 734px !important;
+
+  transform:
+    translateX(-50%) !important;
+
+  transform-origin:
+    center top !important;
+
+  pointer-events: none !important;
+}
+
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-samurai::after {
+  content: none !important;
+
+  display: none !important;
+
+  background: none !important;
+}
+
+
+  /* =======================================================
+     YELLOW BUTTON
+
+     FIGMA:
+     x = 663
+     y = 482
+     106 × 106
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle.is-active {
+    position: absolute !important;
+
+    z-index: 10 !important;
+
+    top: 482px !important;
+    left: 663px !important;
+
+    display: block !important;
+
+    width: 106px !important;
+    height: 106px !important;
+
+    min-width: 106px !important;
+    min-height: 106px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 50% !important;
+
+    background: #ebfc56 !important;
+
+    box-shadow:
+      inset 0 4px 4px
+      rgba(255, 255, 255, .42) !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+/* =======================================================
+   BLACK ARROW — DESKTOP
+   SMOOTH VECTOR VERSION
+
+   В Figma слой стрелки:
+   53 × 53
+
+   Исходный PNG у нас всего 22 × 22,
+   поэтому при увеличении до 53px он
+   неизбежно становится пиксельным.
+
+   На desktop повторяем его форму CSS-вектором.
+   Никакого rotate — стрелка смотрит ВВЕРХ.
+   ======================================================= */
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle i,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle.is-active i {
+  position: absolute !important;
+
+  z-index: 2 !important;
+
+  top: 26px !important;
+  left: 26px !important;
+
+  display: block !important;
+
+  width: 53px !important;
+  height: 53px !important;
+
+  min-width: 53px !important;
+  min-height: 53px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: 0 !important;
+
+  background: transparent !important;
+
+  transform: none !important;
+
+  pointer-events: none !important;
+}
+
+
+/*
+  Повторяем силуэт твоего
+  intro-toggle-arrow.png,
+  но теперь он векторный и гладкий.
+*/
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle i::before,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle.is-active i::before {
+  content: '' !important;
+
+  position: absolute !important;
+
+  top: 0 !important;
+  left: 0 !important;
+
+  display: block !important;
+
+  width: 53px !important;
+  height: 53px !important;
+
+  background: #050505 !important;
+
+  /*
+    Стрелка направлена ВВЕРХ.
+
+    Форма повторяет твой PNG:
+    острый верх + вырез снизу.
+  */
+  clip-path:
+    polygon(
+      50% 18%,
+      100% 77%,
+      68% 68%,
+      59% 64%,
+      41% 64%,
+      32% 68%,
+      0% 77%
+    ) !important;
+
+  transform: none !important;
+}
+
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle i::after,
+
+.character-screen[data-screen="intro"]
+.intro-screen .intro-toggle.is-active i::after {
+  content: none !important;
+
+  display: none !important;
+}
+
+
+  /* =======================================================
+     BOTTOM BUTTON
+
+     FIGMA:
+     x = 865
+     y = 917
+     width = 191
+     height = 79
+     radius = 30
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle.is-active + .intro-enter {
+    position: absolute !important;
+
+    z-index: 10 !important;
+
+    top: 917px !important;
+    left: 865px !important;
+
+    right: auto !important;
+    bottom: auto !important;
+
+    display: block !important;
+
+    width: 191px !important;
+    height: 79px !important;
+
+    min-width: 191px !important;
+    min-height: 79px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+    border-radius: 30px !important;
+
+    background: #3f3f3f !important;
+
+    transform: none !important;
+
+    cursor: pointer !important;
+  }
+
+
+  /* =======================================================
+     WHITE SCROLL ARROW
+
+     FIGMA:
+     x = 934
+     y = 930
+     53 × 53
+
+     FILE:
+     assets/icons/scroll-arrow.png
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter i {
+    position: absolute !important;
+
+    z-index: 2 !important;
+
+    top: 13px !important;
+    left: 69px !important;
+
+    display: block !important;
+
+    width: 53px !important;
+    height: 53px !important;
+
+    min-width: 53px !important;
+    min-height: 53px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: 0 !important;
+
+    background-color: transparent !important;
+
+    background-image:
+      url('assets/icons/scroll-arrow.png') !important;
+
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: 53px 53px !important;
+
+    transform: none !important;
+
+    image-rendering: auto !important;
+
+    pointer-events: none !important;
+  }
+
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter i::before,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter i::after {
+    content: none !important;
+
+    display: none !important;
+
+    border: 0 !important;
+
+    background: none !important;
+  }
+
+
+  /* =======================================================
+     NO HOVER MOVEMENT
+     ======================================================= */
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter:hover,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter:focus,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-enter:active,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle:hover,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle:focus,
+
+  .character-screen[data-screen="intro"]
+  .intro-screen .intro-toggle:active {
+    transform: none !important;
+  }
+
+}

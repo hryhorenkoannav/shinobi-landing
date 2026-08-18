@@ -1,0 +1,10426 @@
+:root {
+  --ink: #0c0b0e;
+  --panel: #171717;
+  --card: #1d1c1f;
+  --acid: #ebfc56;
+  --acid-2: #eafc52;
+  --white: #fff;
+  --muted: #c3c3c3;
+  --container: 1160px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #202020;
+}
+
+body {
+  margin: 0;
+  color: var(--white);
+  background: #202020;
+  font-family: 'Raleway', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  color: inherit;
+  font: inherit;
+}
+
+.page-shell {
+  width: min(100%, 1920px);
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+  width: var(--container);
+  height: 100%;
+  margin: 0 auto;
+}
+
+.asset-slot {
+  background: transparent;
+}
+
+.brand-mark,
+.samurai-slot,
+.audience-icon,
+.backtest-slot,
+.affiliate-icon {
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.brand-mark {
+  background-image: url('assets/logos/shinobi-emblem.png');
+  background-size: contain;
+}
+
+.samurai-slot {
+  background-image: url('assets/images/characters/samurai.png');
+  background-position: top center;
+  background-size: 100% auto;
+}
+
+.audience-icon--newbie {
+  background-image: url('assets/icons/audience-newbie.png');
+  background-size: contain;
+}
+
+.audience-icon--professional {
+  background-image: url('assets/icons/audience-professional.png');
+  background-size: contain;
+}
+
+
+.mobile-only {
+  display: none;
+}
+
+.section-title {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 1.254;
+  text-transform: uppercase;
+}
+
+mark {
+  padding: 0 .08em;
+  color: #050505;
+  background: var(--acid);
+}
+
+
+/* =========================================================
+   COMMON CTA
+   ========================================================= */
+
+.cta {
+  display: grid;
+  width: 367px;
+  height: 97px;
+  place-items: center;
+  border-radius: 30px;
+  color: #000;
+  background: var(--acid);
+  font-size: 25px;
+  font-weight: 700;
+  transition:
+    transform .2s ease,
+    filter .2s ease;
+}
+
+.cta:hover {
+  filter: brightness(1.04);
+  transform: translateY(-2px);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  margin: 0;
+  padding: 0 30px;
+  border-radius: 30px;
+  color: var(--acid);
+  background: #1b1b1b;
+  box-shadow: 0 4px 15px #000;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+
+  display: block;
+
+  width: 37px;
+  height: 37px;
+
+  border: 0;
+  border-radius: 0;
+
+  background-image: url('assets/icons/scroll-arrow.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 37px 37px;
+
+  transform: translateX(-50%);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero {
+  height: 792px;
+  background: var(--ink);
+}
+
+.header {
+  display: flex;
+  height: 126px;
+  align-items: center;
+}
+
+.brand-mark {
+  width: 62px;
+  height: 62px;
+  margin-right: 95px;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 73px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.desktop-nav a {
+  color: #fff;
+}
+
+.desktop-nav a.is-active {
+  color: var(--acid-2);
+}
+
+.account-link {
+  display: grid;
+  width: 245px;
+  height: 49px;
+  margin-left: auto;
+  place-items: center;
+  border: 1px solid var(--acid-2);
+  border-radius: 30px;
+  color: var(--acid-2);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.account-link:hover,
+.account-link:focus-visible {
+  color: #000;
+  background: var(--acid);
+  outline: 0;
+}
+
+.burger {
+  display: none;
+}
+
+.hero__content {
+  padding-top: 48px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: 'Raleway', sans-serif;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.174;
+  text-transform: uppercase;
+}
+
+.hero h1 span {
+  color: var(--acid-2);
+  font-family: 'Orbitron', sans-serif;
+}
+
+.hero__subtitle {
+  margin: 55px 0 28px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.174;
+}
+
+.hero .cta {
+  margin: 51px auto 0;
+}
+
+
+/* =========================================================
+   DECISION
+   ========================================================= */
+
+.decision {
+  height: 724px;
+  background: var(--ink);
+}
+
+.decision__container {
+  padding-top: 42px;
+  text-align: center;
+}
+
+.decision__heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.decision__heading h2 {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 75px;
+  line-height: 1.254;
+  text-transform: uppercase;
+}
+
+.decision__heading span {
+  padding: 11px 24px;
+  border-radius: 20px;
+  color: #000;
+  background: #fff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.decision__grid {
+  display: grid;
+  margin-top: 55px;
+  grid-template-columns: 1fr 1fr;
+  gap: 195px;
+}
+
+.decision article p {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.decision article i {
+  display: block;
+  width: 31px;
+  height: 31px;
+  margin: 20px auto 42px;
+  border-right: 3px solid var(--acid);
+  border-bottom: 3px solid var(--acid);
+  transform: rotate(45deg);
+}
+
+.decision article strong {
+  display: inline-block;
+  padding: 14px 27px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #1d1c1f, #0e0e10);
+  box-shadow: 0 4px 15px #000;
+  font-size: 40px;
+  line-height: 1.174;
+}
+
+.decision .cta {
+  width: 367px;
+  margin: 38px auto 0;
+}
+
+.decision .scroll-cue {
+  bottom: 24px;
+}
+
+
+/* =========================================================
+   ABOUT
+   ========================================================= */
+
+.about {
+  height: 924px;
+  background: var(--ink);
+}
+
+.samurai-slot {
+  position: absolute;
+  top: 37px;
+  left: -306px;
+  width: 914px;
+  height: 1047px;
+}
+
+.about .samurai-slot {
+  z-index: 2;
+}
+
+.partner-badge {
+  position: absolute;
+  z-index: 1;
+  top: 48px;
+  left: 390px;
+  width: 165px;
+  height: 165px;
+  background:
+    url('assets/images/partner-binance.png')
+    center / contain no-repeat;
+  font-size: 0;
+  line-height: 0;
+}
+
+.partner-badge b {
+  display: none;
+}
+
+.about__copy {
+  position: absolute;
+  z-index: 3;
+  top: 175px;
+  right: 0;
+  width: 640px;
+}
+
+.about__copy h2 {
+  margin: 0 0 50px;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 90px;
+  line-height: 1.254;
+}
+
+.arrow-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 20px;
+  line-height: 1.174;
+}
+
+.arrow-list li {
+  position: relative;
+  margin: 0 0 31px;
+  padding-right: 55px;
+  text-align: right;
+}
+
+.arrow-list li::before {
+  content: '';
+  position: absolute;
+  top: .55em;
+  right: 0;
+  width: 38px;
+  border-top: 2px solid #888;
+}
+
+.arrow-list li::after {
+  content: '';
+  position: absolute;
+  top: calc(.55em - 5px);
+  right: 28px;
+  width: 10px;
+  height: 10px;
+  border-bottom: 2px solid #888;
+  border-left: 2px solid #888;
+  transform: rotate(45deg);
+}
+
+.mobile-separator {
+  display: none;
+}
+
+.about .scroll-cue {
+  z-index: 4;
+  bottom: 31px;
+}
+
+@media (min-width: 1200px) {
+  .partner-badge {
+    top: 0;
+    left: 242px;
+    width: 412px;
+    height: 412px;
+  }
+
+  .about .scroll-cue {
+    top: 887px;
+    bottom: auto;
+    left: calc(50% + 18.5px);
+    width: 37px;
+    height: 37px;
+    border-width: 1px;
+  }
+
+  .about__copy {
+    top: 0;
+    right: auto;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .about__copy h2 {
+    position: absolute;
+    top: 225px;
+    left: 700px;
+    margin: 0;
+  }
+
+  .arrow-list {
+    position: absolute;
+    inset: 0;
+    font-weight: 600;
+  }
+
+  .arrow-list li {
+    position: absolute;
+    right: 55px;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+  }
+
+  .arrow-list li:nth-child(1) {
+    top: 371px;
+    width: 396px;
+    font-weight: 500;
+  }
+
+  .arrow-list li:nth-child(2) {
+    top: 460px;
+    width: 449px;
+  }
+
+  .arrow-list li:nth-child(3) {
+    top: 562px;
+    width: 493px;
+  }
+
+  .arrow-list li:nth-child(4) {
+    top: 674px;
+    width: 400px;
+  }
+
+  .arrow-list li::before {
+    top: 50%;
+    right: auto;
+    left: calc(100% + 36px);
+    width: 47px;
+  }
+
+  .arrow-list li::after {
+    top: calc(50% - 5px);
+    right: auto;
+    left: calc(100% + 36px);
+  }
+}
+
+
+/* =========================================================
+   HOW
+   ========================================================= */
+
+.how {
+  height: 910px;
+  background: var(--ink);
+}
+
+.how__container {
+  padding-top: 128px;
+}
+
+.how .section-title {
+  margin-left: 0;
+}
+
+.steps {
+  position: relative;
+  display: grid;
+  margin-top: 123px;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.steps__line {
+  position: absolute;
+  top: -1px;
+  left: calc((100vw - 1920px) / -2 - 380px);
+  width: 1920px;
+  border-top: 1px solid #737373;
+}
+
+.step {
+  position: relative;
+  height: 245px;
+  padding: 25px 15px 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: center;
+}
+
+.step::before {
+  content: '';
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  display: none;
+  width: 32px;
+  height: 32px;
+  background: #fff;
+  transform: translateX(-50%);
+}
+
+.step span {
+  display: block;
+  color: rgba(255, 255, 255, .31);
+  font-family: 'Orbitron', sans-serif;
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 1.254;
+}
+
+.step p {
+  visibility: hidden;
+  margin: 3px auto 0;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.174;
+}
+
+.step.is-active::before {
+  display: block;
+}
+
+.step.is-active span {
+  color: var(--acid);
+}
+
+.step.is-active p {
+  visibility: visible;
+}
+
+.how .scroll-cue {
+  bottom: 120px;
+}
+
+.word-ribbon {
+  position: absolute;
+  right: -700px;
+  bottom: -12px;
+  width: 2500px;
+  color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 100px;
+  font-weight: 500;
+  line-height: 1;
+  -webkit-text-stroke: 1px #343339;
+  transform: rotate(-4deg);
+  white-space: nowrap;
+}
+
+@media (min-width: 1200px) {
+  .how::before {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    inset: auto 0 0;
+    height: 216px;
+    background: #171717;
+    clip-path: polygon(0 63%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .how__container {
+    z-index: 1;
+    padding-top: 0;
+  }
+
+  .how .section-title {
+    position: absolute;
+    top: 133px;
+    left: 0;
+    width: 775px;
+    height: 94px;
+    white-space: nowrap;
+  }
+
+  .how .section-title mark {
+    padding: 2px 6px;
+  }
+
+  .steps {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 1160px;
+    height: 100%;
+    margin: 0;
+  }
+
+  .steps__line {
+    top: 360px;
+    left: -388px;
+    width: 1928px;
+  }
+
+  .step {
+    position: absolute;
+    top: 340px;
+    display: block;
+    width: 232px;
+    height: 284px;
+    padding: 0;
+  }
+
+  .step:nth-of-type(1) {
+    left: -41px;
+  }
+
+  .step:nth-of-type(2) {
+    left: 212.5px;
+  }
+
+  .step:nth-of-type(3) {
+    left: 476px;
+  }
+
+  .step:nth-of-type(4) {
+    left: 743.5px;
+  }
+
+  .step:nth-of-type(5) {
+    left: 983.5px;
+  }
+
+  .step::before {
+    top: 0;
+  }
+
+  .step span {
+    position: absolute;
+    top: 32px;
+    left: 0;
+    width: 100%;
+    height: 94px;
+    line-height: 94.05px;
+  }
+
+  .step p {
+    position: absolute;
+    top: 126px;
+    left: 0;
+    width: 232px;
+    margin: 0;
+    line-height: 29.35px;
+  }
+
+  /* Длинный текст только у шага 3 */
+.step[data-step="2"] p {
+  top: 126px;
+  left: -44px;
+
+  width: 320px;
+
+  margin: 0;
+
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 25.828px;
+
+  text-align: center;
+}
+
+  .how .scroll-cue {
+    top: 675px;
+    bottom: auto;
+    width: 37px;
+    height: 37px;
+    border-width: 1px;
+  }
+
+  .word-ribbon {
+    top: 716px;
+    right: auto;
+    bottom: auto;
+    left: -1027px;
+    width: 2904px;
+    line-height: 1.254;
+    transform: rotate(-3.867deg);
+  }
+}
+
+
+/* =========================================================
+   MONEY
+   ========================================================= */
+
+.money {
+  height: 480px;
+  background: var(--panel);
+}
+
+.money__container {
+  display: grid;
+  padding-top: 90px;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 190px 97px;
+  text-align: center;
+}
+
+.money em {
+  color: #faff00;
+  font-size: 30px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 9px;
+}
+
+.money h2 {
+  margin: 30px 0 0;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 75px;
+  line-height: 1.254;
+}
+
+.money .cta {
+  grid-column: 1 / 3;
+  justify-self: center;
+}
+
+.money .scroll-cue {
+  bottom: 18px;
+}
+
+@media (min-width: 1200px) {
+  .money__container {
+    display: block;
+    padding-top: 0;
+    text-align: left;
+  }
+
+  .money__container > div {
+    position: absolute;
+    inset: 0;
+  }
+
+  .money em,
+  .money h2 {
+    position: absolute;
+    display: block;
+    margin: 0;
+  }
+
+  .money em {
+    height: 35px;
+    line-height: 35.22px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .money em::after {
+    content: '';
+    position: absolute;
+    top: 37px;
+    height: 2px;
+    background: #faff00;
+  }
+
+  .money__container > div:nth-child(1) em {
+    top: 105px;
+    left: -32px;
+    width: 171px;
+  }
+
+  .money__container > div:nth-child(1) em::after {
+    left: 10px;
+    width: 141px;
+  }
+
+  .money__container > div:nth-child(1) h2 {
+    top: 167px;
+    left: 84px;
+    width: 309px;
+    height: 94px;
+  }
+
+  .money__container > div:nth-child(2) em {
+    top: 105px;
+    left: 671px;
+    width: 61px;
+  }
+
+  .money__container > div:nth-child(2) em::after {
+    left: -10px;
+    width: 77px;
+  }
+
+  .money__container > div:nth-child(2) h2 {
+    top: 167px;
+    left: 725px;
+    width: 376px;
+    height: 94px;
+  }
+
+  .money .cta {
+    position: absolute;
+    top: 321px;
+    left: 396px;
+    margin: 0;
+  }
+
+  .money .scroll-cue {
+    top: 431px;
+    bottom: auto;
+    left: calc(50% - .5px);
+    width: 37px;
+    height: 37px;
+    border-width: 1px;
+  }
+}
+
+
+/* =========================================================
+   FEATURES
+   ========================================================= */
+
+.features {
+  height: 972px;
+  background: var(--panel);
+}
+
+.features__container {
+  padding-top: 102px;
+}
+
+.features .section-title {
+  font-size: 75px;
+}
+
+.features .pill {
+  min-height: 52px;
+  margin-top: 35px;
+  padding: 0 22px;
+  font-size: 25px;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.feature-grid {
+  display: grid;
+  width: 1920px;
+  margin-top: 72px;
+  margin-left: -380px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.feature-grid div {
+  position: relative;
+  display: grid;
+  min-height: 137px;
+  place-items: center;
+  padding: 25px 30px 14px;
+  border-right: 1px solid #343339;
+  border-bottom: 1px solid #343339;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, .55);
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.feature-grid div::before {
+  content: '';
+  position: absolute;
+  top: 19px;
+  left: 50%;
+  width: 15px;
+  height: 15px;
+  border: 2px solid var(--acid);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 3px var(--panel),
+    inset 0 0 0 6px var(--acid);
+  transform: translateX(-50%);
+}
+
+.features .scroll-cue {
+  bottom: 25px;
+}
+
+@media (min-width: 1200px) {
+  .features__container {
+    padding-top: 0;
+  }
+
+  .features .section-title {
+    position: absolute;
+    top: 148px;
+    left: 0;
+    width: 846px;
+    height: 94px;
+    font-size: 75px;
+    line-height: 94.05px;
+    white-space: nowrap;
+  }
+
+  .features .pill {
+    position: absolute;
+    top: 256px;
+    left: 0;
+    width: 329px;
+    height: 52px;
+    min-height: 52px;
+    margin: 0;
+    padding: 0 12px;
+    font-size: 25px;
+    line-height: 29.35px;
+    white-space: nowrap;
+  }
+
+  .feature-grid {
+    position: absolute;
+    top: 0;
+    left: -380px;
+    display: block;
+    width: 1920px;
+    height: 972px;
+    margin: 0;
+    isolation: isolate;
+  }
+
+  .feature-grid::before,
+  .feature-grid::after {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .feature-grid::before {
+    background:
+      linear-gradient(#161618, #161618) 0 349px / 100% 158px no-repeat,
+      linear-gradient(#161618, #161618) 0 540px / 100% 158px no-repeat,
+      linear-gradient(#161618, #161618) 0 731px / 100% 158px no-repeat;
+    filter: drop-shadow(0 4px 28px rgba(0, 0, 0, .52));
+  }
+
+  .feature-grid::after {
+    background:
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        636px 377px / 1px 112px no-repeat,
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        1025px 377px / 1px 112px no-repeat,
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        1333px 377px / 1px 112px no-repeat,
+
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        636px 566px / 1px 112px no-repeat,
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        1025px 566px / 1px 112px no-repeat,
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        1333px 569px / 1px 112px no-repeat,
+
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        679px 754px / 1px 112px no-repeat,
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        1010px 754px / 1px 112px no-repeat,
+      linear-gradient(to bottom, transparent, #fff 52%, transparent)
+        1338px 754px / 1px 112px no-repeat;
+    opacity: .45;
+  }
+
+  .feature-grid div {
+    position: absolute;
+    z-index: 1;
+    display: grid;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 25.828px;
+  }
+
+  .feature-grid div::before {
+    top: -25px;
+    left: 50%;
+    width: 25px;
+    height: 25px;
+    border: 2px solid var(--acid);
+    border-radius: 50%;
+    background:
+      radial-gradient(
+        circle,
+        var(--acid) 0 7.5px,
+        transparent 8px
+      );
+    box-shadow: none;
+    transform: translateX(-50%);
+  }
+
+  .feature-grid div:nth-child(1) {
+    top: 407px;
+    left: 380px;
+    width: 228px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(2) {
+    top: 407px;
+    left: 679px;
+    width: 301px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(3) {
+    top: 407px;
+    left: 1051px;
+    width: 243px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(4) {
+    top: 412px;
+    left: 1348px;
+    width: 210px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(5) {
+    top: 602px;
+    left: 388px;
+    width: 212px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(6) {
+    top: 602px;
+    left: 708px;
+    width: 243px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(7) {
+    top: 602px;
+    left: 1085px;
+    width: 176px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(8) {
+    top: 601px;
+    left: 1333px;
+    width: 239px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(9) {
+    top: 782px;
+    left: 367px;
+    width: 254px;
+    height: 78px;
+  }
+
+  .feature-grid div:nth-child(10) {
+    top: 787px;
+    left: 708px;
+    width: 243px;
+    height: 78px;
+  }
+
+  .feature-grid div:nth-child(11) {
+    top: 787px;
+    left: 1057px;
+    width: 234px;
+    height: 78px;
+  }
+
+  .feature-grid div:nth-child(12) {
+    top: 782px;
+    left: 1338px;
+    width: 243px;
+    height: 52px;
+  }
+
+  .feature-grid div:nth-child(4)::before {
+    top: -30px;
+  }
+
+  .feature-grid div:nth-child(n+5):nth-child(-n+7)::before {
+    top: -33px;
+  }
+
+  .feature-grid div:nth-child(8)::before {
+    top: -32px;
+  }
+
+  .feature-grid div:nth-child(9)::before,
+  .feature-grid div:nth-child(12)::before {
+    top: -35px;
+  }
+
+  .feature-grid div:nth-child(10)::before,
+  .feature-grid div:nth-child(11)::before {
+    top: -40px;
+  }
+
+  .features .scroll-cue {
+    top: 925px;
+    bottom: auto;
+    left: 578.5px;
+    width: 37px;
+    height: 37px;
+    border-width: 1px;
+  }
+}
+
+
+/* =========================================================
+   MARKET
+   ========================================================= */
+
+.market {
+  height: 645px;
+  background: var(--panel);
+}
+
+.market__container {
+  padding-top: 70px;
+}
+
+.market h2 {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 68px;
+  line-height: 1.254;
+  text-transform: uppercase;
+}
+
+.market h2 span {
+  color: var(--acid);
+}
+
+.market__top,
+.market__middle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.market__top {
+  padding-bottom: 44px;
+  border-bottom: 1px solid #737373;
+}
+
+.market__top p {
+  margin: 0;
+  color: #888;
+  font-size: 23px;
+  text-align: right;
+}
+
+.market__top b {
+  color: #fff;
+}
+
+.market__middle {
+  padding-top: 55px;
+}
+
+.market__middle p {
+  margin: 0;
+  font-size: 22px;
+}
+
+.market__middle h2 {
+  padding-bottom: 25px;
+  border-bottom: 1px solid #737373;
+  font-size: 70px;
+}
+
+.market__bottom {
+  display: flex;
+  width: 775px;
+  margin: 42px auto 0;
+  align-items: center;
+  gap: 40px;
+}
+
+.market__bottom i {
+  width: 490px;
+  border-top: 3px solid #737373;
+}
+
+.market__bottom i::after {
+  content: '';
+  display: block;
+  width: 17px;
+  height: 17px;
+  margin: -10px 0 0 auto;
+  border-top: 3px solid #737373;
+  border-right: 3px solid #737373;
+  transform: rotate(45deg);
+}
+
+.star-cta {
+  display: grid;
+  width: 170px;
+  aspect-ratio: 209 / 184;
+  place-items: center;
+  color: #000;
+  background:
+    transparent
+    url('assets/images/star-1.png')
+    center / 100% 100% no-repeat;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.market .scroll-cue {
+  bottom: 14px;
+}
+
+@media (min-width: 1200px) {
+  .market__container {
+    width: 1160px;
+    max-width: none;
+    padding-top: 0;
+  }
+
+  .market__top,
+  .market__middle {
+    position: static;
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .market__top h2 {
+    position: absolute;
+    top: 81px;
+    left: calc(50% - 581px);
+    width: 640px;
+    height: 85px;
+    font-size: 68px;
+    line-height: 85.272px;
+    white-space: nowrap;
+  }
+
+  .market__top p {
+    position: absolute;
+    top: 103px;
+    left: 665px;
+    width: 496px;
+    height: 52px;
+    font-size: 22px;
+    line-height: 1.174;
+  }
+
+  .market__top::after {
+    content: '';
+    position: absolute;
+    top: 190px;
+    left: -1px;
+    width: 716px;
+    border-top: 1px solid #737373;
+  }
+
+  .market__middle p {
+    position: absolute;
+    top: 270px;
+    left: -1px;
+    width: 388px;
+    height: 52px;
+    font-size: 22px;
+    line-height: 1.174;
+  }
+
+  .market__middle h2 {
+    position: absolute;
+    top: 252px;
+    left: 537px;
+    width: 624px;
+    height: 88px;
+    padding: 0;
+    border: 0;
+    font-size: 70px;
+    white-space: nowrap;
+  }
+
+  .market__middle::after {
+    content: '';
+    position: absolute;
+    top: 367px;
+    left: 376px;
+    width: 784px;
+    border-top: 1px solid #737373;
+  }
+
+  .market__bottom {
+    position: static;
+    display: block;
+    width: auto;
+    margin: 0;
+  }
+
+  .market__bottom i {
+    position: absolute;
+    top: 513px;
+    left: 149px;
+    width: 381px;
+    border-top-width: 3px;
+  }
+
+  .market__bottom i::after {
+    width: 15px;
+    height: 15px;
+    margin-top: -9px;
+  }
+
+  .market .star-cta {
+    position: absolute;
+    top: 421px;
+    left: 584px;
+    width: 209px;
+    height: 184px;
+    margin: 0;
+  }
+
+  .market .scroll-cue {
+    top: 586px;
+    bottom: auto;
+    left: 579.5px;
+    width: 37px;
+    height: 37px;
+    border-width: 1px;
+  }
+}
+
+
+/* =========================================================
+   AUDIENCE
+   ========================================================= */
+
+.audience {
+  height: 839px;
+  background: var(--ink);
+}
+
+.audience__container {
+  padding-top: 73px;
+}
+
+.audience .section-title {
+  text-align: center;
+}
+
+.audience__grid {
+  display: grid;
+  margin-top: 68px;
+  grid-template-columns: repeat(2, 440px);
+  justify-content: center;
+  gap: 165px;
+}
+
+.audience article {
+  height: 420px;
+  padding: 33px 46px;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  background:
+    radial-gradient(
+      circle at 50% 105%,
+      rgba(255, 255, 255, .06),
+      transparent 55%
+    );
+  text-align: center;
+}
+
+.audience-icon {
+  width: 129px;
+  height: 129px;
+  margin: 0 auto;
+}
+
+.audience h3 {
+  margin: 20px 0 42px;
+  color: var(--acid);
+  font-size: 35px;
+  font-weight: 600;
+}
+
+.audience p {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.174;
+}
+
+.audience .scroll-cue {
+  bottom: 38px;
+}
+
+
+/* =========================================================
+   TRUTH
+   DESKTOP FIGMA: 1920 x 1347
+   ========================================================= */
+
+.truth {
+  position: relative;
+
+  width: 100%;
+  height: 1347px;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+/* =========================================================
+   Нижняя область
+   Figma:
+   top: 756
+   width: 1920
+   height: 591
+   color: #171717
+   ========================================================= */
+
+.truth::before {
+  content: '';
+
+  position: absolute;
+  z-index: 0;
+
+  top: 756px;
+  left: 0;
+
+  width: 100%;
+  height: 591px;
+
+  background: #171717;
+}
+
+
+.truth__container {
+  position: relative;
+  z-index: 1;
+
+  width: 1160px;
+  height: 1347px;
+
+  margin: 0 auto;
+  padding: 0;
+
+  text-align: left;
+}
+
+
+.truth__promise-mobile {
+  display: none;
+}
+
+
+.truth__arc {
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   DESKTOP
+   ========================================================= */
+
+@media (min-width: 1200px) {
+
+
+  /* =======================================================
+     КАЖЕТСЯ, ЧТО ВСЕ ИДЕАЛЬНО...
+
+     Figma:
+     x: 380
+     y: 87
+     782 x 63
+     Orbitron Medium 50
+     ======================================================= */
+
+  .truth__eyebrow {
+    position: absolute;
+
+    top: 87px;
+    left: 0;
+
+    width: 782px;
+    height: 63px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 62.7px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     НО ЧТО НЕ ТАК?
+
+     Figma:
+     x: 1077
+     y: 153
+     387 x 59
+
+     относительно container:
+     left = 1077 - 380 = 697
+     ======================================================= */
+
+  .truth__question {
+    position: absolute;
+
+    top: 153px;
+    left: 697px;
+
+    display: block;
+
+    width: 387px;
+    height: 59px;
+
+    margin: 0;
+
+    color: #ebfc56;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 58.7px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     SHINOBI
+
+     Figma:
+     x: 808
+     y: 205
+     656 x 179
+     Orbitron Bold 142.608688
+     ======================================================= */
+
+  .truth__title {
+    position: absolute;
+
+    top: 205px;
+    left: 428px;
+
+    width: 656px;
+    height: 179px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 142.608688px;
+    font-weight: 700;
+    line-height: 178.831284px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     ОПИСАНИЕ
+
+     Figma:
+     x: 380
+     y: 439
+     1178 x 80
+     Raleway Medium 26
+     line-height: 40.404
+     ======================================================= */
+
+  .truth__copy {
+    position: absolute;
+
+    top: 439px;
+    left: 0;
+
+    width: 1178px;
+    height: 80px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 40.404px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+  }
+
+
+  .truth__copy i {
+    color: #888888;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    font-style: italic;
+  }
+
+
+  /* =======================================================
+     "но мы работаем над этим"
+
+     Figma background:
+     x: 829
+     y: 485
+     368 x 36
+
+     Text:
+     x: 847
+     y: 485
+     332 x 29
+     ======================================================= */
+
+  .truth__pill {
+    position: absolute;
+
+    top: 485px;
+    left: 449px;
+
+    display: block;
+
+    width: 368px;
+    height: 36px;
+
+    margin: 0;
+    padding: 0 18px;
+
+    overflow: hidden;
+
+    border: 0;
+    border-radius: 20px;
+
+    color: #ebfc56;
+
+    background:
+      linear-gradient(
+        180deg,
+        #1b1b1b 0%,
+        rgba(27, 27, 27, 0) 100%
+      );
+
+    box-shadow:
+      0 4px 15px #000000;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 29.35px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     ЦЕНТРАЛЬНЫЙ КРУГ
+
+     inner:
+     x: 808
+     y: 639
+     303 x 303
+     border 2px white
+
+     outer:
+     x: 781
+     y: 612
+     358 x 358
+     #171717
+     ======================================================= */
+
+  .result-orbit {
+    position: absolute;
+    z-index: 5;
+
+    top: 639px;
+    left: 428px;
+
+    display: block;
+
+    width: 303px;
+    height: 303px;
+
+    margin: 0;
+
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+
+    background: #171717;
+
+    isolation: isolate;
+  }
+
+
+  .result-orbit::before {
+    content: '';
+
+    position: absolute;
+    z-index: -1;
+
+    top: 50%;
+    left: 50%;
+
+    width: 358px;
+    height: 358px;
+
+    border-radius: 50%;
+
+    background: #171717;
+
+    transform:
+      translate(-50%, -50%);
+  }
+
+
+  /* =======================================================
+     для нас главное
+
+     Figma:
+     x: 857
+     y: 740
+     206 x 40
+     ======================================================= */
+
+  .result-orbit span {
+    position: absolute;
+
+    top: 99px;
+    left: 47px;
+
+    display: block;
+
+    width: 206px;
+    height: 40px;
+
+    color: #888888;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 40.404px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     РЕЗУЛЬТАТ
+
+     Figma:
+     x: 861
+     y: 780
+     197 x 54
+     Raleway Bold 35
+     ======================================================= */
+
+  .result-orbit strong {
+    position: absolute;
+
+    top: 139px;
+    left: 51px;
+
+    display: block;
+
+    width: 197px;
+    height: 54px;
+
+    color: #ffffff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 54.39px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     ЖЕЛТАЯ ДУГА
+
+     Figma:
+     x: 675
+     y: 756
+     569 x 259
+     stroke: 4px
+
+     ВАЖНО:
+     это НЕ одноцветная жёлтая линия.
+
+     Stroke gradient:
+     сверху transparent
+     вниз #EBFC56
+     opacity 27%
+     ======================================================= */
+
+  .truth__arc {
+    position: absolute;
+    z-index: 2;
+
+    top: 756px;
+    left: 295px;
+
+    display: block;
+
+    width: 569px;
+    height: 259px;
+
+    overflow: visible;
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 569 259'%3E%3Cdefs%3E%3ClinearGradient id='g' gradientUnits='userSpaceOnUse' x1='0' y1='0' x2='0' y2='259'%3E%3Cstop offset='0' stop-color='%23EBFC56' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23EBFC56' stop-opacity='.27'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M2 2 A282.5 255 0 0 0 567 2' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3C/svg%3E");
+  }
+
+
+  .truth__arc::before,
+  .truth__arc::after {
+    content: none;
+    display: none;
+  }
+
+
+  /* =======================================================
+     PROFIT
+
+     Figma:
+     x: 490
+     y: 1032
+     941 x 47
+     ======================================================= */
+
+  .truth__promise {
+    position: absolute;
+    z-index: 4;
+
+    top: 1032px;
+    left: 110px;
+
+    width: 941px;
+    height: 47px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    line-height: 40.404px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  .truth__promise b {
+    font-family: 'Raleway', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 40.404px;
+  }
+
+
+  /* =======================================================
+     РЕГИСТРАЦИЯ
+
+     Figma:
+     x: 781
+     y: 1114
+     367 x 97
+     radius 30
+     ======================================================= */
+
+  .truth__cta {
+    position: absolute;
+    z-index: 4;
+
+    top: 1114px;
+    left: 401px;
+
+    display: grid;
+
+    width: 367px;
+    height: 97px;
+
+    margin: 0;
+
+    place-items: center;
+
+    border-radius: 30px;
+
+    color: #000000;
+    background: #ebfc56;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 29.35px;
+
+    text-align: center;
+  }
+
+
+  /*
+   * Убираем hover-сдвиг только у этой кнопки,
+   * чтобы в pixel-perfect проверке координаты
+   * всегда оставались одинаковыми.
+   */
+
+  .truth__cta:hover {
+    transform: none;
+  }
+
+
+  /* =======================================================
+     OUTLINE SHINOBI
+
+     Figma:
+     whole text box:
+     x: -414
+     y: 1246
+     width: 2902
+     height: 125
+
+     Поэтому внутри container:
+     -414 - 380 = -794
+     ======================================================= */
+
+  .truth__ribbon {
+    position: absolute;
+    z-index: 1;
+
+    top: 1246px;
+    right: auto;
+    bottom: auto;
+    left: -794px;
+
+    display: block;
+
+    width: 2902px;
+    height: 125px;
+
+    margin: 0;
+
+    overflow: visible;
+
+    color: transparent;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 100px;
+    font-weight: 500;
+    line-height: 125.4px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+
+    -webkit-text-stroke:
+      1px rgba(136, 136, 136, .32);
+
+    transform: none;
+
+    pointer-events: none;
+  }
+
+  /* =======================================================
+     TRUTH — FINAL POSITION FIX
+     ======================================================= */
+
+
+  /* КАЖЕТСЯ, ЧТО ВСЕ ИДЕАЛЬНО... */
+  .truth__eyebrow {
+    top: 87px;
+    left: 0;
+
+    /*
+     * У Orbitron в браузере фактическая строка
+     * получается чуть шире Figma.
+     */
+    transform: scaleX(.955);
+    transform-origin: left top;
+  }
+
+
+  /* НО ЧТО НЕ ТАК? */
+  .truth__question {
+    top: 153px;
+    left: 697px;
+
+    /*
+     * Правый край должен закончиться
+     * на той же вертикали, что и I в SHINOBI.
+     */
+    transform: scaleX(.985);
+    transform-origin: left top;
+  }
+
+
+  /* SHINOBI */
+  .truth__title {
+    top: 205px;
+    left: 428px;
+
+    width: 656px;
+    height: 179px;
+
+    /*
+     * НЕ растягиваем.
+     * В Figma:
+     * left 808px
+     * right 1464px
+     */
+    transform: none;
+  }
+
+
+  /* =======================================================
+     ЦЕНТРАЛЬНЫЙ КРУГ
+     ======================================================= */
+
+  .result-orbit {
+    position: absolute;
+    z-index: 5;
+
+    top: 639px;
+    left: 428px;
+
+    display: block;
+
+    width: 303px;
+    height: 303px;
+
+    margin: 0;
+
+    /*
+     * Сам border отключаем.
+     * Белое кольцо ниже сделаем через ::after,
+     * чтобы никакой старый стиль его не перебивал.
+     */
+    border: 0 !important;
+    border-radius: 50%;
+
+    background: #171717 !important;
+
+    isolation: isolate;
+  }
+
+
+  /* Внешний темный круг 358x358 */
+  .result-orbit::before {
+    content: '';
+
+    position: absolute;
+    z-index: -1;
+
+    top: 50%;
+    left: 50%;
+
+    display: block;
+
+    width: 358px;
+    height: 358px;
+
+    border-radius: 50%;
+
+    background: #171717;
+
+    transform: translate(-50%, -50%);
+  }
+
+
+  /* =======================================================
+     БЕЛОЕ КОЛЬЦО 303x303
+     Отдельным слоем поверх круга
+     ======================================================= */
+
+  .result-orbit::after {
+    content: '';
+
+    position: absolute;
+    z-index: 20;
+
+    inset: 0;
+
+    display: block;
+
+    box-sizing: border-box;
+
+    width: 303px;
+    height: 303px;
+
+    border: 2px solid #ffffff !important;
+    border-radius: 50%;
+
+    background: transparent;
+
+    pointer-events: none;
+  }
+
+
+  /* для нас главное */
+  .result-orbit span {
+    position: absolute;
+    z-index: 21;
+
+    top: 99px;
+    left: 47px;
+
+    display: block;
+
+    width: 206px;
+    height: 40px;
+
+    color: #888888;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 40.404px;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  /* РЕЗУЛЬТАТ */
+  .result-orbit strong {
+    position: absolute;
+    z-index: 21;
+
+    top: 139px;
+    left: 51px;
+
+    display: block;
+
+    width: 197px;
+    height: 54px;
+
+    color: #ffffff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 54.39px;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+}
+
+
+/* =========================================================
+   BACKTESTS
+   FIGMA DESKTOP: 1920 x 976
+   ========================================================= */
+
+.backtests {
+  position: relative;
+
+  width: 100%;
+  height: 976px;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.backtests__container {
+  position: relative;
+
+  width: 1160px;
+  height: 976px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+/* =========================================================
+   TITLE
+
+   FIGMA:
+   page x = 380
+   y = 125
+   width = 993
+   height = 94
+   ========================================================= */
+
+.backtests__title {
+  position: absolute;
+  z-index: 10;
+
+  top: 125px;
+  left: 0;
+
+  width: 993px;
+  height: 94px;
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 94px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   SLIDER
+   занимает всю ширину страницы
+   ========================================================= */
+
+.backtests-slider {
+  position: absolute;
+
+  top: 0;
+  left: -380px;
+
+  width: 1920px;
+  height: 976px;
+
+  overflow: hidden;
+
+  touch-action: pan-y;
+}
+
+
+.backtests-track {
+  position: relative;
+
+  width: 1920px;
+  height: 976px;
+}
+
+
+/* =========================================================
+   SLIDES
+   ========================================================= */
+
+.backtest-slide {
+  position: absolute;
+
+  top: 361px;
+
+  overflow: hidden;
+
+  opacity: 0;
+
+  transition:
+    left .65s cubic-bezier(.22, .61, .36, 1),
+    top .65s cubic-bezier(.22, .61, .36, 1),
+    width .65s cubic-bezier(.22, .61, .36, 1),
+    height .65s cubic-bezier(.22, .61, .36, 1),
+    opacity .4s ease,
+    transform .65s cubic-bezier(.22, .61, .36, 1);
+
+  pointer-events: none;
+}
+
+
+.backtest-slide img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: fill;
+
+  user-select: none;
+
+  -webkit-user-drag: none;
+}
+
+
+/* =========================================================
+   LEFT
+
+   FIGMA:
+   x = -235
+   y = 361
+   694 x 363
+   ========================================================= */
+
+.backtest-slide.is-left {
+  z-index: 2;
+
+  top: 361px;
+  left: -235px;
+
+  width: 694px;
+  height: 363px;
+
+  opacity: 1;
+
+  transform: none;
+}
+
+
+/* =========================================================
+   CENTER
+
+   FIGMA:
+   x = 539
+   y = 321
+   841 x 443
+   ========================================================= */
+
+.backtest-slide.is-center {
+  z-index: 4;
+
+  top: 321px;
+  left: 539px;
+
+  width: 841px;
+  height: 443px;
+
+  opacity: 1;
+
+  transform: none;
+}
+
+
+/* =========================================================
+   RIGHT
+
+   FIGMA:
+   x = 1460
+   y = 361
+   693 x 363
+   ========================================================= */
+
+.backtest-slide.is-right {
+  z-index: 2;
+
+  top: 361px;
+  left: 1460px;
+
+  width: 693px;
+  height: 363px;
+
+  opacity: 1;
+
+  transform: none;
+}
+
+
+/* Всё остальное пока находится за пределами сцены */
+
+.backtest-slide.is-hidden-left {
+  z-index: 1;
+
+  top: 361px;
+  left: -1000px;
+
+  width: 694px;
+  height: 363px;
+
+  opacity: 0;
+}
+
+
+.backtest-slide.is-hidden-right {
+  z-index: 1;
+
+  top: 361px;
+  left: 2200px;
+
+  width: 694px;
+  height: 363px;
+
+  opacity: 0;
+}
+
+
+/* =========================================================
+   SCROLL CUE
+
+   FIGMA:
+   37 x 37
+   page left = 941
+   top = 803
+   ========================================================= */
+
+.backtests__scroll {
+  position: absolute;
+  z-index: 10;
+
+  top: 803px;
+  bottom: auto;
+  left: 580px;
+
+  display: block;
+
+  width: 37px;
+  height: 37px;
+
+  border: 0;
+  border-radius: 0;
+
+  background-image: url('assets/icons/scroll-arrow.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 37px 37px;
+
+  pointer-events: none;
+}
+
+.backtests__scroll i,
+.backtests__scroll span {
+  display: none !important;
+}
+
+.backtests__scroll::before,
+.backtests__scroll::after {
+  content: none !important;
+}
+
+
+/* =========================================================
+   PRICING
+   FIGMA DESKTOP: 1920 x 1558
+   ========================================================= */
+
+.pricing {
+  position: relative;
+  width: 100%;
+  height: 1558px;
+  overflow: hidden;
+  background: #0c0b0e;
+}
+
+.pricing__container {
+  position: relative;
+  width: 1160px;
+  height: 1558px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+/* =========================================================
+   TITLE HIGHLIGHT
+   Figma:
+   x 647
+   y 223
+   789 x 98
+   ========================================================= */
+
+.pricing__title-highlight {
+  position: absolute;
+  z-index: 1;
+
+  top: 223px;
+  left: 267px;
+
+  width: 789px;
+  height: 98px;
+
+  background: #eafc52;
+}
+
+
+/* =========================================================
+   TITLE
+   Figma:
+   x 380
+   y 225
+   1038 x 94
+   ========================================================= */
+
+.pricing__title {
+  position: absolute;
+  z-index: 2;
+
+  top: 225px;
+  left: 0;
+
+  width: 1038px;
+  height: 94px;
+
+  margin: 0;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 94px;
+  letter-spacing: 0;
+
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pricing__title-white {
+  color: #ffffff;
+}
+
+.pricing__title-dark {
+  color: #0c0b0e;
+}
+
+
+/* =========================================================
+   LEAD
+   Figma:
+   x 647
+   y 346
+   719 x 72
+   ========================================================= */
+
+.pricing__lead {
+  position: absolute;
+  z-index: 3;
+
+  top: 346px;
+  left: 267px;
+
+  width: 719px;
+  height: 72px;
+
+  margin: 0;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 35.594px;
+
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.pricing__lead-white {
+  color: #ffffff;
+}
+
+.pricing__lead-white:first-child {
+  font-style: italic;
+}
+
+.pricing__lead-muted {
+  color: #888888;
+}
+
+.pricing__lead-white:last-child {
+  color: #888888;
+  font-style: italic;
+}
+
+
+/* =========================================================
+   OUTER PRICE CARD
+   Figma:
+   x 659
+   y 453
+   601 x 832
+   radius 20
+   ========================================================= */
+
+.price-card {
+  position: absolute;
+  z-index: 3;
+
+  top: 453px;
+  left: 279px;
+
+  width: 601px;
+  height: 832px;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+
+  border: 0;
+  border-radius: 20px;
+
+  background: #0c0b0e;
+
+  isolation: isolate;
+}
+
+
+/*
+  Отдельная градиентная внешняя рамка.
+  ВАЖНО:
+  она НЕ является фоном карточки.
+*/
+
+.price-card::before {
+  content: '';
+
+  position: absolute;
+  z-index: 0;
+
+  inset: 0;
+
+  border-radius: 20px;
+
+  padding: 1px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #ebfc56 0%,
+      rgba(255, 255, 255, .95) 100%
+    );
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+
+  -webkit-mask-composite: xor;
+
+  mask-composite: exclude;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   INNER SURFACE
+   Figma:
+   x 675
+   y 475
+   569 x 788
+   ========================================================= */
+
+.price-card__surface {
+  position: absolute;
+  z-index: 1;
+
+  top: 22px;
+  left: 16px;
+
+  width: 569px;
+  height: 788px;
+
+  overflow: hidden;
+
+  border: 0;
+  border-radius: 20px;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(255, 255, 255, .055) 0%,
+      rgba(255, 255, 255, .025) 30%,
+      rgba(255, 255, 255, 0) 70%
+    ),
+    linear-gradient(
+      180deg,
+      #151519 0%,
+      #111114 55%,
+      #17171a 100%
+    );
+
+  box-shadow:
+    inset -35.9px 35.9px 35.9px rgba(255, 255, 255, .03),
+    inset 35.9px -35.9px 35.9px rgba(0, 0, 0, .03);
+
+  pointer-events: none;
+}
+
+
+/*
+  Отдельная внутренняя белая градиентная рамка.
+*/
+
+.price-card__surface::after {
+  content: '';
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 20px;
+
+  padding: 1px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, .18) 28%,
+      rgba(255, 255, 255, .65) 100%
+    );
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  -webkit-mask-composite: xor;
+
+  mask-composite: exclude;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   ЕДИНЫЙ ТАРИФ
+   Figma:
+   x 770
+   y 543
+   380 x 70
+   ========================================================= */
+
+.price-card__title {
+  position: absolute;
+  z-index: 5;
+
+  top: 90px;
+  left: 111px;
+
+  width: 380px;
+  height: 70px;
+
+  margin: 0;
+
+  color: #ebfc56;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 69.93px;
+
+  letter-spacing: 0;
+  text-align: center;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   FEATURES LIST
+   ========================================================= */
+
+.price-card__features {
+  position: absolute;
+  z-index: 5;
+
+  inset: 0;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.price-card__feature {
+  position: absolute;
+
+  left: 72px;
+
+  width: 513px;
+
+  margin: 0;
+  padding: 0;
+
+  color: #ffffff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 23.2px;
+
+  letter-spacing: 0;
+  text-align: left;
+}
+
+
+/* yellow dots */
+
+.price-card__feature::before {
+  content: '';
+
+  position: absolute;
+
+  top: 4px;
+  left: -31px;
+
+  width: 16px;
+  height: 16px;
+
+  border-radius: 50%;
+
+  background: #ebfc56;
+}
+
+
+/* exact feature positions */
+
+.price-card__feature--1 {
+  top: 179px;
+  height: 46px;
+}
+
+.price-card__feature--2 {
+  top: 243px;
+  height: 23px;
+}
+
+.price-card__feature--3 {
+  top: 284px;
+  height: 23px;
+}
+
+.price-card__feature--4 {
+  top: 325px;
+  height: 46px;
+}
+
+.price-card__feature--5 {
+  top: 389px;
+  height: 23px;
+}
+
+.price-card__feature--6 {
+  top: 436px;
+  height: 23px;
+}
+
+
+/* =========================================================
+   DISCOUNT STRIP
+   Figma:
+   x 675
+   y 965
+   569 x 64
+   ========================================================= */
+
+.price-card__discount {
+  position: absolute;
+  z-index: 6;
+
+  top: 512px;
+  left: 16px;
+
+  display: flex;
+
+  width: 569px;
+  height: 64px;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #ebfc56;
+
+  background:
+    linear-gradient(
+      180deg,
+      #1b1b1b 0%,
+      rgba(27, 27, 27, 0) 100%
+    );
+
+  box-shadow:
+    0 4px 15px rgba(0, 0, 0, 1);
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 29.35px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   OLD PRICE
+   ========================================================= */
+
+.price-card__old-price {
+  position: absolute;
+  z-index: 6;
+
+  top: 587px;
+  left: 218px;
+
+  width: 165px;
+  height: 54px;
+
+  color: rgba(255, 255, 255, .45);
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 54.39px;
+
+  text-align: center;
+  white-space: nowrap;
+}
+
+.price-card__old-price::after {
+  content: '';
+
+  position: absolute;
+
+  top: 27px;
+  left: 50%;
+
+  width: 181px;
+  height: 2px;
+
+  background: #767676;
+
+  transform: translateX(-50%);
+}
+
+
+/* =========================================================
+   NEW PRICE
+   ========================================================= */
+
+.price-card__new-price {
+  position: absolute;
+  z-index: 6;
+
+  top: 641px;
+  left: 196px;
+
+  width: 209px;
+  height: 70px;
+
+  color: #ffffff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 69.93px;
+
+  text-align: center;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   NOTE
+   ========================================================= */
+
+.price-card__note {
+  position: absolute;
+  z-index: 6;
+
+  top: 723px;
+  left: 96px;
+
+  width: 416px;
+  height: 31px;
+
+  color: #bababa;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 31.08px;
+
+  text-align: center;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   REGISTER BUTTON
+   Figma:
+   x 776
+   y 1338
+   367 x 97
+   ========================================================= */
+
+.pricing__cta {
+  position: absolute;
+  z-index: 10;
+
+  top: 1338px;
+  left: 396px;
+
+  display: flex;
+
+  width: 367px;
+  height: 97px;
+
+  align-items: center;
+  justify-content: center;
+
+  margin: 0;
+
+  border: 0;
+  border-radius: 30px;
+
+  color: #000000;
+  background: #ebfc56;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 29px;
+
+  text-align: center;
+  text-decoration: none;
+}
+
+.pricing__cta:hover {
+  color: #000000;
+  transform: none;
+}
+
+
+/* =========================================================
+   BOTTOM ARROW
+   Figma:
+   37 x 37
+   x 944
+   y 1488
+   ========================================================= */
+
+
+.pricing__scroll {
+  position: absolute;
+  z-index: 10;
+
+  top: 1488px;
+  left: 564px;
+
+  width: 37px;
+  height: 37px;
+
+  border: 0;
+  border-radius: 0;
+
+  background:
+    url('assets/icons/scroll-arrow.png')
+    center / 37px 37px no-repeat;
+
+  pointer-events: none;
+}
+
+.pricing__scroll::before,
+.pricing__scroll::after,
+.pricing__scroll span,
+.pricing__scroll i {
+  display: none !important;
+  content: none !important;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1199px) and (min-width: 768px) {
+
+  .pricing {
+    height: 1250px;
+  }
+
+  .pricing__container {
+    width: min(90%, 900px);
+    height: 1250px;
+  }
+
+  .pricing__title-highlight {
+    top: 120px;
+    left: 50%;
+
+    width: 590px;
+    height: 76px;
+
+    transform: translateX(-30%);
+  }
+
+  .pricing__title {
+    top: 120px;
+    left: 50%;
+
+    width: max-content;
+    height: auto;
+
+    font-size: 55px;
+    line-height: 1.25;
+
+    transform: translateX(-50%);
+  }
+
+  .pricing__lead {
+    top: 230px;
+    left: 50%;
+
+    width: 620px;
+    height: auto;
+
+    font-size: 21px;
+    line-height: 1.4;
+
+    transform: translateX(-50%);
+  }
+
+  .price-card {
+    top: 345px;
+    left: 50%;
+
+    transform: translateX(-50%) scale(.78);
+    transform-origin: top center;
+  }
+
+  .pricing__cta {
+    top: 1020px;
+    left: 50%;
+
+    transform: translateX(-50%);
+  }
+
+  .pricing__scroll {
+    top: 1160px;
+    left: 50%;
+
+    transform: translateX(-50%);
+  }
+
+}
+
+
+/* =========================================================
+   PRICING — MOBILE 420px
+   FIGMA EXACT
+   FIGMA FRAME: 420 × 698
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  /* =======================================================
+     SECTION
+     ======================================================= */
+
+  .pricing {
+    position: relative;
+
+    width: 100%;
+    height: 698px;
+
+    overflow: hidden;
+
+    background: #0c0b0e;
+  }
+
+
+  .pricing__container {
+    position: relative;
+
+    width: 300px;
+    height: 698px;
+
+    margin: 0 auto;
+    padding: 0;
+  }
+
+
+  /* desktop highlight здесь не используется */
+  .pricing__title-highlight {
+    display: none;
+  }
+
+
+  /* =======================================================
+     TITLE
+
+     FIGMA text:
+     page x = 66
+     page y = 34
+     233 × 76
+
+     container page x = 60
+     => left = 6
+     ======================================================= */
+
+  .pricing__title {
+    position: absolute;
+    z-index: 3;
+
+    top: 34px;
+    left: 6px;
+
+    width: 233px;
+    height: 76px;
+
+    margin: 0;
+    padding: 0;
+
+    color: #fff;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    font-style: normal;
+
+    line-height: 37.62px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: normal;
+
+    isolation: isolate;
+  }
+
+
+  /* =======================================================
+     TITLE YELLOW RECTANGLE 1
+
+     FIGMA:
+     page x = 173
+     page y = 38
+     104 × 34
+
+     title page x = 66
+     => left = 107
+     ======================================================= */
+
+  .pricing__title::before {
+    content: '';
+
+    position: absolute;
+    z-index: -1;
+
+    top: 4px;
+    left: 107px;
+
+    width: 104px;
+    height: 34px;
+
+    background: #eafc52;
+  }
+
+
+  /* =======================================================
+     TITLE YELLOW RECTANGLE 2
+
+     FIGMA:
+     page x = 60
+     page y = 76
+     217 × 34
+     ======================================================= */
+
+  .pricing__title::after {
+    content: '';
+
+    position: absolute;
+    z-index: -1;
+
+    top: 42px;
+    left: -6px;
+
+    width: 217px;
+    height: 34px;
+
+    background: #eafc52;
+  }
+
+
+  .pricing__title-white {
+    color: #fff;
+  }
+
+
+  .pricing__title-dark {
+    color: #0c0b0e;
+  }
+
+
+  /* =======================================================
+     DESCRIPTION
+
+     FIGMA:
+     page x = 123
+     page y = 118
+     292 × 54
+
+     container x = 60
+     => left = 63
+     ======================================================= */
+
+  .pricing__lead {
+    position: absolute;
+    z-index: 3;
+
+    top: 118px;
+    left: 63px;
+
+    width: 292px;
+    height: 54px;
+
+    margin: 0;
+    padding: 0;
+
+    color: #888;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    font-style: normal;
+
+    line-height: 17.732px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+
+    white-space: nowrap;
+
+    transform: none;
+  }
+
+
+  /* Все очень просто- */
+  .pricing__lead-white {
+    color: #fff;
+
+    font-style: italic;
+    font-weight: 500;
+  }
+
+
+  /* обычный серый текст */
+  .pricing__lead-muted {
+    color: #888;
+
+    font-style: normal;
+    font-weight: 500;
+  }
+
+
+  /* Никаких скрытых условий... */
+  .pricing__lead-final {
+    color: #888;
+
+    font-style: italic;
+    font-weight: 500;
+  }
+
+
+  /* =======================================================
+     OUTER CARD
+
+     FIGMA Rectangle 48:
+     page x = 60
+     page y = 202
+     300 × 450
+
+     radius = 9.983px
+     stroke = 0.499px INSIDE
+
+     stroke gradient:
+     TOP    #EBFC56
+     BOTTOM #FFFFFF
+
+     fill:
+     black → white
+     opacity 3%
+     ======================================================= */
+
+  .price-card {
+    position: absolute;
+    z-index: 3;
+
+    top: 202px;
+    left: 0;
+
+    width: 300px;
+    height: 450px;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    border: 0;
+    border-radius: 9.983px;
+
+    background:
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, .03) 0%,
+        rgba(255, 255, 255, .03) 99.479%
+      );
+
+    isolation: isolate;
+
+    transform: none;
+  }
+
+
+  /* =======================================================
+     OUTER GRADIENT BORDER
+     0.499px
+     yellow -> white
+     ======================================================= */
+
+  .price-card::before {
+    content: '';
+
+    position: absolute;
+    z-index: 2;
+
+    inset: 0;
+
+    display: block;
+
+    box-sizing: border-box;
+
+    border-radius: 9.983px;
+
+    padding: .499px;
+
+    background:
+      linear-gradient(
+        180deg,
+        #ebfc56 0%,
+        #ffffff 100%
+      );
+
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+
+    -webkit-mask-composite: xor;
+
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+
+    mask-composite: exclude;
+
+    pointer-events: none;
+  }
+
+
+  /* =======================================================
+     INNER SURFACE
+
+     FIGMA Rectangle 47:
+     page x = 68
+     page y = 214
+     284 × 426
+
+     relative card:
+     x = 8
+     y = 12
+
+     radius = 9.983
+     border = .499
+
+     background blur = 35.84
+
+     inner shadow:
+     -17.92 / +17.92 / blur 17.92 / white 3%
+
+     +17.92 / -17.92 / blur 17.92 / black 3%
+     ======================================================= */
+
+  .price-card__surface {
+    position: absolute;
+    z-index: 1;
+
+    top: 12px;
+    left: 8px;
+
+    width: 284px;
+    height: 426px;
+
+    overflow: hidden;
+
+    border: 0;
+    border-radius: 9.983px;
+
+    background:
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, .03) 0%,
+        rgba(255, 255, 255, .03) 99.479%
+      );
+
+    box-shadow:
+      inset -17.92px 17.92px 17.92px
+        rgba(255, 255, 255, .03),
+
+      inset 17.92px -17.92px 17.92px
+        rgba(0, 0, 0, .03);
+
+    -webkit-backdrop-filter: blur(35.84px);
+    backdrop-filter: blur(35.84px);
+
+    pointer-events: none;
+  }
+
+
+  /* =======================================================
+     INNER WHITE GRADIENT BORDER
+
+     TOP    transparent white
+     BOTTOM white
+     ======================================================= */
+
+  .price-card__surface::after {
+    content: '';
+
+    position: absolute;
+
+    inset: 0;
+
+    box-sizing: border-box;
+
+    border-radius: 9.983px;
+
+    padding: .499px;
+
+    background:
+      linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 1) 100%
+      );
+
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+
+    -webkit-mask-composite: xor;
+
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+
+    mask-composite: exclude;
+
+    pointer-events: none;
+  }
+
+
+  /* =======================================================
+     ЕДИНЫЙ ТАРИФ
+
+     FIGMA:
+     page x = 117.407
+     page y = 246.925
+     186 × 34
+
+     relative card:
+     left = 57.407
+     top  = 44.925
+     ======================================================= */
+
+  .price-card__title {
+    position: absolute;
+    z-index: 5;
+
+    top: 44.925px;
+    left: 57.407px;
+
+    width: 186px;
+    height: 34px;
+
+    margin: 0;
+    padding: 0;
+
+    color: #ebfc56;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    font-style: normal;
+
+    line-height: 34.188px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     FEATURES CONTAINER
+     ======================================================= */
+
+  .price-card__features {
+    position: absolute;
+    z-index: 5;
+
+    inset: 0;
+
+    display: block;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+  }
+
+
+  /* =======================================================
+     FEATURE TEXT COMMON
+
+     FIGMA:
+     Raleway Medium 11
+     line-height 12.804
+     ======================================================= */
+
+  .price-card__feature {
+    position: absolute;
+
+    margin: 0;
+    padding: 0;
+
+    color: #fff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    font-style: normal;
+
+    line-height: 12.804px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+
+    white-space: normal;
+  }
+
+
+  /* =======================================================
+     YELLOW DOTS
+
+     FIGMA:
+     7.986 × 7.986
+     fill #EBFC56
+
+     ВАЖНО:
+     это просто заполненный круг,
+     БЕЗ внешнего кольца
+     ======================================================= */
+
+  .price-card__feature::before {
+    content: '';
+
+    position: absolute;
+
+    display: block;
+
+    width: 7.987px;
+    height: 7.987px;
+
+    margin: 0;
+
+    border: 0;
+    border-radius: 50%;
+
+    background: #ebfc56;
+
+    box-shadow: none;
+
+    transform: none;
+  }
+
+
+  /* =======================================================
+     FEATURE 1
+
+     page text:
+     x 96
+     y 291
+     207 × 26
+
+     relative card:
+     x 36
+     y 89
+
+     dot:
+     x 80
+     y 293
+     ======================================================= */
+
+  .price-card__feature--1 {
+    top: 89px;
+    left: 36px;
+
+    width: 207px;
+    height: 26px;
+  }
+
+  .price-card__feature--1::before {
+    top: 2px;
+    left: -16px;
+  }
+
+
+  /* =======================================================
+     FEATURE 2
+
+     text:
+     x 96
+     y 328
+     73 × 13
+
+     dot:
+     x 80
+     y 331
+     ======================================================= */
+
+  .price-card__feature--2 {
+    top: 126px;
+    left: 36px;
+
+    width: 73px;
+    height: 13px;
+  }
+
+  .price-card__feature--2::before {
+    top: 3px;
+    left: -16px;
+  }
+
+
+  /* =======================================================
+     FEATURE 3
+     ======================================================= */
+
+  .price-card__feature--3 {
+    top: 150px;
+    left: 35px;
+
+    width: 256.073px;
+    height: 13px;
+  }
+
+  .price-card__feature--3::before {
+    top: 2px;
+    left: -15px;
+  }
+
+
+  /* =======================================================
+     FEATURE 4
+     ======================================================= */
+
+  .price-card__feature--4 {
+    top: 174px;
+    left: 36px;
+
+    width: 247px;
+    height: 26px;
+  }
+
+  .price-card__feature--4::before {
+    top: 2px;
+    left: -16px;
+  }
+
+
+  /* =======================================================
+     FEATURE 5
+     ======================================================= */
+
+  .price-card__feature--5 {
+    top: 211px;
+    left: 35px;
+
+    width: 187px;
+    height: 26px;
+  }
+
+  .price-card__feature--5::before {
+    top: 2px;
+    left: -15px;
+  }
+
+
+  /* =======================================================
+     FEATURE 6
+     ======================================================= */
+
+  .price-card__feature--6 {
+    top: 248px;
+    left: 35px;
+
+    width: 256.073px;
+    height: 13px;
+  }
+
+  .price-card__feature--6::before {
+    top: 2px;
+    left: -15px;
+  }
+
+
+  /* =======================================================
+     DISCOUNT STRIP
+
+     FIGMA Rectangle 43:
+     page x = 68
+     page y = 479
+     284.027 × 31.947
+
+     relative card:
+     x 8
+     y 277
+
+     gradient:
+     #1B1B1B -> transparent
+
+     shadow:
+     x 0
+     y 1.997
+     blur 7.488
+     black
+     ======================================================= */
+
+  .price-card__discount {
+    position: absolute;
+    z-index: 6;
+
+    top: 277px;
+    left: 8px;
+
+    display: flex;
+
+    width: 284.027px;
+    height: 31.947px;
+
+    margin: 0;
+    padding: 0;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #ebfc56;
+
+    background:
+      linear-gradient(
+        180deg,
+        #1b1b1b 0%,
+        rgba(27, 27, 27, 0) 100%
+      );
+
+    box-shadow:
+      0 1.997px 7.488px #000;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+
+    line-height: 16.436px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     OLD PRICE — 50$/день
+
+     FIGMA:
+     page x = 167.832
+     page y = 516.438
+     85 × 28
+
+     relative card:
+     left 107.832
+     top 314.438
+     ======================================================= */
+
+  .price-card__old-price {
+    position: absolute;
+    z-index: 6;
+
+    top: 314.438px;
+    left: 107.832px;
+
+    display: block;
+
+    width: 85px;
+    height: 28px;
+
+    margin: 0;
+    padding: 0;
+
+    color: rgba(255, 255, 255, .45);
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    font-style: normal;
+
+    line-height: 27.972px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    text-decoration: none;
+  }
+
+
+  /* =======================================================
+     STRIKE LINE — Vector 72
+
+     FIGMA:
+     page x = 163.34
+     page y = 529.914
+     width = 90.349
+     stroke = 1px
+     #767676
+     ======================================================= */
+
+  .price-card__old-price::after {
+    content: '';
+
+    position: absolute;
+
+    top: 13.476px;
+    left: -4.492px;
+
+    display: block;
+
+    width: 90.349px;
+    height: 1px;
+
+    background: #767676;
+
+    transform: none;
+  }
+
+
+  /* =======================================================
+     NEW PRICE — 25$/день
+
+     FIGMA:
+     page x = 156.848
+     page y = 543.393
+     107 × 36
+
+     relative card:
+     left 96.848
+     top 341.393
+
+     В старом CSS тут ещё была ошибка:
+     top: 341.393 БЕЗ px.
+     ======================================================= */
+
+  .price-card__new-price {
+    position: absolute;
+    z-index: 6;
+
+    top: 341.393px;
+    left: 96.848px;
+
+    display: block;
+
+    width: 107px;
+    height: 36px;
+
+    margin: 0;
+    padding: 0;
+
+    color: #fff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 23px;
+    font-weight: 600;
+    font-style: normal;
+
+    line-height: 35.742px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+  }
+
+
+  /* =======================================================
+     NOTE
+
+     FIGMA:
+     page x = 97.934
+     page y = 584.324
+     229 × 17
+
+     relative card:
+     left = 37.934
+     top = 382.324
+
+     color #BABABA
+     ======================================================= */
+
+  .price-card__note {
+    position: absolute;
+    z-index: 6;
+
+    top: 382.324px;
+    left: 37.934px;
+
+    display: block;
+
+    width: 229px;
+    height: 17px;
+
+    margin: 0;
+    padding: 0;
+
+    color: #bababa;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    font-style: italic;
+
+    line-height: 17.094px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    text-transform: none;
+  }
+
+
+  /* =======================================================
+     На мобильном экране Figma
+     кнопки регистрации в PRICING нет.
+     Следующая секция начинается ниже.
+     ======================================================= */
+
+  .pricing__cta,
+  .pricing__scroll,
+  .pricing .scroll-cue {
+    display: none !important;
+  }
+}
+
+
+/* =========================================================
+   STREAM
+   FIGMA DESKTOP: 1920 x 1169
+   ========================================================= */
+
+.stream {
+  position: relative;
+
+  width: 100%;
+  height: 1169px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.stream__container {
+  position: relative;
+
+  width: 1160px;
+  height: 1169px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+/* =========================================================
+   ЕЩЕ НЕ ГОТОВЫ?
+
+   Figma:
+   x: 380
+   y: 86
+   width: 682
+   height: 94
+
+   Orbitron
+   Bold 700
+   75px
+   ========================================================= */
+
+.stream .section-title {
+  position: absolute;
+
+  top: 86px;
+  left: 0;
+
+  width: 682px;
+  height: 94px;
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 75px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   Смотрите прямую трансляцию наших торгов:
+
+   Figma:
+   x: 380
+   y: 203
+   width: 572
+   height: 40
+
+   Raleway Medium
+   26px
+   line-height 155%
+   ========================================================= */
+
+.stream p {
+  position: absolute;
+
+  top: 203px;
+  left: 0;
+
+  width: 572px;
+  height: 40px;
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 40.3px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ОКНО ТРАНСЛЯЦИИ
+
+   Figma:
+   x: 380
+   y: 324
+   width: 1160
+   height: 491
+   radius: 20
+   border: 1px white
+   ========================================================= */
+
+.stream-slot {
+  position: absolute;
+
+  top: 324px;
+  left: 0;
+
+  width: 1160px;
+  height: 491px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+
+  background: transparent;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   БЕЛЫЙ КРУГ В ЦЕНТРЕ
+
+   Figma:
+   x: 910
+   y: 520
+   100 x 100
+
+   относительно video:
+   left: 530
+   top: 196
+   ========================================================= */
+
+.stream-slot::before {
+  content: '';
+
+  position: absolute;
+
+  top: 196px;
+  left: 530px;
+
+  display: block;
+
+  width: 100px;
+  height: 100px;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   НИЖНЯЯ СТРЕЛКА
+
+   Пока оставляем CSS-вариант.
+   Позже заменим на твой PNG 37x37.
+   ========================================================= */
+
+.stream .scroll-cue {
+  position: absolute;
+
+  right: auto;
+  bottom: 76px;
+  left: 580px;
+
+  width: 37px;
+  height: 37px;
+
+  border: 0;
+
+  transform: translateX(-50%);
+}
+
+
+/* =========================================================
+   AFFILIATE
+   FIGMA DESKTOP: 1920 x 1238
+   ========================================================= */
+
+.affiliate {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  height: 1238px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.affiliate__container {
+  position: relative;
+
+  width: 1160px;
+  height: 1238px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+/* =========================================================
+   TITLE
+   FIGMA:
+   x 380
+   y 76
+   1137 x 74
+   Orbitron Bold 59
+   line-height 73.986
+   ========================================================= */
+
+.affiliate .section-title {
+  position: absolute;
+  z-index: 10;
+
+  top: 76px;
+  left: 0;
+
+  width: 1137px;
+  height: 74px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 59px;
+  font-weight: 700;
+  line-height: 73.986px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   CANDLESTORM BACKGROUND
+   FIGMA:
+   x 964
+   y 63
+   576 x 99
+   ========================================================= */
+
+.affiliate .section-title mark {
+  display: inline-flex;
+
+  height: 99px;
+
+  margin: -13px 0 0 7px;
+  padding: 0 17px;
+
+  align-items: center;
+
+  color: #0c0b0e;
+  background: #eafc52;
+
+  font: inherit;
+  line-height: 73.986px;
+
+  vertical-align: top;
+}
+
+
+/* =========================================================
+   GRID
+   ========================================================= */
+
+.affiliate-grid {
+  position: absolute;
+
+  inset: 0;
+
+  display: block;
+
+  width: 1160px;
+  height: 1238px;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   CARD
+   FIGMA:
+   547 x 260
+   radius 20
+   #1D1C1F
+   ========================================================= */
+
+.affiliate article {
+  position: absolute;
+  z-index: 2;
+
+  display: block;
+
+  width: 547px;
+  height: 260px;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+
+  border: 0;
+  border-radius: 20px;
+
+  background: #1d1c1f;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   CIRCLE DECORATION
+   FIGMA:
+   200 x 200
+   #343339
+   opacity 40%
+   ========================================================= */
+
+.affiliate article::after {
+  content: '';
+
+  position: absolute;
+  z-index: 1;
+
+  top: -100px;
+  left: 384px;
+
+  width: 200px;
+  height: 200px;
+
+  border-radius: 50%;
+
+  background: #343339;
+
+  opacity: .4;
+
+  pointer-events: none;
+}
+
+
+.affiliate article::before {
+  content: none;
+}
+
+
+/* =========================================================
+   CARD POSITIONS
+   ========================================================= */
+
+.affiliate article:nth-of-type(1) {
+  top: 253px;
+  left: 0;
+}
+
+.affiliate article:nth-of-type(2) {
+  top: 253px;
+  left: 613px;
+}
+
+.affiliate article:nth-of-type(3) {
+  top: 584px;
+  left: 0;
+}
+
+.affiliate article:nth-of-type(4) {
+  top: 584px;
+  left: 613px;
+}
+
+.affiliate article:nth-of-type(5) {
+  top: 915px;
+  left: 0;
+}
+
+
+/* =========================================================
+   ICON COMMON
+   ========================================================= */
+
+.affiliate-icon {
+  position: absolute;
+  z-index: 4;
+
+  display: block;
+
+  margin: 0;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   AFFILIATE ICONS — EXACT FIGMA VECTOR SIZES
+   ========================================================= */
+
+
+/* MONITOR
+   component: 122 × 122
+   vector: 101.67 × 91.5
+   vector offset: 10.17 / 15.25
+*/
+.affiliate article:nth-of-type(1) .affiliate-icon {
+  top: 0;
+  left: 204px;
+
+  width: 122px;
+  height: 122px;
+
+  background-image: url('assets/icons/affiliate-monitor.png');
+  background-repeat: no-repeat;
+  background-size: 101.67px 91.5px;
+  background-position: 10.17px 15.25px;
+
+  transform: none;
+}
+
+
+/* LINK
+   component: 97 × 97
+   vector: 80.38 × 80.3
+   vector offset: 8.31 / 8.35
+*/
+.affiliate article:nth-of-type(2) .affiliate-icon {
+  top: 15px;
+  left: 225px;
+
+  width: 97px;
+  height: 97px;
+
+  background-image: url('assets/icons/affiliate-link.png');
+  background-repeat: no-repeat;
+  background-size: 80.38px 80.3px;
+  background-position: 8.31px 8.35px;
+
+  transform: none;
+}
+
+
+/* USERS
+   component: 127 × 127
+   vector: 116.42 × 95.25
+   vector offset: 5.29 / 15.88
+*/
+.affiliate article:nth-of-type(3) .affiliate-icon {
+  top: -3px;
+  left: 219px;
+
+  width: 127px;
+  height: 127px;
+
+  background-image: url('assets/icons/affiliate-users.png');
+  background-repeat: no-repeat;
+  background-size: 116.42px 95.25px;
+  background-position: 5.29px 15.88px;
+
+  transform: none;
+}
+
+
+/* USER PLUS
+   component: 121 × 121
+   vector: 110.92 × 90.75
+   vector offset: 5.04 / 15.13
+*/
+.affiliate article:nth-of-type(4) .affiliate-icon {
+  top: 3px;
+  left: 235px;
+
+  width: 121px;
+  height: 121px;
+
+  background-image: url('assets/icons/affiliate-user-plus.png');
+  background-repeat: no-repeat;
+  background-size: 110.92px 90.75px;
+  background-position: 5.04px 15.13px;
+
+  transform: none;
+}
+
+
+/* PERCENT
+   component: 115 × 115
+   vector: 76.67 × 76.67
+   vector offset: 19.17 / 19.17
+*/
+.affiliate article:nth-of-type(5) .affiliate-icon {
+  top: 0;
+  left: 218.5px;
+
+  width: 115px;
+  height: 115px;
+
+  background-image: url('assets/icons/affiliate-percent.png');
+  background-repeat: no-repeat;
+  background-size: 76.67px 76.67px;
+  background-position: 19.17px 19.17px;
+
+  transform: none;
+}
+
+
+/* =========================================================
+   TEXT COMMON
+   FIGMA:
+   Raleway Medium
+   22px
+   line-height 25.828
+   white
+   ========================================================= */
+
+.affiliate article p {
+  position: absolute;
+  z-index: 5;
+
+  margin: 0;
+  padding: 0;
+
+  color: #ffffff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  font-style: normal;
+
+  line-height: 25.828px;
+
+  letter-spacing: 0;
+
+  white-space: normal;
+}
+
+
+/* =========================================================
+   CARD 1 TEXT
+
+   FIGMA:
+   x 468
+   y 383
+   341 x 26
+
+   relative:
+   x 88
+   y 130
+   ========================================================= */
+
+.affiliate article:nth-of-type(1) p {
+  top: 130px;
+  left: 44px;
+
+  width: 459px;
+  height: 26px;
+
+  text-align: center;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   CARD 2 TEXT
+
+   FIGMA:
+   x 1057
+   y 383
+   420 x 52
+   ========================================================= */
+
+.affiliate article:nth-of-type(2) p {
+  top: 130px;
+  left: 64px;
+
+  width: 420px;
+  min-height: 52px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   CARD 3 TEXT
+
+   FIGMA:
+   x 468
+   y 714
+   372 x 52
+   ========================================================= */
+
+.affiliate article:nth-of-type(3) p {
+  top: 130px;
+  left: 88px;
+
+  width: 372px;
+  min-height: 52px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   CARD 4 TEXT
+
+   FIGMA:
+   x 1068
+   y 714
+   397 x 78
+   ========================================================= */
+
+.affiliate article:nth-of-type(4) p {
+  top: 130px;
+  left: 75px;
+
+  width: 397px;
+  min-height: 78px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   CARD 5 TEXT
+
+   FIGMA:
+   x 433
+   y 1024
+   442 x 78
+
+   CARD:
+   y 915
+
+   relative top 109
+   ========================================================= */
+
+.affiliate article:nth-of-type(5) p {
+  top: 109px;
+  left: 53px;
+
+  width: 442px;
+  min-height: 78px;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   CTA
+   FIGMA:
+   x 1083
+   y 996
+   367 x 97
+   ========================================================= */
+
+.affiliate-grid > .cta {
+  position: absolute;
+  z-index: 10;
+
+  top: 996px;
+  left: 703px;
+
+  display: flex;
+
+  width: 367px;
+  height: 97px;
+
+  margin: 0;
+  padding: 0;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  border-radius: 30px;
+
+  color: #000;
+  background: #eafc52;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 29.35px;
+
+  text-align: center;
+
+  transform: none;
+}
+
+
+.affiliate-grid > .cta:hover {
+  transform: none;
+  filter: none;
+}
+
+
+/* =========================================================
+   BOTTOM ARROW
+   ========================================================= */
+
+.affiliate .scroll-cue {
+  position: absolute;
+  z-index: 10;
+
+  top: 1187px;
+  right: auto;
+  bottom: auto;
+  left: 598.5px;
+
+  width: 37px;
+  height: 37px;
+
+  border: 0;
+  border-radius: 0;
+
+  background:
+    url('assets/icons/scroll-arrow.png')
+    center / 37px 37px
+    no-repeat;
+
+  transform: translateX(-50%);
+}
+
+
+/* =========================================================
+   DISCLAIMER
+   FIGMA DESKTOP: 1920 x 305
+   ========================================================= */
+
+.disclaimer {
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+  height: 305px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.disclaimer__container {
+  position: relative;
+
+  width: 1160px;
+  height: 305px;
+
+  margin: 0 auto;
+  padding: 0;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   DISCLAIMER TITLE
+
+   FIGMA:
+   page x: 819
+   y: 65
+   281 x 47
+
+   Raleway Light 40
+   #B20000
+   ========================================================= */
+
+.disclaimer h2 {
+  position: absolute;
+
+  top: 65px;
+  left: 439px;
+
+  width: 281px;
+  height: 47px;
+
+  margin: 0;
+
+  color: #b20000;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 40px;
+  font-weight: 300;
+  font-style: normal;
+  line-height: 46.96px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   DISCLAIMER TEXT
+
+   FIGMA:
+   page x: 437
+   y: 133
+   1047 x 115
+
+   Raleway Regular 20
+   line-height 23.48
+   ========================================================= */
+
+.disclaimer p {
+  position: absolute;
+
+  top: 133px;
+  left: 57px;
+
+  width: 1047px;
+  height: 115px;
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 23.48px;
+
+  letter-spacing: 0;
+
+  text-align: center;
+
+  white-space: normal;
+}
+
+
+/* =========================================================
+   FOOTER
+   FIGMA DESKTOP: 1920 x 474
+
+   ВАЖНО:
+   Figma footer имеет свои координаты от ширины 1920.
+   Container начинается на page x = 380.
+   Поэтому все left ниже уже пересчитаны относительно
+   container 1160px.
+   ========================================================= */
+
+.footer {
+  position: relative;
+
+  width: 100%;
+  height: 474px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.footer__container {
+  position: relative;
+
+  display: block;
+
+  width: 1160px;
+  height: 474px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+/* =========================================================
+   COMMON
+   ========================================================= */
+
+.footer__column {
+  position: absolute;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+.footer h3 {
+  min-height: 0;
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 25.828px;
+
+  letter-spacing: 0;
+}
+
+
+.footer p,
+.footer a {
+  margin: 0;
+
+  font-family: 'Raleway', sans-serif;
+
+  letter-spacing: 0;
+
+  text-decoration: none;
+}
+
+
+/* =========================================================
+   ADDRESS
+   FIGMA page x = 380
+   container left = 0
+   ========================================================= */
+
+.footer__address {
+  position: absolute;
+
+  top: 48px;
+  left: 0;
+
+  width: 268px;
+
+  margin: 0;
+}
+
+
+.footer__address p {
+  display: block;
+
+  height: 19px;
+
+  margin: 0;
+
+  color: #c3c3c3;
+
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 18.784px;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+.footer__address p:nth-child(1) {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.footer__address p:nth-child(2) {
+  position: absolute;
+  top: 32px;
+  left: 0;
+}
+
+.footer__address p:nth-child(3) {
+  position: absolute;
+  top: 64px;
+  left: 0;
+}
+
+
+/* =========================================================
+   SOCIALS
+   FIGMA:
+   page x 380 / 496
+   y 152 / 188 / 224
+   ========================================================= */
+
+.socials {
+  position: absolute;
+
+  top: 110px;
+  left: 0;
+
+  display: block;
+
+  width: 205px;
+  height: 93px;
+
+  margin: 0;
+}
+
+
+.socials a {
+  position: absolute;
+
+  display: block;
+
+  height: 21px;
+
+  margin: 0;
+
+  color: #ebfc56;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21.132px;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+.socials a:nth-child(1) {
+  top: 0;
+  left: 0;
+}
+
+.socials a:nth-child(2) {
+  top: 0;
+  left: 116px;
+}
+
+.socials a:nth-child(3) {
+  top: 36px;
+  left: 0;
+}
+
+.socials a:nth-child(4) {
+  top: 36px;
+  left: 116px;
+}
+
+.socials a:nth-child(5) {
+  top: 72px;
+  left: 0;
+}
+
+.socials a:nth-child(6) {
+  top: 72px;
+  left: 116px;
+}
+
+
+.socials a:hover {
+  color: #ebfc56;
+}
+
+
+/* =========================================================
+   ПЛАТФОРМА
+
+   FIGMA:
+   page x = 1074
+   container left = 694
+   ========================================================= */
+
+.footer__column:nth-of-type(2) {
+  top: 43px;
+  left: 314px;
+
+  width: 170px;
+}
+
+
+.footer__column:nth-of-type(2) h3 {
+  width: 124px;
+  height: 26px;
+
+  margin: 0 0 15px;
+}
+
+
+.footer__column:nth-of-type(2) a {
+  display: block;
+
+  height: 21px;
+
+  margin: 0 0 15px;
+
+  color: #c3c3c3;
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21.132px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   КОМПАНИЯ
+
+   FIGMA page x = 1293
+   relative to container = 533
+   ========================================================= */
+
+.footer__column:nth-of-type(3) {
+  top: 43px;
+  left: 533px;
+
+  width: 195px;
+}
+
+
+.footer__column:nth-of-type(3) h3 {
+  width: 107px;
+  height: 26px;
+
+  margin: 0 0 15px;
+}
+
+
+.footer__column:nth-of-type(3) a {
+  display: block;
+
+  width: 195px;
+
+  margin: 0 0 15px;
+
+  color: #c3c3c3;
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21.132px;
+
+  white-space: normal;
+}
+
+
+/*
+   Партнерская программа
+   Figma y: 152 relative footer
+*/
+
+.footer__column:nth-of-type(3) a:nth-of-type(3),
+.footer__column:nth-of-type(3) a:nth-of-type(4) {
+  line-height: 21.132px;
+}
+
+
+/*
+   ВАКАНСИИ
+   ВАЖНО: В FIGMA ОНИ ЖЕЛТЫЕ.
+*/
+
+.footer__column:nth-of-type(3) a:nth-of-type(5) {
+  color: #c3c3c3;
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21.132px;
+}
+
+
+/* =========================================================
+   РЕСУРСЫ
+
+   FIGMA page x = 1508
+   relative = 751
+   ========================================================= */
+
+.footer__column:nth-of-type(4) {
+  top: 43px;
+  left: 751px;
+
+  width: 150px;
+}
+
+
+.footer__column:nth-of-type(4) h3 {
+  width: 94px;
+  height: 26px;
+
+  margin: 0 0 15px;
+}
+
+
+.footer__column:nth-of-type(4) a {
+  display: block;
+
+  height: 21px;
+
+  margin: 0 0 15px;
+
+  color: #c3c3c3;
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21.132px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ЮРИДИЧЕСКАЯ ИНФОРМАЦИЯ
+
+   FIGMA page x = 1686
+   relative = 929
+   ========================================================= */
+
+.footer__column:nth-of-type(5) {
+  top: 43px;
+  left: 929px;
+
+  width: 231px;
+}
+
+
+.footer__column:nth-of-type(5) h3 {
+  width: 231px;
+  height: 52px;
+
+  margin: 0 0 21px;
+
+  color: #fff;
+
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 25.828px;
+
+  text-align: left;
+}
+
+
+.footer__column:nth-of-type(5) a {
+  display: block;
+
+  width: 209px;
+
+  margin: 0 0 15px;
+
+  color: #c3c3c3;
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21.132px;
+
+  white-space: normal;
+}
+
+
+/* =========================================================
+   UP ARROW — PNG
+   FIGMA:
+   page x 380
+   y 296
+   37 x 37
+   ========================================================= */
+
+.footer .scroll-cue {
+  position: absolute;
+
+  top: 296px;
+  bottom: auto;
+  left: 0;
+
+  display: block;
+
+  width: 37px;
+  height: 37px;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 0;
+
+  background:
+    url('assets/icons/scroll-arrow.png')
+    center / 37px 37px
+    no-repeat;
+
+  transform: rotate(180deg);
+
+  pointer-events: none;
+}
+
+.footer .scroll-cue i,
+.footer .scroll-cue span {
+  display: none !important;
+}
+
+
+/* =========================================================
+   DESKTOP LOCK
+   ========================================================= */
+
+@media (min-width: 1200px) {
+
+  .disclaimer,
+  .disclaimer__container {
+    height: 305px;
+  }
+
+  .footer,
+  .footer__container {
+    height: 474px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION
+   ========================================================= */
+
+.mobile-menu {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  display: none;
+  align-items: stretch;
+  justify-content: flex-end;
+  background: rgba(0, 0, 0, .72);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease;
+}
+
+.menu-open .mobile-menu {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-menu__panel {
+  width: min(84vw, 350px);
+  padding: 92px 42px 40px;
+  background: var(--ink);
+  transform: translateX(100%);
+  transition: transform .25s ease;
+}
+
+.menu-open .mobile-menu__panel {
+  transform: translateX(0);
+}
+
+.mobile-menu__close {
+  position: absolute;
+  top: 22px;
+  right: 28px;
+  border: 0;
+  background: transparent;
+  color: var(--acid);
+  font-size: 42px;
+  cursor: pointer;
+}
+
+.mobile-menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  font-size: 20px;
+}
+
+.mobile-menu .account-link {
+  width: 100%;
+  margin-top: 12px;
+}
+
+
+/* =========================================================
+   TABLET / INTERMEDIATE
+   ========================================================= */
+
+@media (max-width: 1199px) and (min-width: 768px) {
+
+  .arrow-list br {
+    display: none;
+  }
+
+  .mobile-separator {
+    display: inline;
+  }
+
+  .page-shell {
+    width: 100%;
+  }
+
+  .container {
+    width: min(calc(100% - 80px), 1000px);
+  }
+
+  .desktop-nav {
+    gap: 25px;
+  }
+
+  .brand-mark {
+    margin-right: 40px;
+  }
+
+  .section-title {
+    font-size: clamp(45px, 5.5vw, 70px);
+  }
+
+  .decision__grid {
+    gap: 40px;
+  }
+
+  .about__copy {
+    width: 55%;
+  }
+
+  .samurai-slot {
+    width: 45%;
+  }
+
+  .feature-grid,
+  .backtests__images {
+    width: 100vw;
+    margin-left: calc((100vw - 100%) / -2);
+  }
+
+  .audience__grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 50px;
+  }
+
+  .stream-slot {
+    width: 100%;
+  }
+
+  .footer__container {
+    grid-template-columns:
+      1.5fr repeat(4, 1fr);
+  }
+}
+
+
+/* =========================================================
+   MOBILE — 420 FIGMA
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  .arrow-list br {
+    display: none;
+  }
+
+  .mobile-separator {
+    display: inline;
+  }
+
+  :root {
+    --container: 300px;
+  }
+
+  html,
+  body {
+    background: var(--ink);
+  }
+
+  .page-shell {
+    width: 100%;
+    max-width:  420px;
+  }
+
+  .container {
+    width: 300px;
+  }
+
+  .section-title {
+    font-size: 30px;
+    line-height: 1.254;
+  }
+
+  .cta {
+    width: 243px;
+    height: 64.226px;
+    border-radius: 20px;
+    font-size: 16.553px;
+  }
+
+  .pill {
+    min-height: 39px;
+    padding: 0 18px;
+    font-size: 13px;
+  }
+
+  .scroll-cue {
+    width: 27px;
+    height: 27px;
+    border-width: 1px;
+  }
+
+  .scroll-cue i {
+    width: 8px;
+    height: 8px;
+    border-width: 1px;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    height: 481px;
+  }
+
+  .header {
+    height: 82px;
+  }
+
+  .brand-mark {
+    width: 50px;
+    height: 50px;
+    margin: 0;
+  }
+
+  .desktop-nav,
+  .header > .account-link {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+    width: 29px;
+    height: 29px;
+    margin-left: auto;
+    padding: 3px 0;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .burger span {
+    width: 29px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--acid);
+  }
+
+  .hero__content {
+    width: 348px;
+    margin-left: -24px;
+    padding-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+    line-height: 1.254;
+  }
+
+  .hero__subtitle {
+    width: 300px;
+    margin: 24px auto 19px;
+    font-size: 15px;
+    line-height: 1.174;
+  }
+
+  .hero .pill {
+    min-height: 39px;
+  }
+
+  .hero .cta {
+    margin-top: 35px;
+  }
+
+  .hero .scroll-cue {
+    display: none;
+  }
+
+
+  /* DECISION */
+
+  .decision {
+    height: 481px;
+  }
+
+  .decision__container {
+    padding-top: 54px;
+  }
+
+  .decision__heading {
+    display: block;
+  }
+
+  .decision__heading h2 {
+    font-size: 35px;
+    line-height: 1.254;
+  }
+
+  .decision__heading span {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 5px 13px;
+    font-size: 13px;
+  }
+
+  .decision__grid {
+    display: block;
+    margin-top: 43px;
+  }
+
+  .decision article {
+    margin-bottom: 45px;
+  }
+
+  .decision article p {
+    font-family: 'Raleway', sans-serif;
+    font-size: 20px;
+  }
+
+  .decision article i {
+    width: 15px;
+    height: 15px;
+    margin: 8px auto 10px;
+    border-width: 1px;
+  }
+
+  .decision article strong {
+    padding: 8px 18px;
+    font-size: 18px;
+    line-height: 1.174;
+  }
+
+  .decision .cta,
+  .decision .scroll-cue {
+    display: none;
+  }
+
+
+/* =========================================================
+   ABOUT — MOBILE 420px
+   FIGMA: 420 x 863
+   ========================================================= */
+
+.about {
+  position: relative;
+  height: 863px;
+  overflow: hidden;
+  background: #0c0b0e;
+}
+
+
+/* =========================================================
+   SAMURAI
+   FIGMA:
+   page left: 29px
+   top: 9px
+   size: 299 x 343
+
+   container начинается на page x = 60px
+   29 - 60 = -31px
+   ========================================================= */
+
+.about .samurai-slot {
+  position: absolute;
+  z-index: 2;
+
+  top: 9px;
+  left: -31px;
+
+  width: 299px;
+  height: 343px;
+
+  margin: 0;
+
+  background-image:
+    url('assets/images/characters/samurai.png');
+
+  background-repeat: no-repeat;
+
+  background-size: cover;
+  background-position: center top;
+}
+
+
+/* =========================================================
+   BINANCE
+   FIGMA Group 69:
+
+   page left: 190px
+   top: -37px
+   161.45 x 161.45
+   rotation: -18.93deg
+
+   container:
+   190 - 60 = 130px
+
+   ВАЖНО:
+   z-index 1 = ЗА самураем
+   ========================================================= */
+
+.about .partner-badge {
+  position: absolute;
+  z-index: 1;
+
+  top: -37px;
+  left: 112px;
+
+  width: 205.1px;
+  height: 205.1px;
+
+  margin: 0;
+
+  background-image:
+    url('assets/images/partner-binance.png');
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  
+  transform: none;
+  transform-origin: center center;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   TEXT AREA
+
+   SHINOBI FIGMA:
+   page left: 60px
+   top: 397px
+
+   container left = 0
+   ========================================================= */
+
+.about .about__copy {
+  position: absolute;
+  z-index: 4;
+
+  top: 397px;
+  left: 0;
+  right: auto;
+
+  width: 360px;
+
+  margin: 0;
+}
+
+
+/* =========================================================
+   SHINOBI
+   FIGMA:
+   161 x 44
+   page left 60
+   top 397
+   Orbitron Bold 35
+   ========================================================= */
+
+.about .about__copy h2 {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 161px;
+  height: 44px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 35px;
+  font-weight: 700;
+  line-height: 35px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   LIST
+
+   Текст начинается:
+   page left = 78px
+
+   container:
+   78 - 60 = 18px
+   ========================================================= */
+
+.about .arrow-list {
+  position: absolute;
+
+  top: 65px;
+  left: 18px;
+
+  width: 326px;
+  height: 250px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+
+  color: #fff;
+
+  font-family: 'Raleway', sans-serif;
+  font-weight: 500;
+
+  text-align: left;
+}
+
+
+/* все пункты позиционируем отдельно */
+
+.about .arrow-list li {
+  position: absolute;
+  left: 0;
+
+  margin: 0;
+  padding: 0;
+
+  text-align: left;
+}
+
+
+/* =========================================================
+   1 TEXT
+   FIGMA:
+   page x 78
+   page y 462
+   301 x 36
+   font 15px
+   ========================================================= */
+
+.about .arrow-list li:nth-child(1) {
+  top: 0;
+
+  width: 301px;
+  height: 36px;
+
+  font-size: 15px;
+  line-height: 15px;
+}
+
+
+/* =========================================================
+   2 TEXT
+   FIGMA:
+   x 78
+   y 523
+   325 x 48
+   font 14
+   ========================================================= */
+
+.about .arrow-list li:nth-child(2) {
+  top: 61px;
+
+  width: 325px;
+  height: 48px;
+
+  font-size: 14px;
+  line-height: 14px;
+}
+
+
+/* =========================================================
+   3 TEXT
+   FIGMA:
+   x 78
+   y 596
+   326 x 48
+   ========================================================= */
+
+.about .arrow-list li:nth-child(3) {
+  top: 134px;
+
+  width: 326px;
+  height: 48px;
+
+  font-size: 14px;
+  line-height: 14px;
+}
+
+
+/* =========================================================
+   4 TEXT
+   FIGMA:
+   x 78
+   y 665
+   287 x 32
+   ========================================================= */
+
+.about .arrow-list li:nth-child(4) {
+  top: 203px;
+
+  width: 287px;
+  height: 32px;
+
+  font-size: 14px;
+  line-height: 14px;
+}
+
+
+/* =========================================================
+   ARROWS
+
+   FIGMA:
+   page left = 29px
+   width = 38px
+
+   текст page left = 78px
+
+   29 - 78 = -49px
+   ========================================================= */
+
+.about .arrow-list li::before {
+  content: '';
+
+  position: absolute;
+
+  left: -49px;
+  right: auto;
+
+  width: 38px;
+  height: 0;
+
+  border: 0;
+  border-top: 2px solid #737373;
+}
+
+
+/* наконечник справа */
+
+.about .arrow-list li::after {
+  content: '';
+
+  position: absolute;
+
+  left: -19px;
+  right: auto;
+
+  width: 8px;
+  height: 8px;
+
+  border: 0;
+  border-top: 2px solid #737373;
+  border-right: 2px solid #737373;
+
+  transform: rotate(45deg);
+}
+
+
+/* =========================================================
+   ТОЧНЫЕ Y СТРЕЛОК ИЗ FIGMA
+
+   page:
+   479
+   547
+   620
+   678
+
+   относительно соответствующих текстов
+   ========================================================= */
+
+.about .arrow-list li:nth-child(1)::before {
+  top: 17px;
+}
+
+.about .arrow-list li:nth-child(1)::after {
+  top: 13px;
+}
+
+
+.about .arrow-list li:nth-child(2)::before {
+  top: 24px;
+}
+
+.about .arrow-list li:nth-child(2)::after {
+  top: 20px;
+}
+
+
+.about .arrow-list li:nth-child(3)::before {
+  top: 24px;
+}
+
+.about .arrow-list li:nth-child(3)::after {
+  top: 20px;
+}
+
+
+.about .arrow-list li:nth-child(4)::before {
+  top: 13px;
+}
+
+.about .arrow-list li:nth-child(4)::after {
+  top: 9px;
+}
+
+
+/* Figma mobile — desktop BR не используем */
+
+.about .arrow-list br {
+  display: none;
+}
+
+.about .mobile-separator {
+  display: inline;
+}
+
+
+/* стрелки прокрутки здесь нет */
+
+.about .scroll-cue {
+  display: none !important;
+}
+
+  /* =========================================================
+     HOW — MOBILE 420px
+     FIGMA: 420 x 863
+     ========================================================= */
+
+  .how {
+    position: relative;
+
+    width: 100%;
+    height: 863px;
+
+    overflow: hidden;
+
+    background: #0c0b0e;
+  }
+
+
+  /*
+   * НИЖНИЙ НАКЛОННЫЙ ФОН
+   *
+   * Figma Rectangle 42:
+   * width: 854.52
+   * height: 171.18
+   * visual left: -269
+   * visual top: 759
+   * rotation: 3.59°
+   * fill: #171717
+   *
+   * top/left ниже компенсируют bounding-box после rotate,
+   * поэтому визуальный край попадает именно в координаты Figma.
+   */
+
+  .how::before {
+    content: '';
+
+    position: absolute;
+    z-index: 0;
+
+    top: 785.6px;
+    left: -264.5px;
+
+    width: 854.52px;
+    height: 171.18px;
+
+    background: #171717;
+
+    transform: rotate(-3.59deg);
+    transform-origin: center center;
+
+    pointer-events: none;
+  }
+
+
+  .how__container {
+    position: relative;
+    z-index: 1;
+
+    width: 300px;
+    height: 863px;
+
+    margin: 0 auto;
+    padding: 0;
+  }
+
+
+  /* =========================================================
+     TITLE
+     Figma:
+     x 60
+     y 32
+     ========================================================= */
+
+  .how .section-title {
+    position: absolute;
+    z-index: 5;
+
+    top: 32px;
+    left: 0;
+
+    width: 316px;
+    height: 38px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 37.62px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+  }
+
+
+  /*
+   * Жёлтая подложка РАБОТАЕТ?
+   *
+   * Figma:
+   * page x 192
+   * page y 36
+   * 184 x 34
+   *
+   * container начинается на page x 60,
+   * поэтому left = 132.
+   */
+
+  .how .section-title mark {
+    position: absolute;
+
+    top: 4px;
+    left: 132px;
+
+    display: block;
+
+    width: 184px;
+    height: 34px;
+
+    padding: 0 5px;
+
+    color: #0c0b0e;
+    background: #ebfc56;
+
+    font: inherit;
+    line-height: 34px;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================================
+     STEPS AREA
+     Используем координаты самой мобильной Figma,
+     а не flow/grid.
+     ========================================================= */
+
+  .steps {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 300px;
+    height: 700px;
+
+    margin: 0;
+    padding: 0;
+  }
+
+
+  /* =========================================================
+     VERTICAL VECTOR
+     Figma Vector 120:
+     page x 60
+     top 108
+     height 549
+     1px white / 63%
+     ========================================================= */
+
+  .steps__line {
+    position: absolute;
+    z-index: 1;
+
+    top: 108px;
+    left: 0;
+
+    width: 1px;
+    height: 549px;
+
+    margin: 0;
+
+    border: 0;
+    border-left: 1px solid rgba(255, 255, 255, .63);
+  }
+
+
+  /* =========================================================
+     COMMON STEP
+     ========================================================= */
+
+  .step {
+    position: absolute;
+    z-index: 2;
+
+    left: 0;
+
+    display: block;
+
+    width: 300px;
+    height: 75px;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+
+    text-align: left;
+
+    cursor: pointer;
+  }
+
+
+  /*
+   * Обнуляем desktop-псевдоэлемент.
+   */
+
+  .step::before {
+    content: '';
+
+    position: absolute;
+    z-index: 4;
+
+    top: 38px;
+    left: -10px;
+
+    display: none;
+
+    width: 19px;
+    height: 19px;
+
+    background: #ffffff;
+
+    transform: none;
+  }
+
+
+  .step.is-active::before {
+    display: block;
+  }
+
+
+  /* =========================================================
+     NUMBERS
+     Orbitron Bold 60
+     line-height 75.24
+     ========================================================= */
+
+  .step span {
+    position: absolute;
+    z-index: 3;
+
+    top: 0;
+
+    display: block;
+
+    height: 75px;
+
+    margin: 0;
+
+    color: rgba(255, 255, 255, .31);
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 75.24px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+
+    opacity: 1;
+  }
+
+
+  .step.is-active span {
+    color: #ebfc56;
+  }
+
+
+  /* =========================================================
+     STEP 1
+     Figma:
+     x 88
+     y 106
+     24 x 75
+
+     container x = 60
+     => left 28
+     ========================================================= */
+
+  .step:nth-of-type(1) {
+    top: 106px;
+  }
+
+  .step:nth-of-type(1) span {
+    left: 28px;
+    width: 24px;
+  }
+
+
+  /* =========================================================
+     STEP 2
+     x 78
+     y 218
+     ========================================================= */
+
+  .step:nth-of-type(2) {
+    top: 218px;
+  }
+
+  .step:nth-of-type(2) span {
+    left: 18px;
+    width: 50px;
+  }
+
+
+  /* =========================================================
+     STEP 3
+     x 81
+     y 331
+     ========================================================= */
+
+  .step:nth-of-type(3) {
+    top: 331px;
+  }
+
+  .step:nth-of-type(3) span {
+    left: 21px;
+    width: 50px;
+  }
+
+
+  /* =========================================================
+     STEP 4
+     x 81
+     y 464
+     ========================================================= */
+
+  .step:nth-of-type(4) {
+    top: 464px;
+  }
+
+  .step:nth-of-type(4) span {
+    left: 21px;
+    width: 44px;
+  }
+
+
+  /* =========================================================
+     STEP 5
+     x 81
+     y 582
+     ========================================================= */
+
+  .step:nth-of-type(5) {
+    top: 582px;
+  }
+
+  .step:nth-of-type(5) span {
+    left: 21px;
+    width: 50px;
+  }
+
+
+  /* =========================================================
+     ACTIVE STEP TEXT
+     Первый экран Figma:
+
+     page x 148
+     page y 131
+     129 x 36
+
+     container x = 60
+     => left 88
+     ========================================================= */
+
+  .step p {
+    position: absolute;
+
+    top: 25px;
+    left: 88px;
+
+    visibility: hidden;
+
+    width: 170px;
+    min-height: 36px;
+
+    margin: 0;
+    padding: 0;
+
+    color: #ffffff;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 17.61px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+  }
+
+
+  .step:nth-of-type(1) p {
+    width: 129px;
+  }
+
+
+  .step.is-active p {
+    visibility: visible;
+  }
+
+
+  /* =========================================================
+     OUTLINE SHINOBI RIBBON
+
+     Figma:
+     visual left: -443px от mobile frame
+     visual top: 730px
+     intrinsic: 1091 x 47
+     Orbitron Medium 37.59
+     stroke .38px
+     #888 52%
+     rotation 3.87°
+
+     ВАЖНО:
+     ribbon лежит ВНУТРИ 300px container.
+     Container начинается на x = 60.
+     Поэтому figma -443 превращается примерно в -503.
+     ========================================================= */
+
+  .how .word-ribbon {
+    position: absolute;
+    z-index: 2;
+
+    /*
+     * Эти координаты учитывают и:
+     * 1) 60px отступ container,
+     * 2) расширение bounding box при rotate().
+     */
+
+    top: 766.8px;
+    right: auto;
+    bottom: auto;
+    left: -502.7px;
+
+    display: block;
+
+    width: 1091px;
+    height: 47px;
+
+    margin: 0;
+
+    overflow: visible;
+
+    color: transparent;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 37.59px;
+    font-weight: 500;
+    line-height: 47.136px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+
+    -webkit-text-stroke:
+      .376px rgba(136, 136, 136, .52);
+
+    transform: rotate(-3.87deg);
+    transform-origin: center center;
+
+    pointer-events: none;
+  }
+
+
+  /* мобильной scroll-arrow здесь нет */
+
+  .how .scroll-cue {
+    display: none !important;
+  }
+
+
+  /* MONEY */
+
+  .money {
+    height: 516px;
+  }
+
+  .money__container {
+    display: block;
+    padding-top: 0;
+    text-align: left;
+  }
+
+  .money__container > div {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    text-align: left;
+  }
+
+  .money em,
+  .money h2 {
+    position: absolute;
+    display: block;
+    margin: 0;
+  }
+
+  .money em {
+    height: 23px;
+    font-size: 20px;
+    line-height: 23.48px;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .money em::after {
+    content: '';
+    position: absolute;
+    top: 26px;
+    height: 2px;
+    background: #faff00;
+  }
+
+  .money__container > div:nth-child(1) em {
+    top: 16px;
+    left: 1px;
+    width: 90px;
+  }
+
+  .money__container > div:nth-child(1) em::after {
+    left: -5px;
+    width: 93px;
+  }
+
+  .money__container > div:nth-child(1) h2 {
+    top: 79px;
+    left: 67px;
+    width: 165px;
+    height: 50px;
+    font-size: 40px;
+    line-height: 50.16px;
+  }
+
+  .money__container > div:nth-child(2) em {
+    top: 185px;
+    left: 1px;
+    width: 41px;
+  }
+
+  .money__container > div:nth-child(2) em::after {
+    left: -8px;
+    width: 53px;
+  }
+
+  .money__container > div:nth-child(2) h2 {
+    top: 243px;
+    left: 49px;
+    width: 201px;
+    height: 50px;
+    font-size: 40px;
+    line-height: 50.16px;
+  }
+
+  .money .cta {
+    position: absolute;
+    top: 348px;
+    left: 27px;
+    width: 246px;
+    height: 65.019px;
+    margin: 0;
+  }
+
+  .money .scroll-cue {
+    display: none;
+  }
+
+
+  /* =========================================================
+     FEATURES — MOBILE
+     FIGMA: 420 x 624
+     ========================================================= */
+
+  .features {
+    position: relative;
+
+    width: 100%;
+    height: 624px;
+
+    margin: 0;
+
+    overflow: hidden;
+
+    background: #171717;
+  }
+
+
+  .features__container {
+    position: relative;
+
+    width: 300px;
+    height: 624px;
+
+    margin: 0 auto;
+    padding: 0;
+  }
+
+
+  /* =========================================================
+     TITLE
+     FIGMA:
+     x: 60
+     y: 32
+     316 x 28
+     ========================================================= */
+
+  .features .section-title {
+    position: absolute;
+    z-index: 3;
+
+    top: 32px;
+    left: 0;
+
+    width: 316px;
+    height: 28px;
+
+    margin: 0;
+    padding: 0;
+
+    color: #ffffff;
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 28.392px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================================
+     YELLOW SHINOBI BACKGROUND
+
+     FIGMA:
+     page x: 222
+     page y: 31
+     159 x 34
+
+     container starts at x = 60
+     => left = 162px
+     ========================================================= */
+
+  .features .section-title mark {
+    position: absolute;
+
+    top: -1px;
+    left: 162px;
+
+    display: block;
+
+    box-sizing: border-box;
+
+    width: 159px;
+    height: 34px;
+
+    margin: 0;
+    padding: 1px 5px 0;
+
+    color: #0c0b0e;
+    background: #eafc52;
+
+    font: inherit;
+    line-height: 28.392px;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================================
+     SPOILER BACKGROUND
+
+     FIGMA:
+     page x: 47
+     page y: 76
+     209 x 33.033
+
+     container x = 60
+     => left = -13px
+     ========================================================= */
+
+  .features .pill {
+    position: absolute;
+    z-index: 2;
+
+    top: 76px;
+    left: -13px;
+
+    display: block;
+
+    width: 209px;
+    height: 33.033px;
+    min-height: 0;
+
+    margin: 0;
+    padding: 8px 13px 0;
+
+    border: 0;
+    border-radius: 12.705px;
+
+    color: #ebfc56;
+
+    background:
+      linear-gradient(
+        180deg,
+        #1b1b1b 0%,
+        rgba(27, 27, 27, 0) 100%
+      );
+
+    box-shadow:
+      0 2.541px 9.529px #000000;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 17.61px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+
+    white-space: nowrap;
+  }
+
+
+  /* =========================================================
+     FEATURES LIST
+
+     В FIGMA:
+     dots x = 60
+     text x = 79
+
+     container starts x = 60
+     therefore:
+     dot left = 0
+     text left = 19
+     ========================================================= */
+
+  .feature-grid {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 300px;
+    height: 624px;
+
+    margin: 0;
+    padding: 0;
+  }
+
+
+  .feature-grid div {
+    position: absolute;
+
+    left: 19px;
+
+    display: block;
+
+    min-width: 0;
+    min-height: 0;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+
+    color: #ffffff;
+    background: transparent;
+
+    box-shadow: none;
+
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 15.262px;
+
+    letter-spacing: 0;
+
+    text-align: left;
+
+    white-space: normal;
+  }
+
+
+  /* =========================================================
+     DOT — OUTER CIRCLE
+
+     FIGMA:
+     11 x 11
+     stroke 0.44
+     #EBFC56
+     ========================================================= */
+
+  .feature-grid div::before {
+    content: '';
+
+    position: absolute;
+
+    left: -19px;
+    top: var(--dot-top);
+
+    display: block;
+
+    box-sizing: border-box;
+
+    width: 11px;
+    height: 11px;
+
+    border: .44px solid #ebfc56;
+    border-radius: 50%;
+
+    background: transparent;
+
+    box-shadow: none;
+
+    transform: none;
+  }
+
+
+  /* =========================================================
+     DOT — INNER CIRCLE
+
+     FIGMA:
+     6.6 x 6.6
+     offset inside outer = 2.2px
+     ========================================================= */
+
+  .feature-grid div::after {
+    content: '';
+
+    position: absolute;
+
+    left: -16.8px;
+    top: calc(var(--dot-top) + 2.2px);
+
+    display: block;
+
+    width: 6.6px;
+    height: 6.6px;
+
+    border: 0;
+    border-radius: 50%;
+
+    background: #ebfc56;
+
+    transform: none;
+  }
+
+
+  /* =========================================================
+     1
+     Автоматические Take profit/ Stop loss
+
+     FIGMA:
+     x 79
+     y 138
+     242 x 15
+
+     DOM child = 3
+     ========================================================= */
+
+  .feature-grid div:nth-child(3) {
+    top: 138px;
+
+    width: 242px;
+    height: 15px;
+
+    --dot-top: 2px;
+  }
+
+
+  /* =========================================================
+     2
+     Технический анализ на основе AI
+
+     FIGMA:
+     x 79
+     y 168
+     219 x 15
+
+     DOM child = 6
+     ========================================================= */
+
+  .feature-grid div:nth-child(6) {
+    top: 168px;
+
+    width: 219px;
+    height: 15px;
+
+    --dot-top: 1px;
+  }
+
+
+  /* =========================================================
+     3
+     Объединение в одну: DCA/ GRID/
+     Combo стратегий
+
+     FIGMA:
+     x 79
+     y 198
+     238 x 30
+
+     DOM child = 2
+     ========================================================= */
+
+  .feature-grid div:nth-child(2) {
+    top: 198px;
+
+    width: 238px;
+    height: 30px;
+
+    --dot-top: 9px;
+  }
+
+
+  /* =========================================================
+     4
+     Учет спредов и проскальзывания
+
+     FIGMA:
+     x 79
+     y 243
+     216 x 15
+
+     DOM child = 8
+     ========================================================= */
+
+  .feature-grid div:nth-child(8) {
+    top: 243px;
+
+    width: 216px;
+    height: 15px;
+
+    --dot-top: 2px;
+  }
+
+
+  /* =========================================================
+     5
+     Работает с топ-30 торговых пар
+
+     FIGMA:
+     x 79
+     y 273
+     228 x 15
+
+     DOM child = 1
+     ========================================================= */
+
+  .feature-grid div:nth-child(1) {
+    top: 273px;
+
+    width: 228px;
+    height: 15px;
+
+    --dot-top: 1px;
+  }
+
+
+  /* =========================================================
+     6
+     Поддержка скальпинга
+
+     FIGMA:
+     x 79
+     y 303
+     147 x 15
+
+     DOM child = 4
+     ========================================================= */
+
+  .feature-grid div:nth-child(4) {
+    top: 303px;
+
+    width: 147px;
+    height: 15px;
+
+    --dot-top: 2px;
+  }
+
+
+  /* =========================================================
+     7
+     Работа с фьючерсами
+
+     FIGMA:
+     x 79
+     y 333
+     199 x 15
+
+     DOM child = 5
+     ========================================================= */
+
+  .feature-grid div:nth-child(5) {
+    top: 333px;
+
+    width: 199px;
+    height: 15px;
+
+    --dot-top: 2px;
+  }
+
+
+  /* =========================================================
+     8
+     Работа в Long/ Short
+
+     FIGMA:
+     x 79
+     y 363
+     164 x 15
+
+     DOM child = 7
+     ========================================================= */
+
+  .feature-grid div:nth-child(7) {
+    top: 363px;
+
+    width: 164px;
+    height: 15px;
+
+    --dot-top: 0px;
+  }
+
+
+  /* =========================================================
+     9
+     Настройка сигналов на запуски
+     из сторонних источников
+
+     FIGMA:
+     x 79
+     y 396
+     210 x 30
+
+     DOM child = 9
+     ========================================================= */
+
+  .feature-grid div:nth-child(9) {
+    top: 396px;
+
+    width: 210px;
+    height: 30px;
+
+    --dot-top: 9px;
+  }
+
+
+  /* =========================================================
+     10
+     Работа на любом устройстве:
+     desktop, mobile, tablet
+
+     FIGMA:
+     x 79
+     y 445
+     225 x 30
+
+     DOM child = 10
+     ========================================================= */
+
+  .feature-grid div:nth-child(10) {
+    top: 445px;
+
+    width: 225px;
+    height: 30px;
+
+    --dot-top: 9px;
+  }
+
+
+  /* =========================================================
+     11
+     Отправка алертов на почту в
+     приложении или Web Hook
+
+     FIGMA:
+     x 79
+     y 490
+     234 x 30
+
+     DOM child = 11
+     ========================================================= */
+
+  .feature-grid div:nth-child(11) {
+    top: 490px;
+
+    width: 234px;
+    height: 30px;
+
+    --dot-top: 9px;
+  }
+
+
+  /* =========================================================
+     12
+     Динамические трейлинг-стопы
+
+     FIGMA:
+     x 79
+     y 539
+     243 x 15
+
+     DOM child = 12
+     ========================================================= */
+
+  .feature-grid div:nth-child(12) {
+    top: 539px;
+
+    width: 243px;
+    height: 15px;
+
+    --dot-top: 1px;
+  }
+
+
+  .features .scroll-cue {
+    display: none !important;
+  }
+
+
+  /* MARKET */
+
+  .market {
+    height: 496px;
+  }
+
+  .market__container {
+    width: 420px;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .market h2 {
+    font-size: 30px;
+  }
+
+  .market__top,
+  .market__middle {
+    position: static;
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .market__top h2 {
+    position: absolute;
+    top: 44px;
+    left: 60px;
+    width: 283px;
+    height: 38px;
+    white-space: nowrap;
+  }
+
+  .market__top p {
+    position: absolute;
+    top: 87px;
+    left: 60px;
+    width: 314px;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 14px;
+    line-height: 16.436px;
+    text-align: left;
+  }
+
+  .market__top::after {
+    content: '';
+    position: absolute;
+    top: 133px;
+    left: 60px;
+    width: 349px;
+    border-top: 1px solid #737373;
+  }
+
+  .market__middle h2 {
+    position: absolute;
+    top: 168px;
+    left: 93px;
+    width: 268px;
+    height: 38px;
+    padding: 0;
+    border: 0;
+    white-space: nowrap;
+  }
+
+  .market__middle p {
+    position: absolute;
+    top: 211px;
+    left: 118px;
+    width: 243px;
+    height: 32px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 16.436px;
+    text-align: right;
+  }
+
+  .market__middle::after {
+    content: '';
+    position: absolute;
+    top: 252px;
+    left: 11px;
+    width: 349px;
+    border-top: 1px solid #737373;
+  }
+
+  .market__bottom {
+    position: static;
+    display: block;
+    width: auto;
+    margin: 0;
+  }
+
+  .market__bottom i {
+    position: absolute;
+    top: 339px;
+    left: 60px;
+    width: 167px;
+    border-width: 2px;
+  }
+
+  .market__bottom i::after {
+    width: 13px;
+    height: 13px;
+    margin-top: -8px;
+    border-width: 2px;
+  }
+
+  .market .star-cta {
+    position: absolute;
+    top: 277px;
+    left: 249px;
+    width: 132px;
+    height: 116px;
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .market .scroll-cue {
+    display: none;
+  }
+
+
+  /* AUDIENCE */
+
+  .audience {
+    height: 886px;
+  }
+
+  .audience__container {
+    padding-top: 28px;
+  }
+
+  .audience .section-title {
+    text-align: left;
+  }
+
+  .audience__grid {
+    display: block;
+    margin-top: 76px;
+  }
+
+.audience article {
+  position: relative;
+
+  width: 300px;
+  height: 291px;
+
+  margin-bottom: 18px;
+  padding: 17px 38px;
+
+  overflow: hidden;
+
+  border: 0;
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(32, 32, 32, .38) 0%,
+      rgba(0, 0, 0, 0) 100%
+    );
+
+  box-shadow:
+    inset -26.83px 26.83px 26.83px rgba(255, 255, 255, .051),
+    inset 26.83px -26.83px 26.83px rgba(12, 12, 12, .051);
+}
+
+.audience article::before {
+  content: '';
+
+  position: absolute;
+  z-index: 1;
+
+  inset: 0;
+
+  border-radius: 20px;
+
+  padding: 1px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 1) 0%,
+      rgba(255, 255, 255, .65) 35%,
+      rgba(255, 255, 255, .22) 72%,
+      rgba(255, 255, 255, 0) 100%
+    );
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  -webkit-mask-composite: xor;
+
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  mask-composite: exclude;
+
+  pointer-events: none;
+}
+
+.audience article > * {
+  position: relative;
+  z-index: 2;
+}
+
+  .audience-icon {
+    width: 86px;
+    height: 86px;
+  }
+
+  .audience h3 {
+    margin: 17px 0 31px;
+    font-size: 20px;
+  }
+
+  .audience p {
+    font-size: 14px;
+  }
+
+  .audience .scroll-cue {
+    display: none;
+  }
+
+
+  /* =======================================================
+     TRUTH MOBILE
+     FIGMA: 420 x 683
+     ======================================================= */
+
+  .truth {
+    position: relative;
+    height: 683px;
+    background: #0c0b0e;
+  }
+
+  .truth::before {
+    top: 378px;
+    left: 0;
+    width: 100%;
+    height: 305px;
+    background: #171717;
+  }
+
+  .truth__container {
+    width: 300px;
+    height: 683px;
+    padding: 0;
+    text-align: left;
+  }
+
+  .truth__eyebrow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 313px;
+    height: 25px;
+    margin: 0;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 25.08px;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .truth__question {
+    position: absolute;
+    top: 33px;
+    left: 158px;
+    display: block;
+    width: 155px;
+    height: 23px;
+    margin: 0;
+    color: #ebfc56;
+    font-family: 'Raleway', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 23.48px;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .truth__title {
+    position: absolute;
+    top: 73px;
+    left: 105px;
+    width: 161px;
+    height: 44px;
+    margin: 0;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 43.89px;
+    text-align: left;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .truth__copy {
+    position: absolute;
+    top: 137px;
+    left: 0;
+    width: 290px;
+    height: 54px;
+    margin: 0;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 18.382px;
+    text-align: left;
+  }
+
+  .truth__copy i {
+    color: #888;
+    font-weight: 500;
+    font-style: italic;
+  }
+
+  .truth__desktop-break {
+    display: none;
+  }
+
+  .truth__pill {
+    position: absolute;
+    top: 211px;
+    left: 0;
+    display: block;
+    width: 209px;
+    height: 28px;
+    margin: 0;
+    padding: 6px 18px 0;
+    overflow: hidden;
+    border-radius: 17.554px;
+    color: #ebfc56;
+    background:
+      linear-gradient(
+        180deg,
+        #1b1b1b 0%,
+        rgba(27, 27, 27, 0) 100%
+      );
+    box-shadow:
+      0 3.511px 13.166px #000;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 15.262px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+.result-orbit {
+  position: absolute;
+  z-index: 5;
+
+  top: 316.35px;
+  left: 74.35px;
+
+  width: 149.81px;
+  height: 149.81px;
+
+  margin: 0;
+
+  border: 0.99px solid #EBFC56;
+  border-radius: 50%;
+
+  background: transparent;
+
+  box-sizing: border-box;
+  isolation: isolate;
+}
+
+/* тёмный круг позади жёлтого */
+.result-orbit::before {
+  content: '';
+
+  position: absolute;
+  z-index: -1;
+
+  /* компенсация границы самого result-orbit */
+  top: -14.35px;
+  left: -14.35px;
+
+  width: 177px;
+  height: 177px;
+
+  border-radius: 50%;
+  background: #171717;
+}
+
+
+/* =========================================================
+   НИЖНИЙ ПОЛУКРУГ ИЗ FIGMA
+   252 × 114.71
+   ========================================================= */
+
+.truth__arc {
+  position: absolute;
+  z-index: 2;
+
+  top: 380px;
+  left: 24px;
+
+  display: block;
+
+  width: 252px;
+  height: 114.71px;
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+/*
+  Создаём полный эллипс высотой 229.42,
+  но показываем только его нижнюю половину.
+*/
+.truth__arc::before {
+  content: '';
+
+  position: absolute;
+
+  left: 0;
+  top: -114.71px;
+
+  width: 252px;
+  height: 229.42px;
+
+  box-sizing: border-box;
+
+  border: 1.77px solid rgba(255, 255, 255, 0.27);
+  border-radius: 50%;
+
+  background: transparent;
+}
+
+  .truth__promise {
+    position: absolute;
+    z-index: 4;
+    top: 516px;
+    left: 10px;
+    width: 281px;
+    height: 28px;
+    margin: 0;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 13.788px;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .truth__promise-desktop {
+    display: none;
+  }
+
+  .truth__promise-mobile {
+    display: inline;
+  }
+
+  .truth__promise b {
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .truth__cta {
+    position: absolute;
+    z-index: 4;
+    top: 576px;
+    left: 29px;
+    width: 243px;
+    height: 64.226px;
+    margin: 0;
+    border-radius: 20px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 16.553px;
+    font-weight: 700;
+    line-height: 19.433px;
+  }
+
+  .truth__ribbon {
+    display: none;
+  }
+
+
+/* =========================================================
+   BACKTESTS MOBILE
+   FIGMA: 420 x 472
+   ========================================================= */
+
+.backtests {
+  position: relative;
+  width: 100%;
+  height: 472px;
+  overflow: hidden;
+  background: #0c0b0e;
+}
+
+.backtests__container {
+  position: relative;
+  width: 420px;
+  height: 472px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.backtests__title {
+  position: absolute;
+  z-index: 10;
+
+  top: 45px;
+  left: 60px;
+
+  width: 263px;
+  height: 76px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 37.62px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: normal;
+}
+
+.backtests-slider {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 420px;
+  height: 472px;
+
+  overflow: hidden;
+}
+
+.backtests-track {
+  position: relative;
+
+  width: 420px;
+  height: 472px;
+}
+
+
+/* центральное изображение */
+
+.backtest-slide.is-center {
+  z-index: 4;
+
+  top: 185px;
+  left: 46px;
+
+  width: 327px;
+  height: 171px;
+
+  opacity: 1;
+
+  transform: none;
+}
+
+
+/* левое изображение */
+
+.backtest-slide.is-left {
+  z-index: 2;
+
+  top: 200px;
+  left: -244px;
+
+  width: 269px;
+  height: 141px;
+
+  opacity: 1;
+
+  transform: none;
+}
+
+
+/* правое изображение */
+
+.backtest-slide.is-right {
+  z-index: 2;
+
+  top: 200px;
+  left: 394px;
+
+  width: 269px;
+  height: 141px;
+
+  opacity: 1;
+
+  transform: none;
+}
+
+
+.backtest-slide.is-hidden-left {
+  top: 200px;
+  left: -550px;
+
+  width: 269px;
+  height: 141px;
+
+  opacity: 0;
+}
+
+
+.backtest-slide.is-hidden-right {
+  top: 200px;
+  left: 700px;
+
+  width: 269px;
+  height: 141px;
+
+  opacity: 0;
+}
+
+
+.backtest-slide img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: fill;
+}
+
+
+.backtests__scroll,
+.backtests .scroll-cue {
+  display: none !important;
+}
+
+
+/* =========================================================
+   STREAM MOBILE
+   FIGMA: 420 x 463
+   ========================================================= */
+
+.stream {
+  position: relative;
+
+  width: 100%;
+  height: 463px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.stream__container {
+  position: relative;
+
+  width: 420px;
+  height: 463px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+.stream .section-title {
+  position: absolute;
+
+  top: 46px;
+  left: 60px;
+
+  width: 273px;
+  height: 38px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 37.62px;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+
+.stream p {
+  position: absolute;
+
+  top: 89px;
+  left: 60px;
+
+  width: 286px;
+  height: 20px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 20.202px;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+.stream-slot {
+  position: absolute;
+
+  top: 147px;
+  left: -55px;
+
+  width: 581px;
+  height: 227px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  border: 1px solid #fff;
+  border-radius: 20px;
+
+  background: transparent;
+}
+
+
+.stream-slot::before {
+  content: '';
+
+  position: absolute;
+
+  top: 88px;
+  left: 239px;
+
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+
+  background: #fff;
+}
+
+
+.stream .scroll-cue {
+  display: none !important;
+}
+
+
+/* =========================================================
+   AFFILIATE MOBILE
+   FIGMA: 420 x 1098
+   ========================================================= */
+
+.affiliate {
+  position: relative;
+
+  width: 100%;
+  height: 1098px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.affiliate__container {
+  position: relative;
+
+  width: 420px;
+  height: 1098px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+.affiliate .desktop-only {
+  display: none !important;
+}
+
+.affiliate .mobile-only {
+  display: block;
+}
+
+
+/* TITLE */
+
+.affiliate .section-title.mobile-only {
+  position: absolute;
+
+  top: 58px;
+  left: 60px;
+
+  width: 310px;
+  height: 76px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Orbitron', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 37.62px;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: normal;
+}
+
+
+.affiliate .section-title.mobile-only mark {
+  display: block;
+
+  width: 293px;
+  height: 34px;
+
+  margin: 4px 0 0;
+  padding: 0 9px;
+
+  color: #0c0b0e;
+  background: #ebfc56;
+
+  font: inherit;
+  line-height: 34px;
+}
+
+
+/* GRID */
+
+.affiliate-grid {
+  position: absolute;
+
+  inset: 0;
+
+  display: block;
+
+  width: 420px;
+  height: 1098px;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* CARDS */
+
+.affiliate article {
+  position: absolute;
+
+  display: block;
+
+  left: 25px;
+
+  width: 370px;
+  height: 161px;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+
+  border: 0;
+  border-radius: 13.528px;
+
+  background: #1d1c1f;
+}
+
+
+.affiliate article:nth-of-type(1) {
+  top: 170px;
+}
+
+.affiliate article:nth-of-type(2) {
+  top: 346px;
+}
+
+.affiliate article:nth-of-type(3) {
+  top: 522px;
+}
+
+.affiliate article:nth-of-type(4) {
+  top: 698px;
+}
+
+.affiliate article:nth-of-type(5) {
+  top: 874px;
+}
+
+
+/* decorative corner circle */
+
+.affiliate article::after {
+  content: '';
+
+  position: absolute;
+
+  top: -67.64px;
+  left: 259.74px;
+
+  width: 135.28px;
+  height: 135.28px;
+
+  border-radius: 50%;
+
+  background: #343339;
+
+  opacity: .4;
+}
+
+
+/* ICON 1 */
+
+.affiliate article:nth-of-type(1) .affiliate-icon {
+  top: 10px;
+  left: 138px;
+
+  width: 82.523px;
+  height: 82.523px;
+
+  background-image:
+    url('assets/icons/affiliate-monitor.png');
+
+  background-size:
+    68.769px 61.892px;
+
+  background-position:
+    6.878px 10.315px;
+}
+
+
+/* ICON 2 */
+
+.affiliate article:nth-of-type(2) .affiliate-icon {
+  top: 18px;
+  left: 155px;
+
+  width: 69px;
+  height: 69px;
+
+  background-image:
+    url('assets/icons/affiliate-link.png');
+
+  background-size:
+    57.175px 57.118px;
+
+  background-position:
+    5.908px 5.94px;
+}
+
+
+/* ICON 3 */
+
+.affiliate article:nth-of-type(3) .affiliate-icon {
+  top: 13px;
+  left: 148px;
+
+  width: 75px;
+  height: 75px;
+
+  background-image:
+    url('assets/icons/affiliate-users.png');
+
+  background-size:
+    68.75px 56.25px;
+
+  background-position:
+    3.125px 9.375px;
+}
+
+
+/* ICON 4 */
+
+.affiliate article:nth-of-type(4) .affiliate-icon {
+  top: 3px;
+  left: 155px;
+
+  width: 78px;
+  height: 78px;
+
+  background-image:
+    url('assets/icons/affiliate-user-plus.png');
+
+  background-size:
+    71.5px 58.5px;
+
+  background-position:
+    3.25px 9.75px;
+}
+
+
+/* ICON 5 */
+
+.affiliate article:nth-of-type(5) .affiliate-icon {
+  top: 9px;
+  left: 149px;
+
+  width: 72px;
+  height: 72px;
+
+  background-image:
+    url('assets/icons/affiliate-percent.png');
+
+  background-size:
+    48px 48px;
+
+  background-position:
+    12px 12px;
+}
+
+
+/* TEXT */
+
+.affiliate article p {
+  position: absolute;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 16.436px;
+
+  letter-spacing: 0;
+
+  text-align: center;
+}
+
+
+/* card 1 */
+
+.affiliate article:nth-of-type(1) p {
+  top: 101px;
+  left: 63px;
+
+  width: 217px;
+  height: 16px;
+
+  white-space: nowrap;
+}
+
+
+/* card 2 */
+
+.affiliate article:nth-of-type(2) p {
+  top: 102px;
+  left: 41px;
+
+  width: 289px;
+  height: 32px;
+}
+
+
+/* card 3 */
+
+.affiliate article:nth-of-type(3) p {
+  top: 96px;
+  left: 60px;
+
+  width: 249px;
+  height: 32px;
+}
+
+
+/* card 4 */
+
+.affiliate article:nth-of-type(4) p {
+  top: 85px;
+  left: 36px;
+
+  width: 298px;
+  height: 48px;
+}
+
+
+/* card 5 */
+
+.affiliate article:nth-of-type(5) p {
+  top: 86px;
+  left: 52px;
+
+  width: 266px;
+  height: 48px;
+}
+
+
+.affiliate-grid > .cta,
+.affiliate .scroll-cue {
+  display: none !important;
+}
+
+/* =========================================================
+   DISCLAIMER MOBILE
+   FIGMA: 420 x 251
+   ========================================================= */
+
+.disclaimer {
+  position: relative;
+
+  width: 100%;
+  height: 251px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.disclaimer__container {
+  position: relative;
+
+  width: 420px;
+  height: 251px;
+
+  margin: 0 auto;
+  padding: 0;
+
+  text-align: center;
+}
+
+
+.disclaimer h2 {
+  position: absolute;
+
+  top: 37px;
+  left: 104px;
+
+  width: 211px;
+  height: 35px;
+
+  margin: 0;
+
+  color: #b20000;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 35.22px;
+
+  letter-spacing: 0;
+
+  text-align: left;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+
+.disclaimer p {
+  position: absolute;
+
+  top: 80px;
+  left: 55px;
+
+  width: 310px;
+  height: 117px;
+
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 12.914px;
+
+  letter-spacing: 0;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   FOOTER MOBILE
+   FIGMA: 420 x 517
+   ========================================================= */
+
+.footer {
+  position: relative;
+
+  width: 100%;
+  height: 517px;
+
+  margin: 0;
+
+  overflow: hidden;
+
+  background: #0c0b0e;
+}
+
+
+.footer__container {
+  position: relative;
+
+  display: block;
+
+  width: 420px;
+  height: 517px;
+
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+/* скрываем desktop links */
+
+.footer__column a {
+  display: none !important;
+}
+
+
+/* =========================================================
+   HEADINGS
+   ========================================================= */
+
+.footer__column {
+  position: absolute;
+
+  width: auto;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+.footer__column h3 {
+  margin: 0;
+
+  color: #fff;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 21.132px;
+
+  letter-spacing: 0;
+
+  white-space: nowrap;
+}
+
+
+/* Платформа */
+
+.footer__column:nth-of-type(2) {
+  top: 21px;
+  left: 60px;
+
+  width: 101px;
+}
+
+.footer__column:nth-of-type(2) h3 {
+  width: 101px;
+  height: 21px;
+
+  margin: 0;
+}
+
+
+/* Компания */
+
+.footer__column:nth-of-type(3) {
+  top: 72px;
+  left: 60px;
+
+  width: 88px;
+}
+
+.footer__column:nth-of-type(3) h3 {
+  width: 88px;
+  height: 21px;
+
+  margin: 0;
+}
+
+
+/* Ресурсы */
+
+.footer__column:nth-of-type(4) {
+  top: 128px;
+  left: 60px;
+
+  width: 77px;
+}
+
+.footer__column:nth-of-type(4) h3 {
+  width: 77px;
+  height: 21px;
+
+  margin: 0;
+}
+
+
+/* Юридическая информация */
+
+.footer__column:nth-of-type(5) {
+  top: 184px;
+  left: 60px;
+
+  width: 246px;
+}
+
+.footer__column:nth-of-type(5) h3 {
+  width: 246px;
+  height: 21px;
+
+  margin: 0;
+
+  font-size: 18px;
+  line-height: 21.132px;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ADDRESS
+   ========================================================= */
+
+.footer__address {
+  position: absolute;
+
+  top: 249px;
+  left: 60px;
+
+  width: 268px;
+  height: 197px;
+
+  margin: 0;
+}
+
+
+.footer__address p {
+  position: absolute;
+
+  left: 0;
+
+  height: 19px;
+
+  margin: 0;
+
+  color: #c3c3c3;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 18.784px;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+.footer__address p:nth-child(1) {
+  top: 0;
+}
+
+.footer__address p:nth-child(2) {
+  top: 32px;
+}
+
+.footer__address p:nth-child(3) {
+  top: 64px;
+}
+
+
+/* =========================================================
+   SOCIALS
+   page y starts at 353
+   address starts at 249
+   353 - 249 = 104
+   ========================================================= */
+
+.socials {
+  position: absolute;
+
+  top: 104px;
+  left: 0;
+
+  display: block;
+
+  width: 205px;
+  height: 93px;
+
+  margin: 0;
+}
+
+
+.socials a {
+  position: absolute;
+
+  display: block !important;
+
+  height: 21px;
+
+  margin: 0;
+
+  color: #ebfc56;
+
+  font-family: 'Raleway', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 21.132px;
+
+  text-align: left;
+
+  white-space: nowrap;
+}
+
+
+.socials a:nth-child(1) {
+  top: 0;
+  left: 0;
+}
+
+.socials a:nth-child(2) {
+  top: 0;
+  left: 134px;
+}
+
+.socials a:nth-child(3) {
+  top: 36px;
+  left: 0;
+}
+
+.socials a:nth-child(4) {
+  top: 36px;
+  left: 134px;
+}
+
+.socials a:nth-child(5) {
+  top: 72px;
+  left: 0;
+}
+
+.socials a:nth-child(6) {
+  top: 72px;
+  left: 134px;
+}
+
+
+/* footer arrow отсутствует на mobile */
+
+.footer .scroll-cue {
+  display: none !important;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 419px) {
+
+  .page-shell {
+    min-width: 320px;
+  }
+
+  .container {
+    width: min(300px, calc(100% - 40px));
+  }
+
+  .market__container {
+    width: min(420px, 100%);
+  }
+
+  .affiliate__container {
+    width: min(350px, calc(100% - 24px));
+  }
+
+}
+
+
+/* =========================================================
+   SCROLL ARROW PNG — FINAL DESKTOP FIX
+   ========================================================= */
+
+.scroll-cue,
+.backtests__scroll,
+.pricing__scroll {
+  background-image: url('assets/icons/scroll-arrow.png') !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 37px 37px !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+.scroll-cue i,
+.scroll-cue span,
+.backtests__scroll i,
+.backtests__scroll span,
+.pricing__scroll i,
+.pricing__scroll span {
+  display: none !important;
+}
+
+.scroll-cue::before,
+.scroll-cue::after,
+.backtests__scroll::before,
+.backtests__scroll::after,
+.pricing__scroll::before,
+.pricing__scroll::after {
+  content: none !important;
+  display: none !important;
+}
+
+
+/* footer — та же PNG, но вверх */
+
+.footer .scroll-cue {
+  transform: rotate(180deg) !important;
+}
+
+/* =========================================================
+   SCROLL ARROWS — EXACT FIGMA DESKTOP POSITIONS
+   ========================================================= */
+
+@media (min-width: 1200px) {
+
+  /* 1. HERO
+     Figma: x 942 / y 678 / 37x37
+  */
+  .hero .scroll-cue {
+    top: 678px;
+    right: auto;
+    bottom: auto;
+    left: 580.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 2. DECISION
+     Figma: x 942 / y 618 / 37x37
+  */
+  .decision .scroll-cue {
+    top: 618px;
+    right: auto;
+    bottom: auto;
+    left: 580.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 3. ABOUT
+     Figma: x 960 / y 887
+     Здесь стрелка специально чуть правее центра
+  */
+  .about .scroll-cue {
+    top: 887px;
+    right: auto;
+    bottom: auto;
+    left: 598.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 4. HOW
+     Figma: x 941 / y 675
+  */
+  .how .scroll-cue {
+    top: 675px;
+    right: auto;
+    bottom: auto;
+    left: 579.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 5. MONEY
+     Figma: x 941 / y 431
+  */
+  .money .scroll-cue {
+    top: 431px;
+    right: auto;
+    bottom: auto;
+    left: 579.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 6. FEATURES
+     Figma: x 940 / y 925
+  */
+  .features .scroll-cue {
+    top: 925px;
+    right: auto;
+    bottom: auto;
+    left: 578.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 7. MARKET
+     Figma: x 941 / y 586
+  */
+  .market .scroll-cue {
+    top: 586px;
+    right: auto;
+    bottom: auto;
+    left: 579.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 8. AUDIENCE
+     Figma: x 941 / y 771
+  */
+  .audience .scroll-cue {
+    top: 771px;
+    right: auto;
+    bottom: auto;
+    left: 579.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 9. BACKTESTS
+     Figma: x 941 / y 803
+  */
+  .backtests .scroll-cue,
+  .backtests__scroll {
+    top: 803px;
+    right: auto;
+    bottom: auto;
+    left: 579.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 10. PRICING
+     Figma: x 944 / y 1488
+     ВАЖНО: здесь она действительно примерно
+     на 3px правее большинства стрелок
+  */
+  .pricing .scroll-cue,
+  .pricing__scroll {
+    top: 1488px;
+    right: auto;
+    bottom: auto;
+    left: 582.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 11. STREAM
+     Figma: x 941 / y 1047
+  */
+  .stream .scroll-cue {
+    top: 1047px;
+    right: auto;
+    bottom: auto;
+    left: 579.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* 12. AFFILIATE
+     Figma: x 941 / y 1187
+  */
+  .affiliate .scroll-cue {
+    top: 1187px;
+    right: auto;
+    bottom: auto;
+    left: 579.5px;
+
+    width: 37px;
+    height: 37px;
+
+    transform: translateX(-50%);
+  }
+
+
+  /* FOOTER
+     Figma: x 380 / y 296
+     Эта стрелка направлена ВВЕРХ
+  */
+  .footer .scroll-cue {
+    top: 296px;
+    right: auto;
+    bottom: auto;
+    left: 0;
+
+    width: 37px;
+    height: 37px;
+
+    transform: rotate(180deg) !important;
+  }
+}
+
+/* =========================================================
+   TRUTH — MOBILE 420px
+   FINAL FIGMA OVERRIDE
+   СТАВИТЬ В САМЫЙ КОНЕЦ styles.css
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  /* =======================================================
+     SECTION
+     FIGMA: 420 × 683
+     ======================================================= */
+
+  .truth {
+    position: relative !important;
+
+    width: 100% !important;
+    height: 683px !important;
+
+    overflow: hidden !important;
+
+    background: #0C0B0E !important;
+  }
+
+
+  /* =======================================================
+     НИЖНЯЯ ТЁМНО-СЕРАЯ ОБЛАСТЬ
+
+     FIGMA:
+     top: 378px
+     color: #171717
+     ======================================================= */
+
+  .truth::before {
+    content: '' !important;
+
+    position: absolute !important;
+    z-index: 0 !important;
+
+    top: 378px !important;
+    left: 0 !important;
+
+    width: 100% !important;
+    height: 305px !important;
+
+    background: #171717 !important;
+  }
+
+
+  /* =======================================================
+     CONTAINER
+
+     Mobile frame 420px
+     content container 300px
+     page x = 60px
+     ======================================================= */
+
+  .truth .truth__container {
+    position: relative !important;
+    z-index: 1 !important;
+
+    width: 300px !important;
+    height: 683px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+
+    text-align: left !important;
+  }
+
+
+  /* =======================================================
+     БОЛЬШОЙ СЕРЫЙ ПОЛУКРУГ
+
+     FIGMA:
+     page x = 84px
+     page y = 380px
+     width = 252px
+     height = 114.71px
+
+     container x = 60px
+     => left = 24px
+     ======================================================= */
+
+  .truth .truth__arc {
+    position: absolute !important;
+    z-index: 2 !important;
+
+    top: 380px !important;
+    left: 24px !important;
+
+    display: block !important;
+
+    width: 252px !important;
+    height: 114.71px !important;
+
+    margin: 0 !important;
+
+    overflow: hidden !important;
+
+    background: transparent !important;
+
+    pointer-events: none !important;
+
+    /*
+      В Figma линия сверху практически исчезает,
+      а к нижней части становится заметнее.
+    */
+    -webkit-mask-image:
+      linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, .45) 30%,
+        rgba(0, 0, 0, 1) 100%
+      ) !important;
+
+    mask-image:
+      linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, .45) 30%,
+        rgba(0, 0, 0, 1) 100%
+      ) !important;
+  }
+
+
+  /*
+    Полный эллипс примерно 252 × 229.42.
+    Контейнер показывает только нижнюю половину.
+  */
+
+  .truth .truth__arc::before {
+    content: '' !important;
+
+    position: absolute !important;
+
+    top: -114.71px !important;
+    left: 0 !important;
+
+    display: block !important;
+
+    width: 252px !important;
+    height: 229.42px !important;
+
+    box-sizing: border-box !important;
+
+    border:
+      1.77px solid
+      rgba(255, 255, 255, .38) !important;
+
+    border-radius: 50% !important;
+
+    background: transparent !important;
+  }
+
+
+  .truth .truth__arc::after {
+    content: none !important;
+    display: none !important;
+  }
+
+
+  /* =======================================================
+     RESULT ORBIT
+
+     ЖЁЛТЫЙ КРУГ FIGMA:
+     page x = 134.35px
+     page y = 316.35px
+     149.81 × 149.81
+
+     container x = 60px
+     => left = 74.35px
+     ======================================================= */
+
+  .truth .result-orbit {
+    position: absolute !important;
+    z-index: 5 !important;
+
+    top: 316.35px !important;
+    left: 74.35px !important;
+
+    display: block !important;
+
+    width: 149.81px !important;
+    height: 149.81px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    /*
+      Сам border отключаем.
+      Жёлтое кольцо рисуем отдельным ::after.
+      Так его точно ничто не перекроет.
+    */
+    border: 0 !important;
+    border-radius: 50% !important;
+
+    background: transparent !important;
+
+    box-sizing: border-box !important;
+
+    isolation: isolate !important;
+    overflow: visible !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     ТЁМНЫЙ КРУГ-ПОДЛОЖКА
+
+     FIGMA:
+     page x = 121px
+     page y = 303px
+     177 × 177
+
+     Он больше жёлтого кольца.
+     ======================================================= */
+
+  .truth .result-orbit::before {
+    content: '' !important;
+
+    position: absolute !important;
+    z-index: -1 !important;
+
+    top: -13.35px !important;
+    left: -13.35px !important;
+
+    display: block !important;
+
+    width: 177px !important;
+    height: 177px !important;
+
+    margin: 0 !important;
+
+    border: 0 !important;
+    border-radius: 50% !important;
+
+    background: #171717 !important;
+
+    transform: none !important;
+
+    pointer-events: none !important;
+  }
+
+
+  /* =======================================================
+     ЖЁЛТОЕ КОЛЬЦО
+
+     FIGMA:
+     Ellipse 105
+     149.81 × 149.81
+     stroke ≈ 0.99px
+     #EBFC56
+     ======================================================= */
+
+  .truth .result-orbit::after {
+    content: '' !important;
+
+    position: absolute !important;
+    z-index: 10 !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    display: block !important;
+
+    width: 149.81px !important;
+    height: 149.81px !important;
+
+    box-sizing: border-box !important;
+
+    border: 0.99px solid #EBFC56 !important;
+    border-radius: 50% !important;
+
+    background: transparent !important;
+
+    transform: none !important;
+
+    pointer-events: none !important;
+  }
+
+
+  /* =======================================================
+     "для нас главное"
+
+     FIGMA:
+     page x = 158px
+     page y = 363px
+     width = 103px
+     height = 20px
+     ======================================================= */
+
+  .truth .result-orbit span {
+    position: absolute !important;
+    z-index: 20 !important;
+
+    top: 46.65px !important;
+    left: 23.65px !important;
+
+    display: block !important;
+
+    width: 103px !important;
+    height: 20px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #FFFFFF !important;
+
+    font-family: 'Raleway', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    font-style: italic !important;
+
+    line-height: 20.202px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    white-space: nowrap !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     РЕЗУЛЬТАТ
+
+     FIGMA:
+     page x = 165px
+     page y = 383px
+     width = 90px
+     height = 25px
+     ======================================================= */
+
+  .truth .result-orbit strong {
+    position: absolute !important;
+    z-index: 20 !important;
+
+    top: 66.65px !important;
+    left: 30.65px !important;
+
+    display: block !important;
+
+    width: 90px !important;
+    height: 25px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #FFFFFF !important;
+
+    font-family: 'Raleway', sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+
+    line-height: 24.864px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    white-space: nowrap !important;
+
+    transform: none !important;
+  }
+
+
+  /* =======================================================
+     PROFIT TEXT
+
+     FIGMA:
+     page x = 70px
+     page y = 516px
+     width = 281px
+     height = 28px
+
+     container:
+     left = 10px
+     ======================================================= */
+
+  .truth .truth__promise {
+    position: absolute !important;
+    z-index: 5 !important;
+
+    top: 516px !important;
+    left: 10px !important;
+
+    display: block !important;
+
+    width: 281px !important;
+    height: 28px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #FFFFFF !important;
+
+    font-family: 'Raleway', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    font-style: normal !important;
+
+    line-height: 13.788px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    white-space: normal !important;
+
+    transform: none !important;
+  }
+
+
+  .truth .truth__promise b {
+    color: #FFFFFF !important;
+
+    font-family: 'Raleway', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+
+    line-height: 13.788px !important;
+  }
+
+
+  .truth .truth__promise-desktop {
+    display: none !important;
+  }
+
+
+  .truth .truth__promise-mobile {
+    display: inline !important;
+  }
+
+
+  /* =======================================================
+     REGISTRATION BUTTON
+
+     FIGMA:
+     page x = 89px
+     page y = 576px
+     243 × 64.23
+
+     container:
+     left = 29px
+     ======================================================= */
+
+  .truth .truth__cta {
+    position: absolute !important;
+    z-index: 5 !important;
+
+    top: 576px !important;
+    left: 29px !important;
+
+    display: grid !important;
+
+    width: 243px !important;
+    height: 64.23px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    place-items: center !important;
+
+    border: 0 !important;
+    border-radius: 20px !important;
+
+    color: #000000 !important;
+    background: #EBFC56 !important;
+
+    font-family: 'Raleway', sans-serif !important;
+    font-size: 16.55px !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+
+    line-height: 19.43px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    transform: none !important;
+
+    box-shadow: none !important;
+  }
+
+
+  .truth .truth__cta:hover,
+  .truth .truth__cta:focus,
+  .truth .truth__cta:active {
+    transform: none !important;
+    filter: none !important;
+  }
+
+
+  /* =======================================================
+     MOBILE RIBBON
+     В этой Figma-секции отсутствует
+     ======================================================= */
+
+  .truth .truth__ribbon {
+    display: none !important;
+  }
+}
+
+/* =========================================================
+   AFFILIATE MOBILE — FINAL FIGMA FIX
+   420 × 1098
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  .affiliate {
+    position: relative !important;
+
+    width: 100% !important;
+    height: 1098px !important;
+
+    margin: 0 !important;
+
+    overflow: hidden !important;
+
+    background: #0c0b0e !important;
+  }
+
+
+  .affiliate .affiliate__container {
+    position: relative !important;
+
+    width: 420px !important;
+    height: 1098px !important;
+
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+
+  /* =====================================================
+     TITLE
+     FIGMA:
+     x 60
+     y 58
+     310 × 76
+     ===================================================== */
+
+  .affiliate .section-title.desktop-only {
+    display: none !important;
+  }
+
+
+  .affiliate .section-title.mobile-only {
+    position: absolute !important;
+    z-index: 10 !important;
+
+    top: 58px !important;
+    left: 60px !important;
+
+    display: block !important;
+
+    width: 310px !important;
+    height: 76px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #fff !important;
+
+    font-family: 'Orbitron', sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 700 !important;
+
+    line-height: 30px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: left !important;
+    text-transform: uppercase !important;
+
+    white-space: normal !important;
+  }
+
+
+  .affiliate .section-title.mobile-only mark {
+    display: block !important;
+
+    width: max-content !important;
+    height: 34px !important;
+
+    margin: 4px 0 0 !important;
+    padding: 1px 8px 0 !important;
+
+    color: #0c0b0e !important;
+    background: #ebfc56 !important;
+
+    font: inherit !important;
+
+    line-height: 30px !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =====================================================
+     GRID
+     FIGMA group:
+     x 25
+     y 170
+     370 × 865
+     ===================================================== */
+
+  .affiliate .affiliate-grid {
+    position: absolute !important;
+
+    top: 0 !important;
+    left: 0 !important;
+
+    display: block !important;
+
+    width: 420px !important;
+    height: 1098px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+
+  /* =====================================================
+     ALL CARDS
+     370 × 161
+     radius 13.53
+     fill #1D1C1F
+     ===================================================== */
+
+  .affiliate .affiliate-grid > article {
+    position: absolute !important;
+    z-index: 2 !important;
+
+    left: 25px !important;
+
+    display: block !important;
+
+    width: 370px !important;
+    height: 161px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+
+    border: 0 !important;
+    border-radius: 13.528px !important;
+
+    background: #1d1c1f !important;
+
+    box-shadow: none !important;
+
+    transform: none !important;
+  }
+
+
+  /* card 1 */
+  .affiliate .affiliate-grid > article:nth-of-type(1) {
+    top: 170px !important;
+  }
+
+
+  /* card 2 */
+  .affiliate .affiliate-grid > article:nth-of-type(2) {
+    top: 346px !important;
+  }
+
+
+  /* card 3 */
+  .affiliate .affiliate-grid > article:nth-of-type(3) {
+    top: 522px !important;
+  }
+
+
+  /* card 4 */
+  .affiliate .affiliate-grid > article:nth-of-type(4) {
+    top: 698px !important;
+  }
+
+
+  /* card 5 */
+  .affiliate .affiliate-grid > article:nth-of-type(5) {
+    top: 874px !important;
+  }
+
+
+  /* =====================================================
+     DECORATIVE CIRCLE
+     верхний правый угол каждой карточки
+     ===================================================== */
+
+  .affiliate .affiliate-grid > article::after {
+    content: '' !important;
+
+    position: absolute !important;
+    z-index: 1 !important;
+
+    top: -67.64px !important;
+    left: 259.74px !important;
+
+    display: block !important;
+
+    width: 135.28px !important;
+    height: 135.28px !important;
+
+    border-radius: 50% !important;
+
+    background: #343339 !important;
+
+    opacity: .4 !important;
+
+    pointer-events: none !important;
+  }
+
+
+  .affiliate .affiliate-grid > article::before {
+    content: none !important;
+    display: none !important;
+  }
+
+
+  /* =====================================================
+     ICON COMMON
+     ===================================================== */
+
+  .affiliate .affiliate-icon {
+    position: absolute !important;
+    z-index: 4 !important;
+
+    display: block !important;
+
+    margin: 0 !important;
+
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+
+    transform: none !important;
+
+    pointer-events: none !important;
+  }
+
+
+  /* =====================================================
+     1 — MONITOR
+
+     Figma component:
+     82.52 × 82.52
+     page x 163
+     page y 180
+
+     card:
+     x25 y170
+     => left138 / top10
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(1)
+  .affiliate-icon {
+    top: 10px !important;
+    left: 138px !important;
+
+    width: 82.523px !important;
+    height: 82.523px !important;
+
+    background-image:
+      url('assets/icons/affiliate-monitor.png') !important;
+
+    background-size:
+      68.769px 61.892px !important;
+
+    background-position:
+      6.878px 10.315px !important;
+  }
+
+
+  /* =====================================================
+     2 — LINK
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(2)
+  .affiliate-icon {
+    top: 18px !important;
+    left: 155px !important;
+
+    width: 69px !important;
+    height: 69px !important;
+
+    background-image:
+      url('assets/icons/affiliate-link.png') !important;
+
+    background-size:
+      57.175px 57.118px !important;
+
+    background-position:
+      5.908px 5.94px !important;
+  }
+
+
+  /* =====================================================
+     3 — USERS
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(3)
+  .affiliate-icon {
+    top: 13px !important;
+    left: 148px !important;
+
+    width: 75px !important;
+    height: 75px !important;
+
+    background-image:
+      url('assets/icons/affiliate-users.png') !important;
+
+    background-size:
+      68.75px 56.25px !important;
+
+    background-position:
+      3.125px 9.375px !important;
+  }
+
+
+  /* =====================================================
+     4 — USER PLUS
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(4)
+  .affiliate-icon {
+    top: 3px !important;
+    left: 155px !important;
+
+    width: 78px !important;
+    height: 78px !important;
+
+    background-image:
+      url('assets/icons/affiliate-user-plus.png') !important;
+
+    background-size:
+      71.5px 58.5px !important;
+
+    background-position:
+      3.25px 9.75px !important;
+  }
+
+
+  /* =====================================================
+     5 — PERCENT
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(5)
+  .affiliate-icon {
+    top: 9px !important;
+    left: 149px !important;
+
+    width: 72px !important;
+    height: 72px !important;
+
+    background-image:
+      url('assets/icons/affiliate-percent.png') !important;
+
+    background-size:
+      48px 48px !important;
+
+    background-position:
+      12px 12px !important;
+  }
+
+
+  /* =====================================================
+     TEXT COMMON
+
+     Raleway
+     Medium 500
+     14px
+     line-height 14px
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article
+  > p {
+    position: absolute !important;
+    z-index: 5 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    color: #fff !important;
+
+    font-family: 'Raleway', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    font-style: normal !important;
+
+    line-height: 14px !important;
+
+    letter-spacing: 0 !important;
+
+    text-align: center !important;
+
+    transform: none !important;
+  }
+
+
+  /* =====================================================
+     TEXT 1
+
+     FIGMA:
+     x88
+     y271
+     217×16
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(1)
+  > p {
+    top: 101px !important;
+    left: 63px !important;
+
+    width: 217px !important;
+    height: 16px !important;
+
+    white-space: nowrap !important;
+  }
+
+
+  /* =====================================================
+     TEXT 2
+
+     FIGMA:
+     x66
+     y448
+     289×32
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(2)
+  > p {
+    top: 102px !important;
+    left: 41px !important;
+
+    width: 289px !important;
+    height: 32px !important;
+
+    white-space: normal !important;
+  }
+
+
+  /* =====================================================
+     TEXT 3
+
+     FIGMA:
+     x85
+     y618
+     249×32
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(3)
+  > p {
+    top: 96px !important;
+    left: 60px !important;
+
+    width: 249px !important;
+    height: 32px !important;
+
+    white-space: normal !important;
+  }
+
+
+  /* =====================================================
+     TEXT 4
+
+     FIGMA:
+     x61
+     y783
+     298×48
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(4)
+  > p {
+    top: 85px !important;
+    left: 36px !important;
+
+    width: 298px !important;
+    height: 48px !important;
+
+    white-space: normal !important;
+  }
+
+
+  /* =====================================================
+     TEXT 5
+
+     FIGMA:
+     x77
+     y960
+     266×48
+     ===================================================== */
+
+  .affiliate
+  .affiliate-grid
+  > article:nth-of-type(5)
+  > p {
+    top: 86px !important;
+    left: 52px !important;
+
+    width: 266px !important;
+    height: 48px !important;
+
+    white-space: normal !important;
+  }
+
+
+  /* mobile Figma — CTA и scroll arrow отсутствуют */
+
+  .affiliate .affiliate-grid > .cta,
+  .affiliate .scroll-cue {
+    display: none !important;
+  }
+}
+
+/* =========================================================
+   MOBILE MENU — FINAL FIX
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+  .mobile-menu {
+    position: fixed !important;
+    z-index: 9999 !important;
+
+    inset: 0 !important;
+
+    display: flex !important;
+
+    align-items: stretch !important;
+    justify-content: flex-end !important;
+
+    background: rgba(0, 0, 0, .72) !important;
+
+    opacity: 0 !important;
+    visibility: hidden !important;
+
+    pointer-events: none !important;
+
+    transition:
+      opacity .25s ease,
+      visibility .25s ease !important;
+  }
+
+
+  body.menu-open .mobile-menu {
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    pointer-events: auto !important;
+  }
+
+
+  .mobile-menu__panel {
+    position: relative !important;
+
+    width: min(84vw, 350px) !important;
+    height: 100% !important;
+
+    margin: 0 !important;
+    padding: 92px 42px 40px !important;
+
+    background: #0C0B0E !important;
+
+    transform: translateX(100%) !important;
+
+    transition: transform .25s ease !important;
+  }
+
+
+  body.menu-open .mobile-menu__panel {
+    transform: translateX(0) !important;
+  }
+
+
+  .mobile-menu__close {
+    position: absolute !important;
+
+    top: 22px !important;
+    right: 28px !important;
+
+    padding: 0 !important;
+    border: 0 !important;
+
+    color: #EBFC56 !important;
+    background: transparent !important;
+
+    font-size: 42px !important;
+    line-height: 1 !important;
+
+    cursor: pointer !important;
+  }
+
+
+  .mobile-menu nav {
+    display: flex !important;
+
+    flex-direction: column !important;
+    align-items: stretch !important;
+
+    gap: 28px !important;
+
+    font-family: 'Raleway', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 500 !important;
+  }
+
+
+  .mobile-menu nav > a:not(.account-link) {
+    display: block !important;
+    color: #FFFFFF !important;
+  }
+
+
+  .mobile-menu .account-link {
+    display: grid !important;
+
+    width: 100% !important;
+    height: 49px !important;
+
+    margin: 12px 0 0 !important;
+
+    place-items: center !important;
+
+    border: 1px solid #EBFC56 !important;
+    border-radius: 30px !important;
+
+    color: #EBFC56 !important;
+  }
+}
+
+/* =========================================================
+   LAPTOP ADAPTATION
+   DESKTOP FIGMA 1920px -> smaller desktop screens
+
+   1440px = 75% от макета 1920px
+   ========================================================= */
+
+@media (min-width: 1200px) and (max-width: 1919px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  /*
+    Внутри оставляем настоящий Figma-canvas 1920px,
+    а затем пропорционально уменьшаем его под viewport.
+
+    На 1440:
+    1440 / 1920 = 0.75
+  */
+
+  .page-shell {
+    width: 1920px !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+
+    /*
+      fallback именно для 1440px
+    */
+    zoom: 0.75;
+
+    /*
+      динамический коэффициент для экранов
+      между 1200 и 1919px
+    */
+    zoom: calc(100vw / 1920px);
+  }
+}
+
+/* =========================================================
+   TABLET / SMALL LAPTOP
+   768px — 1199px
+
+   Desktop Figma = 1920px.
+   На промежуточных ширинах сохраняем desktop-композицию
+   и уменьшаем её пропорционально.
+   ========================================================= */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    background: #202020;
+  }
+
+  /*
+    Основной сайт снова становится холстом 1920px.
+  */
+  .page-shell {
+    position: relative;
+
+    width: 1920px !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+
+    overflow: hidden !important;
+
+    /*
+      1024px -> 0.5333
+      1100px -> 0.5729
+      1199px -> 0.6245
+    */
+    zoom: calc(100vw / 1920px);
+  }
+
+  /*
+    Возвращаем desktop-контейнер.
+  */
+  .container {
+    width: 1160px !important;
+    max-width: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}

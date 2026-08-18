@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#202020}
+  iframe{display:block;width:1920px;height:1080px;border:0}
+</style>
+<iframe id="site" src="./shinobi.html"></iframe>
+<script>
+  const site = document.getElementById('site');
+  site.addEventListener('load', () => setTimeout(() => {
+    const selector = location.hash || '#rbv6-result';
+    const target = site.contentDocument.querySelector(selector);
+    if (target) target.scrollIntoView({ block: 'start' });
+  }, 1800));
+</script>
